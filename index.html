@@ -43,7 +43,7 @@
           <div class="hero-context"><span>En poste à l’ARS Normandie</span><a href="https://github.com/P-Pix" target="_blank" rel="noopener noreferrer">Code source sur GitHub <span aria-hidden="true">↗</span></a></div>
         </div>
         <aside class="profile-panel" aria-label="Domaines de développement">
-          <p class="eyebrow">Trois domaines, un même métier</p>
+          <p class="eyebrow">Explorer mon profil</p>
           <a href="src/html/projets.html?filtre=bas-niveau"><span class="domain-index">01</span><div><h2>C &amp; bas niveau</h2><p>Protocoles binaires, Linux, périphériques simulés.</p></div><span aria-hidden="true">↗</span></a>
           <a href="src/html/projets.html?filtre=concurrence"><span class="domain-index">02</span><div><h2>C++ &amp; systèmes</h2><p>RAII, concurrence, réseau, interfaces natives.</p></div><span aria-hidden="true">↗</span></a>
           <a href="#professionnel"><span class="domain-index">03</span><div><h2>Full Stack</h2><p>React, TypeScript, NestJS, PostgreSQL.</p></div><span aria-hidden="true">↗</span></a>
@@ -76,7 +76,7 @@
             <ul class="tag-list"><li>C++20</li><li>Linux / POSIX</li><li>Protocoles binaires</li><li>Multithreading</li></ul>
             <div class="project-actions"><a class="text-link" href="src/html/projet-telemetrie.html">Explorer l’étude de cas <span aria-hidden="true">→</span></a><a class="source-link" href="https://github.com/P-Pix/cpp-space-telemetry-ground-station" target="_blank" rel="noopener noreferrer">Code source <span aria-hidden="true">↗</span></a></div>
           </div>
-          <div class="project-inset">
+          <div class="project-inset"><a class="telemetry-preview" href="src/html/projet-telemetrie.html#demo"><img src="assets/demos/telemetry-poster.png" alt="Aperçu de la démonstration de télémétrie" loading="lazy"><span>Voir la démonstration ↗</span></a>
             <p class="inset-heading">ARCHITECTURE DU PROJET</p>
             <ol class="pipeline-list">
               <li><span>01</span><div><strong>Acquisition</strong><small>Transport réseau ou fichier de replay</small></div><span class="pipeline-tag">UDP / TCP</span></li>
@@ -90,14 +90,14 @@
         <div class="project-pair">
           <article class="compact-project" data-reveal>
             <div class="project-kicker"><span class="project-number">02 / RÉSEAU &amp; SUPERVISION</span><span class="project-symbol" aria-hidden="true">↔</span></div>
-            <h3><a href="src/html/projet-mission-control.html">Serveur de commande<br>et de supervision</a></h3>
+            <a class="project-preview" href="src/html/projet-mission-control.html" aria-label="Découvrir le serveur de commande"><img src="assets/demos/mission-poster.png" alt="" loading="lazy"></a><h3><a href="src/html/projet-mission-control.html">Serveur de commande<br>et de supervision</a></h3>
             <p>Un serveur TCP multi-client avec commandes, état partagé et flux de télémétrie. Une mise en pratique de la gestion des sessions, des ressources et de la concurrence.</p>
             <ul class="tag-list"><li>TCP</li><li>RAII</li><li>std::jthread</li><li>HTTP</li></ul>
             <a class="text-link" href="src/html/projet-mission-control.html">Explorer l’étude de cas <span aria-hidden="true">→</span></a>
           </article>
           <article class="compact-project" data-reveal>
             <div class="project-kicker"><span class="project-number">03 / CONCURRENCE &amp; DONNÉES</span><span class="project-symbol" aria-hidden="true">≡</span></div>
-            <h3><a href="src/html/projet-binary-log.html">Enregistreur binaire<br>multithread</a></h3>
+            <a class="project-preview" href="src/html/projet-binary-log.html" aria-label="Découvrir l’enregistreur binaire"><img src="assets/demos/binary-log-poster.png" alt="" loading="lazy"></a><h3><a href="src/html/projet-binary-log.html">Enregistreur binaire<br>multithread</a></h3>
             <p>Découpler les producteurs des écritures disque avec une file bornée et un writer dédié. Le projet aborde la sérialisation, l’intégrité des enregistrements et la mesure du débit.</p>
             <ul class="tag-list"><li>Producteurs / consommateur</li><li>I/O binaires</li><li>Benchmark</li></ul>
             <a class="text-link" href="src/html/projet-binary-log.html">Explorer l’étude de cas <span aria-hidden="true">→</span></a>
