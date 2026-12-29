@@ -360,13 +360,13 @@ pre code { padding: 0; background: transparent; color: inherit; overflow-wrap: n
 .eyebrow-rule { background: var(--warm); }
 .expertise-number { padding: 4px 6px; background: var(--blue-soft); border-radius: 2px; }
 .expertise-grid > div:nth-child(even) .expertise-number { color: #8a4d2c; background: var(--warm-soft); }
-.compact-project { border-top: 3px solid #84a7d4; transition: background 180ms ease, border-color 180ms ease; }
-.compact-project:nth-child(2) { border-top-color: #c79572; }
+.compact-project {  transition: background 180ms ease, border-color 180ms ease; }
+
 .compact-project:focus-within, .project-list-card:focus-within { background: var(--hover); border-color: #9eb5d2; }
 .profile-inline { padding: 16px; background: #fbf6ef; border: 1px solid var(--warm-line); border-radius: 3px; }
 .profile-inline img { border-color: #d9caba; }
 .home-page .delivery-chain article:first-child > span { color: #8a4d2c; border-color: var(--warm-line); background: var(--warm-soft); }
-.contact-card-large:first-child { border-top: 3px solid #c79572; background: #fffdfa; }
+.contact-card-large:first-child {  background: #fffdfa; }
 .contact-person { display: flex; align-items: center; gap: 14px; padding-bottom: 23px; margin-bottom: 25px; border-bottom: 1px solid var(--warm-line); }
 .contact-person img { width: 58px; height: 66px; border-radius: 3px; object-fit: cover; object-position: center 24%; }
 .contact-person strong, .contact-person span { display: block; }
@@ -612,8 +612,8 @@ pre code { padding: 0; background: transparent; color: inherit; overflow-wrap: n
   .expertise-strip { background:#e7f3f1; }
   .section-heading h2 { font-weight:720; }
   .compact-project,.lead-project,.project-list-card { border-radius:10px; }
-  .compact-project { border-top:3px solid #16877e; }
-  .compact-project:nth-child(2) { border-top-color:#bd8654; }
+  .compact-project {  }
+
   .compact-project:hover,.project-list-card:hover { background:#f7fbfa; border-color:#82b5af; }
   .button { border-radius:6px; }
   .tag-list li,.tag { background:#edf5f3; color:#355b5c; border-color:#d5e4e0; }
@@ -623,7 +623,7 @@ pre code { padding: 0; background: transparent; color: inherit; overflow-wrap: n
   .telemetry-preview img,.project-preview img { width:100%; aspect-ratio:16/9; object-fit:contain; }
   .telemetry-preview span { display:block; padding:10px 14px; color:#d8f3ee; font-size:.78rem; }
   .project-preview { margin-top:18px; }
-  .lab-launch-panel { background:#163b45; border:0; border-left:5px solid #85dfce; border-radius:8px; padding:28px; }
+  .lab-launch-panel { background:#163b45; border:0;  border-radius:8px; padding:28px; }
   .lab-launch-panel h3 { color:white; font-size:1.35rem; }
   .lab-launch-panel p { color:#d0e3e3; font-size:.88rem; }
   .lab-launch-eyebrow { color:#a5e8dc; }
@@ -636,4 +636,42 @@ pre code { padding: 0; background: transparent; color: inherit; overflow-wrap: n
   .footer-links a:hover { color:white; }
   .site-footer a:focus-visible,.lab-launch-panel a:focus-visible { outline-color:#85dfce; }
   @media(max-width:760px) { .hero-home { padding:42px 0; } .hero-home .profile-panel { padding:20px; } .lab-launch-panel { padding:20px; } }
+}
+
+/* Open editorial layout: content, not card outlines, defines each project. */
+@media screen {
+  .site-header { border-top: 0; }
+  .hero-home .profile-panel { background: transparent; border: 0; border-radius: 0; padding: 12px 0 12px 24px; }
+  .hero-home .hello-portrait { box-shadow: none; }
+  .profile-panel a:hover { background: transparent; color: #a5e8dc; }
+  .expertise-grid > div { border-left: 0; }
+  .project-pair, .all-projects { gap: 42px; margin-top: 36px; }
+  .compact-project, .lead-project, .project-list-card, .decision, .fact-card,
+  .capability-card, .contact-card-large, .contact-card-large:first-child {
+    border: 0; border-radius: 0; background: transparent; box-shadow: none;
+  }
+  .compact-project, .project-list-card { padding: 24px 0 30px; border-bottom: 1px solid var(--line); }
+  .compact-project:hover, .project-list-card:hover,
+  .compact-project:focus-within, .project-list-card:focus-within { background: transparent; border-color: var(--line); }
+  .lead-project { gap: 42px; overflow: visible; padding: 24px 0 36px; border-bottom: 1px solid var(--line); }
+  .lead-project-copy, .project-inset { padding: 0; }
+  .project-inset { background: transparent; border: 0; }
+  .project-preview, .telemetry-preview { border-radius: 12px; }
+  .project-symbol { display: none; }
+  .capability-grid { border: 0; gap: 28px; }
+  .capability-card, .decision, .fact-card { padding: 18px 0; }
+  .decision-grid { gap: 24px 36px; }
+  .fact-card + .fact-card { border-top: 1px solid var(--line); }
+  .architecture-flow div { border: 0; background: transparent; padding: 12px 0; }
+  .accent-panel, .catalog-summary, .cta-inner > div:first-child, .evidence-list li, .demo-live-link { border-left: 0; }
+  .cta-inner > div:first-child, .catalog-summary { padding-left: 0; }
+  .lab-launch-panel { border: 0; border-radius: 12px; }
+  .demo-live-link { border: 0; border-radius: 8px; background: var(--blue-soft); }
+  .tag-list li, .tag { border-color: transparent; background: transparent; padding-inline: 0; }
+  .tag-list { column-gap: 16px; }
+  @media (max-width: 760px) {
+    .hero-home .profile-panel { padding: 8px 0; }
+    .project-pair, .all-projects, .lead-project { gap: 24px; }
+    .compact-project, .project-list-card { padding: 18px 0 24px; }
+  }
 }
