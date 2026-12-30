@@ -88,3 +88,6 @@ V10 : guides reproductibles pour huit ateliers, palette commune, repli explicite
 - Contrastes corrigés sur trois feuilles CSS ; libellés tronqués du graphique historique corrigés, valeur et légende conservées. Plotly réel version 2.35.3 via distribution alternative, CDN production non qualifié.
 - Audit structure PDF, contrôles externes et SRI Leaflet, manifest de publication candidat ; aucune modification des CV ou moteurs ni déploiement.
 - Preuves, rapports et matrice actualisés ; note 80/100, NON QUALIFIÉ, réserves P0/P1 ouvertes.
+
+## V16.3 — Correctif du monogramme
+- Empêche la coupure de GL. dans le logo partagé : largeur minimale intrinsèque, retour à la ligne désactivé localement. Test Chromium 144 sur fragment HTML/CSS aux huit largeurs ; recette complète non rejouée.

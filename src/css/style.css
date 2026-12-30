@@ -740,6 +740,7 @@ pre code { padding: 0; background: transparent; color: inherit; overflow-wrap: n
   .header-inner { min-height: 76px; }
   .brand-mark { background: transparent; border: 0; color: var(--ink); font-family: var(--display); font-size: 29px; width: auto; }
   .brand-mark > span { color: var(--blue); }
+.brand-mark { flex-direction: row; flex-wrap: nowrap; white-space: nowrap; overflow-wrap: normal; word-break: normal; min-width: max-content; }
   .primary-nav a { font-size: .86rem; }
   .primary-nav .nav-cta { border-radius: 2px; }
   .hero-home { background: #132f32; padding-block: var(--space-section); }
