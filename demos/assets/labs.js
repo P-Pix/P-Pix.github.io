@@ -7,6 +7,7 @@
   const $ = id => document.getElementById(id);
   const sections = ['telemetry', 'mission', 'binary', 'bus', 'embedded', 'scangui'];
   let wasm = null;
+  let engineRequested = false;
   let lastTelemetry = null;
   let current = sections[0];
   let mcpsHistory = [];
@@ -212,6 +213,14 @@
       const button=$('tab-'+name);button.classList.toggle('is-selected',name===panel);button.setAttribute('aria-selected',String(name===panel));button.tabIndex=name===panel?0:-1;
     }
     if(push){const url=new URL(window.location.href);url.searchParams.set('demo',panel);history.pushState({demo:panel},'',url);window.dispatchEvent(new Event('portfolio:routechange'));}
+    if(panel!=='scangui'&&!engineRequested){
+      engineRequested=true;
+      setText('engine-state',tr("Initialisation du moteur C++...","Initialising C++ engine..."));
+      loadEngine();
+    }else if(!engineRequested){
+      setText('engine-state',tr("Maquette HTML — moteur non requis","HTML mock-up — no engine required"));
+      setText('runtime-label',tr("HTML / JavaScript","HTML / JavaScript"));
+    }
     document.title=titles[panel]+tr(" | Laboratoire C++ | Guillaume Lemonnier"," | C++ Lab | Guillaume Lemonnier");
     if(wasm && ['telemetry','bus','embedded'].includes(panel)){
       safeRun(()=>{if(panel==='telemetry')restoreTelemetry();else if(panel==='bus')buildBus();else buildEmbedded();});
@@ -271,5 +280,4 @@
   }
   initNavigation();bindHandlers();renderScan();
   for(const el of document.querySelectorAll('[data-wasm-action]'))el.disabled=true;
-  loadEngine();
 })();

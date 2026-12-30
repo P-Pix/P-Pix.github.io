@@ -26,7 +26,7 @@ for p,d in docs.items():
             if not value:continue
             u=urlsplit(value)
             if u.scheme or u.netloc:continue
-            dest=(p.parent/unquote(u.path)).resolve() if u.path else p
+            dest=((root/unquote(u.path).lstrip('/')) if u.path.startswith('/') else (p.parent/unquote(u.path))).resolve() if u.path else p
             if dest.is_dir():dest=dest/'index.html'
             checks['local references']+=1
             if not dest.is_file():

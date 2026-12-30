@@ -1,3 +1,10 @@
+// Encode untrusted text before interpolating it into an HTML template.
+function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, char => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[char]));
+}
+
 /**
  * Budget Interactif CUCLM 2020 - Version Optimisée
  * Visualisation interactive des données budgétaires
@@ -108,7 +115,7 @@ class BudgetInteractiveCUCLM {
 
             const popupContent = `
                 <div class="budget-popup">
-                    <h3>🏛️ ${ville.nom}</h3>
+                    <h3>🏛️ ${escapeHtml(ville.nom)}</h3>
                     <div class="popup-details">
                         <p><strong>👥 Population:</strong> ${ville.population.toLocaleString('fr-FR')}</p>
                         <p><strong>💰 ${this.selectedAmountLabel()}:</strong> ${this.formatMontant(this.selectedAmount(ville.budget))}</p>
@@ -214,7 +221,7 @@ class BudgetInteractiveCUCLM {
         topElement.innerHTML = sortedCommunes.map((commune, index) => `
             <div class="commune-rank">
                 <span class="rank">#${index + 1}</span>
-                <span>${commune.nom}</span>
+                <span>${escapeHtml(commune.nom)}</span>
                 <span class="detail-value">${this.formatMontant(this.selectedAmount(commune.budget))}</span>
             </div>
         `).join('');
@@ -524,7 +531,7 @@ class BudgetInteractiveCUCLM {
         errorDiv.className = 'error-message';
         errorDiv.innerHTML = `
             <span>⚠️</span>
-            <span>${message}</span>
+            <span>${escapeHtml(message)}</span>
         `;
         document.body.appendChild(errorDiv);
 

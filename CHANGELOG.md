@@ -63,3 +63,9 @@ V10 : guides reproductibles pour huit ateliers, palette commune, repli explicite
 - Laboratoire : contrastes et états, journal MCPS incrémental, annonces de résultats et de recherche, Tetris clavier limité au plateau et pause initiale reduced-motion, sonde Neural X/Y, formes et tirets indépendants de la couleur.
 - Six vidéos muettes : description reliée au texte existant, commandes natives ; cinq PDF conservés, non balisés.
 - Nouveau contrôle statique tests/check-accessibility.py, tests DOM/WASM enrichis ; rapport docs/ACCESSIBILITE.md. Chromium reste inexécutable : responsive réel, clavier réel, lecteur d'écran et conformité complète non validés.
+
+## V15 — Performance, SEO et sécurité (30 décembre 2026)
+- Six posters WebP sans perte (originaux conservés), images dimensionnées et vidéos en preload none ; optimisation du chargement des ateliers et des boucles Tetris/Neural sans changement des moteurs.
+- SEO des 18 paires : métadonnées harmonisées, visuels de partage existants, ProfilePage/Person, sitemap bilingue, robots, 404, .nojekyll ; pages historiques conservées avec noindex.
+- Encodage des contenus de cartes historiques, recherche littérale, liens externes isolés, intégrité Leaflet, version Plotly figée ; risque connu Plotly non résolu, CSP seulement proposée.
+- Six suites existantes et deux nouveaux contrôles réussis ; HTTP local, MIME WASM/PDF et conservation des ressources vérifiés. Rapports PERFORMANCE, SEO, SECURITE. Chromium encore bloqué, aucune mesure de temps de rendu ni conformité complète revendiquée. V16 reste à réaliser.

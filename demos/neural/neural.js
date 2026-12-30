@@ -12,7 +12,8 @@
   const heatCtx=heat.getContext('2d');
   let e=null,points=[],history=[],running=false,last=0,drawPending=true;
   const status=(message,isError=false)=>{$('nn-status').textContent=message;$('nn-status').classList.toggle('error',isError);};
-  const setText=(id,text)=>{$(id).textContent=String(text);};
+  const setText=(id,text)=>{const el=$(id),value=String(text);if(el.textContent!==value)el.textContent=value;};
+  let pending=false;
   const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
   function seeded(seed){let n=seed||1;return()=>{n^=n<<13;n^=n>>>17;n^=n<<5;return (n>>>0)/4294967296;};}
   function makeData(kind,seed,noise){
@@ -140,7 +141,7 @@
   function render(){if(!e)return;try{drawHeat();drawNetwork();drawChart();metrics();drawPending=false;}catch(error){status(`${tr('Erreur de rendu :','Rendering error:')} ${error.message}`,true);console.error(error);}}
   function step(epochs=10){if(!e)return;e.nn_train(epochs);recordHistory();drawPending=true;render();}
   $('nn-step').addEventListener('click',()=>{if(!e)return;running=false;setText('nn-play',tr("▶ Entraîner","▶ Train"));step(10);status(tr("10 époques effectuées par le moteur C++.","10 epochs completed by the C++ engine."));});
-  $('nn-play').addEventListener('click',()=>{if(!e)return;running=!running;setText('nn-play',running?tr("⏸ Suspendre","⏸ Pause"):tr("▶ Entraîner","▶ Train"));status(running?tr("Entraînement C++ en cours.","C++ training in progress."):tr("Entraînement suspendu.","Training paused."));});
+  $('nn-play').addEventListener('click',()=>{if(!e)return;running=!running;last=0;schedule();setText('nn-play',running?tr("⏸ Suspendre","⏸ Pause"):tr("▶ Entraîner","▶ Train"));status(running?tr("Entraînement C++ en cours.","C++ training in progress."):tr("Entraînement suspendu.","Training paused."));});
   $('nn-reset').addEventListener('click',regenerate);
   $('nn-generate').addEventListener('click',regenerate);
   $('nn-noise').addEventListener('input',()=>setText('nn-noise-value',Number($('nn-noise').value).toFixed(2).replace('.',isEnglish ? '.' : ',')));
@@ -161,7 +162,17 @@
   });
   canvas.addEventListener('pointermove',event=>{if(!e)return;const {x,y}=toCoord(event);probeX=x;probeY=y;setText('nn-probe',`x=${x.toFixed(2)}, y=${y.toFixed(2)} → P(B)=${(e.nn_predict(x,y)*100).toFixed(1)} %`);drawNetwork();});
   canvas.addEventListener('pointerleave',()=>setText('nn-probe',tr("Survolez la carte pour inspecter P(classe B).","Hover over the map to inspect P(class B).")));
-  function frame(time){if(e&&!document.hidden){if(running&&time-last>100){e.nn_train(Number($('nn-speed').value));recordHistory();drawPending=true;last=time;}if(drawPending)render();}requestAnimationFrame(frame);}
+  function schedule(){
+    if(!pending&&e&&running&&!document.hidden){pending=true;requestAnimationFrame(frame);}
+  }
+  function frame(time){
+    pending=false;
+    if(!e||!running||document.hidden)return;
+    if(time-last>100){e.nn_train(Number($('nn-speed').value));recordHistory();drawPending=true;last=time;}
+    if(drawPending)render();
+    schedule();
+  }
+  document.addEventListener('visibilitychange',()=>{last=0;schedule();});
   async function init(){
     try{const response=await fetch(new URL('../engine/neural.wasm', scriptURL));if(!response.ok)throw new Error(`HTTP ${response.status}`);
       const imports={env:{js_exp:Math.exp,js_tanh:Math.tanh,js_log:Math.log,js_sqrt:Math.sqrt}};
@@ -171,5 +182,5 @@
       regenerate();
     }catch(error){$('nn-fallback').hidden=false;setText('nn-engine',tr("WASM indisponible","WASM unavailable"));status(tr(`Chargement impossible : ${error.message}. Utilisez HTTP, pas file://.`, `Loading failed: ${error.message}. Use HTTP, not file://.`),true);console.error(error);}
   }
-  requestAnimationFrame(frame);init();
+  init();
 })();

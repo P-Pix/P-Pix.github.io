@@ -1,3 +1,10 @@
+// Encode untrusted text before interpolating it into an HTML template.
+function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, char => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[char]));
+}
+
 class CarteInteractiveMarchés {
     constructor() {
         this.map = null;
@@ -281,13 +288,13 @@ class CarteInteractiveMarchés {
         // Popup avec informations
         const popupContent = `
             <div style="min-width: 200px;">
-                <h3 style="margin: 0 0 10px 0; color: ${color};">${marché.nom}</h3>
-                <p style="margin: 5px 0;"><strong>📅 ${marché.jour}</strong></p>
-                <p style="margin: 5px 0;">${marché.description}</p>
+                <h3 style="margin: 0 0 10px 0; color: ${color};">${escapeHtml(marché.nom)}</h3>
+                <p style="margin: 5px 0;"><strong>📅 ${escapeHtml(marché.jour)}</strong></p>
+                <p style="margin: 5px 0;">${escapeHtml(marché.description)}</p>
                 <hr style="margin: 10px 0;">
-                <p style="margin: 5px 0;"><strong>👥 Commerçants:</strong> ${marché.commercants}</p>
-                <p style="margin: 5px 0;"><strong>🥕 Alimentaires:</strong> ${marché.alimentaires}</p>
-                <p style="margin: 5px 0;"><strong>🛍 Manufactures:</strong> ${marché.manufactures}</p>
+                <p style="margin: 5px 0;"><strong>👥 Commerçants:</strong> ${escapeHtml(marché.commercants)}</p>
+                <p style="margin: 5px 0;"><strong>🥕 Alimentaires:</strong> ${escapeHtml(marché.alimentaires)}</p>
+                <p style="margin: 5px 0;"><strong>🛍 Manufactures:</strong> ${escapeHtml(marché.manufactures)}</p>
             </div>
         `;
         
@@ -309,13 +316,13 @@ class CarteInteractiveMarchés {
             const item = document.createElement('div');
             item.className = 'market-item';
             item.innerHTML = `
-                <div class="market-name">${marché.nom}</div>
+                <div class="market-name">${escapeHtml(marché.nom)}</div>
                 <div class="market-details">
-                    <div>📅 ${marché.jour} - ${marché.description}</div>
+                    <div>📅 ${escapeHtml(marché.jour)} - ${escapeHtml(marché.description)}</div>
                     <div class="market-stats">
-                        <span>👥 ${marché.commercants}</span>
-                        <span>🥕 ${marché.alimentaires}</span>
-                        <span>🛍 ${marché.manufactures}</span>
+                        <span>👥 ${escapeHtml(marché.commercants)}</span>
+                        <span>🥕 ${escapeHtml(marché.alimentaires)}</span>
+                        <span>🛍 ${escapeHtml(marché.manufactures)}</span>
                     </div>
                 </div>
             `;

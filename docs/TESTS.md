@@ -121,3 +121,18 @@ Méthode et reprise de tests : docs/RESPONSIVE.md. Les tests de laboratoire ne c
 - node --check : script.js, labs.js, tetris.js, neural.js OK.
 - pdfinfo/pdftotext/PyMuPDF : cinq PDF lisibles textuellement, non balisés ; ffprobe : six MP4 sans audio.
 - tests/verify-responsive.py réellement tenté : BLOCKED, sortie 2 (Chromium cible absent, processus 127). Aucun test réel de viewport, de zoom, clavier, lecteur d'écran, axe, Lighthouse ou Pa11y. Voir ACCESSIBILITE.md et RESPONSIVE.md.
+
+## V15 — 30 décembre 2026
+| Contrôle | Résultat |
+|---|---|
+| node demos/tests/verify.mjs | PASS : 10 scénarios avant/après |
+| node demos/tests/verify-games.mjs | PASS : 2 moteurs avant/après |
+| node demos/tests/verify-i18n.mjs | PASS : huit ateliers FR/EN, erreurs et sélecteur ; enrichi sur chargement différé et pause/visibilité |
+| python3 tests/check-i18n.py | PASS : 55 HTML, 18 paires, 1225 références locales, 242 fragments, zéro défaut détecté |
+| python3 tests/check-responsive.py | PASS statique : 36 pages, 24 blocs |
+| python3 tests/check-accessibility.py | PASS statique : 36 pages, zéro défaut structurel détecté |
+| python3 tests/check-v15.py | PASS : SEO, équivalence des pixels des posters, HTTP local et MIME sur 107 fichiers |
+| node tests/verify-legacy-security.mjs | PASS : 3 fonctions d'encodage/recherche |
+| tests/verify-responsive.py avant/après | BLOQUÉ : sortie 2, binaire Chromium cible absent (127) |
+
+Les mesures de poids sont des mesures de fichiers, pas de réseau ni de rendu. Pas de Lighthouse, INP terrain, lecteur d'écran, clavier réel ou test CDN. Les tests Node n'exécutent pas de CSP. Voir les trois rapports V15 pour les méthodes, limites et risques.

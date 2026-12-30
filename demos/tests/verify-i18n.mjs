@@ -75,7 +75,9 @@ function browser(page,script,{fail=false,query='',hash=''}={}){
   matchMedia:()=>({matches:false,addEventListener(){}})};
  const history={pushState:(_s,_t,url)=>location.href=String(url),replaceState:(_s,_t,url)=>location.href=String(url)};
  window.history=history;
+ const requests=[],frames=[];
  const fetch=async url=>{
+  requests.push(String(url));
   if(fail)return {ok:false,status:404};
   const u=new URL(String(url),location.href);assert.equal(u.origin,new URL(origin).origin);
   const contents=await readFile(resolve(root,u.pathname.slice(1)));
@@ -84,9 +86,11 @@ function browser(page,script,{fail=false,query='',hash=''}={}){
  const unexpected=[];
  const context=vm.createContext({document,window,location,history,fetch,URL,URLSearchParams,WebAssembly,
   TextEncoder,Uint8Array,Uint8ClampedArray,Float64Array,DataView,Intl,Math,Date,
-  Event:class {constructor(type){this.type=type;}}, requestAnimationFrame:()=>0,
+  Event:class {constructor(type){this.type=type;}}, requestAnimationFrame:fn=>{frames.push(fn);return frames.length;},
   console:{error:e=>unexpected.push(String(e)),log:console.log}});
- return {get,document,window,location,unexpected,nodes,context,
+ return {get,document,window,location,unexpected,nodes,context,requests,frames,
+  frame(time){const cb=frames.shift();if(cb)cb(time);},
+  visible(value){document.hidden=!value;for(const f of listeners.visibilitychange||[])f();},
   async start(){vm.runInContext(await readFile(resolve(root,script),'utf8'),context,{filename:script});},
   key(code){for(const f of listeners.keydown||[])f({code,target:new Element(),preventDefault(){}});},
   text:id=>get(id).textContent,click:id=>get(id).click(),set:(id,v)=>{get(id).value=String(v);},
@@ -119,12 +123,17 @@ for(const lang of ['fr','en']){
  b.tab('scangui');b.set('scan-query',en?'orbital':'orbital');b.get('scan-query').fire('input');assert.match(b.text('scan-counter'),/^1 /);
  b.nodes.find(e=>e.dataset.scanMode==='api').click();assert.match(b.text('scan-status'),en?/Simulated API/:/API simulee/);
  assert.equal(b.location.searchParams.get('demo'),'scangui');assert.deepEqual(b.unexpected,[]);
- console.log('PASS',lang,'6 lab panels (5 WASM + ScanGUI)');
+ const lazy=browser(prefix+'demos/index.html','demos/assets/labs.js',{query:'?demo=scangui'});
+ await lazy.start();assert.equal(lazy.requests.length,0);
+ lazy.tab('bus');await ready(lazy,()=>lazy.get('engine-led').classList.contains('is-ready'));
+ assert.equal(lazy.requests.length,1);
+ lazy.tab('mission');assert.equal(lazy.requests.length,1);
+ console.log('PASS',lang,'6 lab panels (5 WASM + ScanGUI), lazy engine');
  const t=browser(prefix+'demos/tetris/index.html','demos/tetris/tetris.js');
  await t.start();await ready(t,()=>t.get('tt-led').classList.contains('ready'));
- t.click('tt-reset');t.click('tt-pause');assert.equal(t.text('tt-pause'),en?'Resume':'Reprendre');
+ assert.equal(t.frames.length,1);t.click('tt-reset');t.click('tt-pause');t.frame(10);assert.equal(t.frames.length,0);assert.equal(t.text('tt-pause'),en?'Resume':'Reprendre');
  t.click('tt-step');assert.match(t.text('tt-status'),en?/AI placement/:/Placement IA/);
- t.click('tt-pause');
+ t.click('tt-pause');assert.equal(t.frames.length,1);t.visible(false);t.frame(20);assert.equal(t.frames.length,0);t.visible(true);assert.equal(t.frames.length,1);
  const before=Number(t.text('tt-pieces'));t.key('Space');assert.equal(Number(t.text('tt-pieces')),before);
  t.get('tt-board').fire('keydown',{code:'Space'});assert.ok(Number(t.text('tt-pieces'))>before);
  t.click('tt-auto');assert.match(t.text('tt-status'),en?/2-ply heuristic AI/:/IA heuristique/);
@@ -132,12 +141,12 @@ for(const lang of ['fr','en']){
  console.log('PASS',lang,'Tetris interface controls');
  const n=browser(prefix+'demos/neural/index.html','demos/neural/neural.js');
  await n.start();await ready(n,()=>n.get('nn-led').classList.contains('ready'));
- assert.equal(n.text('nn-epoch'),'0');n.click('nn-step');assert.equal(n.text('nn-epoch'),'10');
+ assert.equal(n.frames.length,0);assert.equal(n.text('nn-epoch'),'0');n.click('nn-step');assert.equal(n.text('nn-epoch'),'10');
  assert.match(n.text('nn-status'),en?/10 epochs/:/10 époques/);
  n.click('nn-reset');assert.equal(n.text('nn-epoch'),'0');n.set('nn-x',0);n.set('nn-y',0);n.click('nn-add');
  assert.match(n.text('nn-status'),en?/point added/:/ajouté/);
  n.click('nn-inspect');assert.match(n.text('nn-inspect-status'),/P\(B\)=.*%/);
- n.click('nn-play');assert.match(n.text('nn-status'),en?/training in progress/:/en cours/);n.click('nn-play');
+ n.click('nn-play');assert.match(n.text('nn-status'),en?/training in progress/:/en cours/);assert.equal(n.frames.length,1);n.frame(200);assert.ok(Number(n.text('nn-epoch'))>0);n.click('nn-play');n.frame(400);assert.equal(n.frames.length,0);
  assert.deepEqual(n.unexpected,[]);
  console.log('PASS',lang,'Neural interface controls');
  for(const [rel,script,id,expected] of [

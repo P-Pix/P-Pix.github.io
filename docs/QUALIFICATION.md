@@ -117,3 +117,16 @@ Les réserves V12 FINAL et V13 restent ouvertes. V14, V15 et V16 non réalisées
 | A14-08 | Conservation | VALIDÉ fichier : tous fichiers d'origine présents, ressources assets et demos/engine bit à bit identiques, tests existants réussis |
 
 V14 livrée, qualification partielle. Aucun taux de conformité. Les limites de V12 FINAL, V13 et V13.1 demeurent lorsque non levées. V15 puis V16 ; requalification navigateur et accessibilité assistée nécessaire avant verdict final.
+
+## V15 — qualification partielle
+| Critère | Statut | Preuve / réserve |
+|---|---|---|
+| Référence et poids des ressources | VALIDÉ (fichiers locaux) | PERFORMANCE.md, measure-resources.py : accueil FR −28 %, catalogue FR −49,7 %, six posters sans perte |
+| Chargements des démos et boucles | PARTIELLEMENT VALIDÉ | Node DOM simulé et WASM réel : chargement ScanGUI différé, pause/visibilité ; CPU, FPS et interactions réelles non mesurés |
+| SEO des 18 paires | VALIDÉ (structure statique) | check-v15.py : 36 entrées sitemap, alternates, métadonnées, images, JSON-LD, 404 ; indexation et partage réels non vérifiés |
+| Sécurité défensive | PARTIELLEMENT VALIDÉ | SECURITE.md : encodage, tests isolés, SRI Leaflet, recherche de secrets ; Plotly CVE-2023-46308 non corrigée, CSP non activée |
+| GitHub Pages | PARTIELLEMENT VALIDÉ | 107 ressources servies et comparées via HTTP local, MIME WASM/PDF ; configuration et déploiement réels non vérifiés |
+| Non-régression | VALIDÉ (suites locales) | Six suites existantes, deux nouvelles, intégrité des fichiers protégés |
+| Performance navigateur et réserves V13/V14 | BLOQUÉ | Chromium cible absente avant et après ; Lighthouse, Firefox et qualification réelle indisponibles |
+
+Les réserves antérieures demeurent, notamment données/médias historiques, liens externes, autorisation professionnelle, responsive et accessibilité navigateur, PDF non balisés et alternatives graphiques partielles. Aucun score Lighthouse, taux RGAA/WCAG ou score global recalculé. V15 livrée avec qualification partielle ; V16 doit reprendre les critères P0/P1 et toutes les réserves, et traiter la vulnérabilité historique avant recommandation de publication.

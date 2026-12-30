@@ -1,3 +1,10 @@
+// Encode untrusted text before interpolating it into an HTML template.
+function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, char => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[char]));
+}
+
 /**
  * Carte Interactive TWISTO
  * Affichage et recherche des arrêts du réseau de transport TWISTO à Caen
@@ -128,8 +135,8 @@ class CarteInteractiveTWISTO {
 
             marker.bindPopup(`
                 <div class="popup-content">
-                    <h3>${stop.name}</h3>
-                    ${stop.id ? `<p><strong>ID:</strong> ${stop.id}</p>` : ''}
+                    <h3>${escapeHtml(stop.name)}</h3>
+                    ${stop.id ? `<p><strong>ID:</strong> ${escapeHtml(stop.id)}</p>` : ''}
                     <p><strong>Coordonnées:</strong> ${stop.lat.toFixed(6)}, ${stop.lon.toFixed(6)}</p>
                 </div>
             `);
@@ -238,13 +245,20 @@ class CarteInteractiveTWISTO {
 
     highlightSearchTerm(text) {
         const searchInput = document.getElementById('search-input');
-        if (!searchInput) return text;
+        if (!searchInput) return escapeHtml(text);
 
         const query = searchInput.value.trim();
-        if (!query) return text;
+        if (!query) return escapeHtml(text);
 
-        const regex = new RegExp(`(${query})`, 'gi');
-        return text.replace(regex, '<mark>$1</mark>');
+        const lower = text.toLowerCase(), needle = query.toLowerCase();
+        let start = 0, index = lower.indexOf(needle), result = '';
+        while (index >= 0) {
+            result += escapeHtml(text.slice(start, index)) + '<mark>' +
+                escapeHtml(text.slice(index, index + query.length)) + '</mark>';
+            start = index + query.length;
+            index = lower.indexOf(needle, start);
+        }
+        return result + escapeHtml(text.slice(start));
     }
 
     clearSearchResults() {
@@ -421,7 +435,7 @@ class CarteInteractiveTWISTO {
         errorDiv.className = 'error-message';
         errorDiv.innerHTML = `
             <i class="fas fa-exclamation-triangle"></i>
-            <span>${message}</span>
+            <span>${escapeHtml(message)}</span>
         `;
         
         document.body.appendChild(errorDiv);

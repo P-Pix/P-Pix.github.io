@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://p-pix.github.io/demos/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/demos/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/demos/index.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/demos/neural/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/demos/neural/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/demos/neural/index.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/demos/tetris/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/demos/tetris/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/demos/tetris/index.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/demos/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/demos/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/demos/index.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/demos/neural/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/demos/neural/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/demos/neural/index.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/demos/tetris/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/demos/tetris/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/demos/tetris/index.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/src/html/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/contact.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/contact.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/src/html/cv.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/cv.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/cv.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/src/html/orchestration-ia.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/orchestration-ia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/orchestration-ia.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/src/html/projet-binary-log.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-binary-log.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-binary-log.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/src/html/projet-driver-bus.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-driver-bus.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-driver-bus.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/src/html/projet-embedded-driver.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-embedded-driver.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-embedded-driver.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/src/html/projet-mission-control.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-mission-control.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-mission-control.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/src/html/projet-neural.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-neural.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-neural.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/src/html/projet-scangui.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-scangui.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-scangui.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/src/html/projet-telemetrie.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-telemetrie.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-telemetrie.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/src/html/projet-tetris.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-tetris.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-tetris.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/src/html/projets-professionnels.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projets-professionnels.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projets-professionnels.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/src/html/projets.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projets.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projets.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/en/src/html/recherche-emploi.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/recherche-emploi.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/recherche-emploi.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/src/html/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/contact.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/contact.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/src/html/cv.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/cv.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/cv.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/src/html/orchestration-ia.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/orchestration-ia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/orchestration-ia.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/src/html/projet-binary-log.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-binary-log.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-binary-log.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/src/html/projet-driver-bus.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-driver-bus.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-driver-bus.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/src/html/projet-embedded-driver.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-embedded-driver.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-embedded-driver.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/src/html/projet-mission-control.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-mission-control.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-mission-control.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/src/html/projet-neural.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-neural.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-neural.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/src/html/projet-scangui.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-scangui.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-scangui.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/src/html/projet-telemetrie.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-telemetrie.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-telemetrie.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/src/html/projet-tetris.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-tetris.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-tetris.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/src/html/projets-professionnels.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projets-professionnels.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projets-professionnels.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/src/html/projets.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projets.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projets.html" />
+  </url>
+  <url>
+    <loc>https://p-pix.github.io/src/html/recherche-emploi.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/recherche-emploi.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/recherche-emploi.html" />
+  </url>
+</urlset>
