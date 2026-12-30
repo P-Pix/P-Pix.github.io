@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<meta content="Full Stack experience: design and development of internal business applications." name="description">
+<meta content="#ffffff" name="theme-color">
+<title>Business applications — Guillaume Lemonnier</title>
+<link href="../../../assets/images/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="../../../src/css/style.css" rel="stylesheet">
+<script defer src="../../../src/js/script.js"></script>
+<link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projets-professionnels.html"><link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projets-professionnels.html"><link rel="canonical" href="https://p-pix.github.io/en/src/html/projets-professionnels.html"><meta property="og:type" content="website"><meta property="og:title" content="Business applications — Guillaume Lemonnier"><meta property="og:description" content="Full Stack experience: design and development of internal business applications."><meta property="og:url" content="https://p-pix.github.io/en/src/html/projets-professionnels.html"><meta property="og:locale" content="en_GB"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:image" content="https://p-pix.github.io/assets/images/guillaume-lemonnier-2026.webp"><meta property="og:image:alt" content="Guillaume Lemonnier"></head>
+<body>
+<a class="skip-link" href="#contenu">Skip to content</a>
+<header class="site-header"><div class="shell header-inner">
+<a class="brand" href="../../index.html"><span aria-hidden="true" class="brand-mark">GL<span>.</span></span><span><strong>Guillaume Lemonnier</strong><small>Software developer</small></span></a>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu" class="menu-toggle" type="button"><span></span><span></span><span></span></button>
+<nav aria-label="Main navigation" class="primary-nav" id="primary-nav"><a href="../../index.html">Home</a><a aria-current="page" href="projets.html">Projects</a><a href="../../index.html#competences">Skills</a><a href="cv.html">Experience</a><a class="nav-cta" href="contact.html">Contact me <span aria-hidden="true">↗</span></a><span class="language-switch" role="group" aria-label="Language"><a href="../../../src/html/projets-professionnels.html" lang="fr" hreflang="fr" data-language-switch="" aria-label="Français">FR</a><span lang="en" aria-current="true">EN</span></span></nav>
+</div></header>
+<main class="case-page" id="contenu" tabindex="-1">
+<section class="hero page-hero"><div class="shell">
+<p class="eyebrow">Professional experience</p>
+<h1>From business need<br>to software.</h1>
+<p class="hero-summary">Two internal applications designed and developed at ARS Normandie. My role covers design, Full Stack development and maintenance, working with users and the infrastructure team.</p>
+<nav aria-label="Case studies" class="case-index"><a href="#gestion-rh">01 — HR management ↓</a><a href="#campagne">02 — Annual staff recognition ↓</a></nav>
+<p class="case-note">Anonymised overview: conceptual diagrams, no real data or internal source code.</p>
+</div></section>
+<section class="section case-rh" id="gestion-rh"><div class="shell">
+<p class="eyebrow">01 / Business application</p>
+<div class="case-opening"><h2>Connecting staff, positions and movements.</h2><p>The need: a coherent application to track assignments and headcount, consult relevant information and manage HR changes according to permissions.</p></div>
+<figure class="case-architecture"><figcaption>Conceptual architecture — simplified representation</figcaption>
+<ol><li><strong>Presentation</strong><span>React / TypeScript</span><p>Browsing, data entry and visualisation.</p></li><li><strong>Business logic</strong><span>NestJS / TypeScript</span><p>Validation, permissions and business operations.</p></li><li><strong>Persistence</strong><span>PostgreSQL</span><p>Relationships, transactions and history.</p></li></ol>
+</figure>
+<div class="case-reading"><aside><h3>My contribution</h3><p>Design and development of the application, from interface to database. Coordination with users and the infrastructure team.</p></aside><div>
+<h3>Design around business rules</h3><p>Staff, positions and assignments are related information. The server handles validation and business rules to maintain consistent behaviour across screens.</p>
+<h3>Protect the integrity of changes</h3><p>Transactions, version checks and history address concurrent changes and retain a record of updates. Soft deletion distinguishes removing information from permanently erasing it.</p>
+<h3>Restrict access to authorised scope</h3><p>Permissions and organisational scopes govern browsing and actions. Session management contributes to access protection.</p>
+<h3>Prepare for maintenance</h3><p>Testing and documentation accompany software changes. Coordination with infrastructure separates application development from server administration.</p>
+<p class="case-note">Acceptance test results, performance measurements and deployment details are not published here.</p>
+</div></div>
+</div></section>
+<section class="section case-campaign" id="campagne"><div class="shell">
+<p class="eyebrow">02 / Campaign application</p>
+<div class="case-opening"><h2>Organising an annual staff recognition campaign.</h2><p>The need: organise data entry, consultation within hierarchical scopes and reporting, while providing campaign administration.</p></div>
+<div class="campaign-story"><figure class="case-workflow"><figcaption>Simplified workflow</figcaption><ol><li><strong>Administer</strong><span>Prepare the campaign.</span></li><li><strong>Enter data</strong><span>Enter authorised information.</span></li><li><strong>Report</strong><span>Generate Excel exports.</span></li></ol><p>Notifications support the campaign stages.</p></figure><div>
+<h3>A Full Stack project</h3><p>I designed and developed the web application using HTML, CSS and JavaScript for the interface and Node.js for server-side processing.</p>
+<h3>Adapt software to users' work</h3><p>Data entry, hierarchical scopes, exports and notifications address campaign needs. Administration provides control of its operation.</p>
+<h3>Govern data and access</h3><p>Hierarchical scopes structure access to information. Exports provide business reporting; no real examples are reproduced here.</p>
+<h3>Support users</h3><p>User discussions and documentation are part of the project. Detailed acceptance testing, deployment and maintenance arrangements are not included in this public overview.</p>
+</div></div>
+</div></section>
+<section class="cta-section"><div class="shell cta-inner"><div><h2>Let's discuss your needs.</h2><p>I can explain my approach and technical decisions in an interview.</p></div><a class="button button-primary" href="contact.html">Contact me →</a></div></section>
+</main> <footer class="site-footer"><div class="shell footer-inner"><div><strong>Guillaume Lemonnier</strong><p>Software development · C / C++ / Full Stack</p></div><div class="footer-links"><a href="cv.html">Experience</a><a href="https://github.com/P-Pix" rel="noopener noreferrer" target="_blank">GitHub ↗</a><a href="contact.html">Contact</a></div><p>© 2026 · Caen, France</p></div></footer>
+</body>
+</html>

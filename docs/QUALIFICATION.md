@@ -1,0 +1,119 @@
+# Qualification V5
+| ID | Critère | Priorité | Méthode / attendu | Observé | Statut | Suite |
+|---|---|---|---|---|---|---|
+| Q01 | Archive et ressources | P0 | Extraction et liens locaux existants | 35 HTML, aucune cible locale manquante détectée | VALIDÉ | Retester après changements |
+| Q02 | Moteurs de démonstration | P0 | Tests Node existants | 10 tests et 2 moteurs réussis | VALIDÉ | Tester les interfaces navigateur |
+| Q03 | Benchmark | P1 | 10 références et rendu | 10 contenus indexés, pas de rendu | PARTIELLEMENT VALIDÉ | V6 |
+| Q04 | CV | P0 | CV adaptés aux cibles | CV C++ présent, autre PDF orienté doctorat | PARTIELLEMENT VALIDÉ | V11 |
+| Q05 | Identité visuelle | P0 | Rendu sans tableau de bord | Non examiné dans navigateur | À VÉRIFIER | V6 |
+| Q06 | Accessibilité, responsive, SEO, sécurité | P1 | Contrôles dédiés | Non qualifiés | À VÉRIFIER | V13–V15 |
+
+Les autres exigences du cahier des charges restent à vérifier. Pas de validation globale.
+
+## V6
+| ID | Critère | Statut | Preuve / limite |
+|---|---|---|---|
+| Q05 | Direction artistique | ANALYSÉ STATIQUEMENT | CSS partagé : titres, palette, composition, suppression des cadres décoratifs ; rendu non observé |
+| Q02 | Moteurs | VALIDÉ | 10 tests et 2 moteurs Node |
+| Q06 | Responsive | ANALYSÉ STATIQUEMENT | Seuils 900 et 600 px ; pas de test visuel |
+| Q03 | Benchmark visuel | À VÉRIFIER | Aucun nouveau site externe examiné |
+
+## V7
+| ID | Critère | Statut | Preuve / limite |
+|---|---|---|---|
+| Q07 | Accueil concis | VALIDÉ | 1015 à 263 mots ; quatre réalisations |
+| Q08 | Accès locaux accueil | VALIDÉ | Cibles et fragments vérifiés par script |
+| Q09 | Conservation des ressources | VALIDÉ | Comparaison binaire avec V6 hors accueil, CSS et documentation |
+| Q10 | Première impression et rendu | À VÉRIFIER | Chromium sans capture ; pas de test recruteur |
+| Q02 | Moteurs | VALIDÉ | 10 tests et 2 moteurs réussis |
+
+## V8
+| ID | Critère | Statut | Preuve / limite |
+|---|---|---|---|
+| Q11 | Deux études de cas | VALIDÉ | HTML, ancres conservées, architecture et parcours génériques |
+| Q12 | Confidentialité | ANALYSÉ STATIQUEMENT | Aucun code, capture ou donnée interne ajouté ; autorisation de publication à confirmer par le propriétaire |
+| Q13 | Tests et déploiement professionnels | PARTIELLEMENT VALIDÉ | Description générale ; preuves internes non publiées |
+| Q14 | Rendu des études de cas | À VÉRIFIER | Chromium sans capture |
+| Q09 | Conservation | VALIDÉ | Comparaison binaire avec V7 hors page professionnelle, CSS et suivi |
+
+## V9
+| Critère | Statut | Preuve / limite |
+|---|---|---|
+| Catalogue et huit études | ANALYSÉ STATIQUEMENT | Neuf HTML modifiés, compositions et diagrammes adaptés |
+| Sources natives | PARTIELLEMENT VALIDÉ | Documentation héritée ; tentative GitHub échouée (DNS), pas de nouvelle compilation native |
+| ScanGUI | PARTIELLEMENT VALIDÉ | Vidéo de tests et maquette existantes ; aucune capture GTK disponible |
+| Liens et ancres | VALIDÉ | Contrôle des neuf pages, aucun défaut local |
+| Moteurs | VALIDÉ | 10 tests et 2 moteurs WASM |
+| Rendu | À VÉRIFIER | Chromium sans capture |
+| Conservation | VALIDÉ | Comparaison binaire avec V8 hors neuf HTML, CSS et suivi |
+
+
+## V10
+V10 : VALIDÉ : compilation des trois WASM (identiques à V9), suites Node 10/10 et 2 moteurs, syntaxe JS, liens locaux et IDs des trois pages. ANALYSÉ STATIQUEMENT : guides, repli, clavier, pause. BLOQUÉ : Chromium timeout 7 s, aucun rendu. Mobile, lecteur écran, erreurs réseau et performance navigateur à vérifier. Pas de conformité RGAA revendiquée.
+
+## V11
+CV : VALIDÉ pour présence, PDF une page et liens locaux ; CV Full Stack rédigé à partir des CV existants et des études V8. CV C++ conservé ; CV doctoral conservé mais non recommandé. Rédaction : PARTIELLEMENT VALIDÉ, inventaire des 35 HTML et corrections ciblées, pas de relecture exhaustive des pages historiques. Parcours : simulation experte, pas de test utilisateur. Liens externes et rendu navigateur : À VÉRIFIER. Autorisation de publication professionnelle à confirmer.
+
+## V12
+PARTIELLEMENT VALIDÉ : 14 synthèses anglaises, navigation statique, métadonnées et liens alternatifs. Traduction intégrale, CV anglais, messages dynamiques et validation navigateur restent ouverts. Les liens vers les contenus français sont explicitement signalés. Aucun changement de moteur.
+
+## V12 FINAL — qualification ciblée (29/12/2026)
+
+| ID | Exigence / priorité | Méthode et attendu | Observé / preuve | Statut | Suite |
+|---|---|---|---|---|---|
+| I18N-01 | P0 source et conservation | ZIP CRC + comparaison binaire | Deux copies V12 identiques ; sources CPP, WASM, trois PDF FR et médias inchangés | VALIDÉ | Retester V13 |
+| I18N-02 | P0 équivalents détaillés | Relecture des textes et parité des structures | 17 paires, 8 fiches personnelles ; les 14 synthèses remplacées, 3 EN ajoutées | ANALYSÉ STATIQUEMENT | Relecture externe et rendu |
+| I18N-03 | P0 URL, ancres, ressources | tests/check-i18n.py, 52 HTML | 1180 liens locaux, 235 fragments ; zéro défaut détecté, parité anchors/structures d'intérêt | VALIDÉ | Contrôle HTTP réel |
+| I18N-04 | P0 sélecteur | Links natifs, requête et fragment | 34 pages, sélecteur réciproque ; harnais Node valide query/hash dans FR/EN | PARTIELLEMENT VALIDÉ | Clavier et sans JS réels ; query/hash sans JS non transportés |
+| I18N-05 | P0 huit démos FR/EN | verify-i18n.mjs + moteur réel dans Node | Scénarios STGS, MCPS, queue, LHBD, EDDS, ScanGUI, Tetris, Neural réussis dans deux langues ; 3 erreurs de chargement simulées par langue | PARTIELLEMENT VALIDÉ | Navigateur, Canvas réel, tactile, clavier |
+| I18N-06 | P0 CV | PDFs A4, texte, liens et rendu | 2 nouveaux PDF EN une page chacun, 2698 et 1826 caractères extraits ; 8 et 5 liens inspectés ; PDF FR inchangés | VALIDÉ pour fichier, rendu PDF et liens présents | Tester URL production après déploiement ; PDF/UA V14 |
+| I18N-07 | P1 lang et métadonnées | Contrôles lang et canonical/hreflang | 17 paires en/fr, titres/descriptions distincts, OG renseigné | VALIDÉ structurellement | Indexation/partage et SEO V15 |
+| I18N-08 | P1 parité visuelle | Rendu Chromium attendu | L'exécutable Chromium cible est absent ; aucune capture web | BLOQUÉ | V13 et contrôle visuel toutes pages principales |
+| I18N-09 | P1 contenu historique et médias | Préserver sans mélange non signalé | 18 HTML historiques FR ; liens FR indiqués ; vidéos originales signalées dans EN | PARTIELLEMENT VALIDÉ | Localisation éventuelle des archives et médias, non requise pour le périmètre principal |
+| I18N-10 | P0 non-régression moteurs | Node verify.mjs, verify-games.mjs avant/après | 10/10 et 2 moteurs, identité binaire | VALIDÉ | V13 |
+| I18N-11 | P1 confidentialité | Revue des traductions de cas professionnels | Aucune nouvelle donnée interne ou responsabilité ajoutée ; autorisation de publication inchangée à confirmer | ANALYSÉ STATIQUEMENT | V15 et validation propriétaire |
+
+La réalisation principale V12 est livrée ; la qualification navigateur et visuelle demeure **partielle**. Les CV anglais et textes principaux antérieurement manquants existent désormais. Aucun résultat de V13, V14, V15 ni de qualification finale V16 n'est acquis. Les réserves historiques (benchmark visuel, sources natives, confidentialité, tests navigateur, vérification liens externes) demeurent. Pas de note globale recalculée sans qualification complète.
+
+## V13 — responsive design (29/12/2026)
+
+| ID | Exigence / priorité | Méthode et attendu | Observé / preuve | Statut | Correction / suite |
+|---|---|---|---|---|---|
+| R13-01 | P0 source et intégrité | CRC, extraction, comparaison SHA-256 | 135 fichiers d'origine présents ; 35 protégés identiques | VALIDÉ | Aucun moteur, média ou PDF modifié |
+| R13-02 | P0 17 paires FR/EN, CV, liens | check-i18n.py et check-responsive.py | 52 HTML, 17 paires, 1180 références, 235 fragments, zéro défaut détecté ; cinq PDF identiques | VALIDÉ (statique) | Contrôle HTTP réel ouvert |
+| R13-03 | P0 navigation et sélecteur | Contrat CSS/JS, liens natifs, harnais query/hash | 34 pages avec viewport/menu/liens ; Node FR/EN PASS | PARTIELLEMENT VALIDÉ | Seuil 1100/1101 px ; clavier, sans JS réel, menu ouvert et focus à vérifier |
+| R13-04 | P0 compositions 320–1920 px | Revue CSS puis rendu aux huit largeurs | Grilles, titres, espaces, mots longs, figure et portrait adaptés dans le code ; aucun rendu | ANALYSÉ STATIQUEMENT | Captures et détection de débordements à exécuter |
+| R13-05 | P0 huit ateliers par langue | Tests WASM, DOM simulé, navigateur tactile | 10 scénarios, 2 moteurs, huit ateliers FR et EN réussis ; contrôles de lab adaptatifs | PARTIELLEMENT VALIDÉ | E2E et tactile physique restent à vérifier |
+| R13-06 | P1 trames, commandes, images | Revue CSS et structure DOM | 24 zones de code focusables ; monospace et scroll local | ANALYSÉ STATIQUEMENT | Clavier et lisibilité réelle non testés |
+| R13-07 | P0 Tetris / Neural orientations | DOM et moteurs, puis tests portrait/paysage | Tetris six actions rapprochées du plateau, Neural dimensions natives préservées, WASM identiques | PARTIELLEMENT VALIDÉ | Contrôles de rendu et interactions tactiles bloqués |
+| R13-08 | P1 zoom 125/150/200 % | Zoom réel et reflow | Aucune session Chromium ; test proxy préparé | BLOQUÉ | Exécuter le zoom réel sur un navigateur |
+| R13-09 | P0 qualification visuelle | Test Playwright avant/après, captures | Les deux tentatives échouent au lancement, binaire cible absent | BLOQUÉ | Exécuter tests/verify-responsive.py puis examiner les captures |
+
+Aucun score responsive ni note globale n'est recalculé. V13 **livrée, qualification partielle**. Les réserves V12 FINAL (médias originaux, historiques FR, liens externes, autorisation professionnelle, navigateur) sont conservées. V14, V15 et V16 restent à réaliser et qualifier.
+
+## V13.1 — complément éditorial demandé
+
+| Critère | Statut | Preuve / limite |
+|---|---|---|
+| Deux pages d'orchestration FR/EN, accessibles depuis accueil et parcours | VALIDÉ (structure statique) | `check-i18n.py` : 54 HTML, 18 paires, 1218 références, 241 fragments, zéro défaut détecté |
+| Réutilisation des styles et contraintes V13 | ANALYSÉ STATIQUEMENT | `check-responsive.py` : 36 pages, 24 blocs focusables ; aucun CSS ou JS de production modifié |
+| Fonctionnalités et moteurs existants | VALIDÉ | Tests Node 10 scénarios, 2 moteurs, 8 ateliers FR et EN ; identité binaire des fichiers moteurs |
+| Rendu de la nouvelle page, focus, zoom, tactile | BLOQUÉ | Chromium non exécutable ; aucune capture ni mesure de reflow |
+| Exactitude des affirmations | ANALYSÉ STATIQUEMENT | Méthode déclarée par l'auteur, exemple vérifiable du portfolio ; aucun benchmark ou gain chiffré inventé |
+
+Les réserves V12 FINAL et V13 restent ouvertes. V14, V15 et V16 non réalisées.
+
+## V14 — accessibilité ciblée (29/12/2026)
+
+| ID | Critère | Résultat et statut |
+|---|---|---|
+| A14-01 | Sémantique FR/EN et évitement | VALIDÉ statiquement : 36 pages, langue, H1, main focusable, ancres, ID et références ARIA vérifiés |
+| A14-02 | Clavier, navigation, focus | PARTIEL : CSS/JS corrigés, raccourcis Tetris et contrôles Node vérifiés ; navigateur et lecteur d'écran bloqués |
+| A14-03 | Contrastes et couleur | ANALYSÉ STATIQUEMENT : exemples corrigés et rapports calculés dans ACCESSIBILITE.md ; aucun audit pixel/complet |
+| A14-04 | Images, vidéos, canvas | PARTIEL : 32 images avec alt, 12 vidéos avec contrôle/description, 8 canvas nommés ; alternative visuelle exhaustive non validée |
+| A14-05 | Laboratoire | PARTIEL : 8 ateliers FR/EN, tests C++ WASM et DOM simulé, états/clavier/sonde ; test réel bloqué |
+| A14-06 | PDF | PARTIEL : 5 PDF intacts, texte extrait, aucun balisage ; ordre de lecture/PDF-UA non validés |
+| A14-07 | Responsive et zoom hérités | BLOQUÉ : échec réel au lancement Chromium, aucun viewport exécuté |
+| A14-08 | Conservation | VALIDÉ fichier : tous fichiers d'origine présents, ressources assets et demos/engine bit à bit identiques, tests existants réussis |
+
+V14 livrée, qualification partielle. Aucun taux de conformité. Les limites de V12 FINAL, V13 et V13.1 demeurent lorsque non levées. V15 puis V16 ; requalification navigateur et accessibilité assistée nécessaire avant verdict final.

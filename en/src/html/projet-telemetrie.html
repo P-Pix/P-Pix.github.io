@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<meta content="Personal C++20 project on Linux: simulated ground station, TCP/UDP reception, binary decoding, CRC verification and concurrent processing." name="description">
+<meta content="Guillaume Lemonnier" name="author">
+<title>Space Telemetry Ground Station — Guillaume Lemonnier</title>
+<link href="../../../src/css/style.css" rel="stylesheet">
+<script defer src="../../../src/js/script.js"></script>
+<link href="../../../assets/images/favicon.svg" rel="icon" type="image/svg+xml">
+<link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-telemetrie.html"><link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-telemetrie.html"><link rel="canonical" href="https://p-pix.github.io/en/src/html/projet-telemetrie.html"><meta property="og:type" content="website"><meta property="og:title" content="Space Telemetry Ground Station — Guillaume Lemonnier"><meta property="og:description" content="Personal C++20 project on Linux: simulated ground station, TCP/UDP reception, binary decoding, CRC verification and concurrent processing."><meta property="og:url" content="https://p-pix.github.io/en/src/html/projet-telemetrie.html"><meta property="og:locale" content="en_GB"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:image" content="https://p-pix.github.io/assets/images/guillaume-lemonnier-2026.webp"><meta property="og:image:alt" content="Guillaume Lemonnier"></head>
+<body class="personal-case case-telemetrie">
+<a class="skip-link" href="#contenu">Skip to content</a>
+<header class="site-header">
+<div class="shell header-inner">
+<a aria-label="Guillaume Lemonnier — home" class="brand" href="../../index.html">
+<span aria-hidden="true" class="brand-mark">GL<span>.</span></span>
+<span><strong>Guillaume Lemonnier</strong><small>Software developer</small></span>
+</a>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu" class="menu-toggle" type="button">
+<span></span><span></span><span></span>
+</button>
+<nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
+<a href="../../index.html">Home</a>
+<a aria-current="location" class="active" href="projets.html">Projects</a>
+<a href="../../index.html#competences">Skills</a>
+<a href="cv.html">Experience</a>
+<a class="nav-cta" href="contact.html">Contact me</a>
+<span class="language-switch" role="group" aria-label="Language"><a href="../../../src/html/projet-telemetrie.html" lang="fr" hreflang="fr" data-language-switch="" aria-label="Français">FR</a><span lang="en" aria-current="true">EN</span></span></nav>
+</div>
+</header>
+<main id="contenu" tabindex="-1">
+<section class="hero page-hero">
+<div class="shell hero-grid">
+<div class="reveal">
+<nav aria-label="Breadcrumb" class="breadcrumbs"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="projets.html">Projects</a><span aria-hidden="true">/</span><span aria-current="page">Telemetry</span></nav>
+<p class="eyebrow">01 · Personal project · Simulated telemetry</p>
+<h1>Space Telemetry <span>Ground Station</span></h1>
+<p class="hero-summary">From received bytes to usable data: a C++20 pipeline to receive, reassemble, validate and export telemetry frames from a simulator. It explores real networking challenges: TCP fragments, corrupted frames and degraded state.</p>
+<div class="hero-stack"><span>C++20</span><span>Linux / POSIX</span><span>TCP / UDP</span><span>CRC-32</span><span>Multithreading</span><span>CTest</span></div>
+<div class="hero-actions"><a class="button button-primary" href="https://github.com/P-Pix/cpp-space-telemetry-ground-station" rel="noopener noreferrer" target="_blank">View source code <span aria-hidden="true">↗</span></a><a class="button button-ghost" href="#architecture">Understand the architecture</a></div>
+</div>
+<aside aria-label="Demo preview" class="project-hero-art reveal"><figure class="v9-hero-media"><img alt="Demo: Space Telemetry Ground Station" src="../../../assets/demos/telemetry-poster.png"><figcaption>Excerpt from the supplied demo</figcaption></figure></aside>
+</div>
+</section>
+<nav aria-label="Project contents" class="project-nav">
+<div class="shell"><a href="#probleme">Challenge</a><a href="#architecture">Architecture</a><a href="#decisions">Technical decisions</a><a href="#demo">Demo</a><a href="#preuves">Code and tests</a><a href="#perimetre">Scope</a></div>
+</nav>
+<section class="section">
+<div class="shell project-layout">
+<article class="project-main">
+<section id="probleme"><p class="eyebrow">Challenge</p><h2>Recover reliable messages from a byte stream</h2><p>Received data must be checked before use. In TCP, reads do not necessarily correspond to message boundaries: the extractor retains fragments and waits for a complete frame. The decoder then checks structure and integrity.</p><p>Network reception and file replay feed the same decoding path. Keeping received bytes allows diagnostic inputs to be reproduced without another acquisition.</p></section>
+<section id="architecture"><p class="eyebrow">Architecture</p><h2>Separate reception, decoding and output</h2><figure class="v9-diagram v9-flow"><figcaption>Frame flow</figcaption><ol><li><span>TCP / UDP or STGF</span></li><li><span>Reassembly and queue</span></li><li><span>Workers: CRC and decoding</span></li><li><span>State and exports</span></li></ol><p>CRC validation and reassembly precede data use.</p></figure><p>Receivers pass frames to workers; validated <code>TelemetryFrame</code> objects then go to outputs. Explicit queue closure coordinates processing completion and thread shutdown.</p></section>
+<section id="decisions"><p class="eyebrow">Technical decisions</p><h2>Explicit checks at each boundary</h2><div class="decision-grid"><article class="decision"><span>01 / FORMAT</span><h3>Validate before decoding</h3><p>The synchronisation word, version, maximum length, received size and CRC are checked before exposing application values.</p></article><article class="decision"><span>02 / TCP</span><h3>Reassemble frames</h3><p>The extractor retains fragments and searches for the <code>STGS</code> marker to recover a boundary after noise.</p></article><article class="decision"><span>03 / MONITORING</span><h3>Make state observable</h3><p>A monitoring window combines rejects and critical telemetry to distinguish states <code>NOMINAL</code> and <code>DEGRADED</code>.</p></article><article class="decision"><span>04 / DIAGNOSTICS</span><h3>Replay the same bytes</h3><p>The STGF format stores frames so validation can be reused and incidents examined offline.</p></article></div></section>
+<section id="demo"><p class="eyebrow">Demo</p><h2>Generate and replay 24 frames</h2><p id="video-summary">The supplied recording shows an STGF file produced by the simulator, then replayed by the station with JSON export. The recording displays 24 frames received, decoded and written, with no rejects for this scenario.</p>
+<div class="demo-live-link"><div><span>Interactive demo</span><strong>C++20 adapter compiled to WebAssembly</strong><p>Explore a specific protocol behaviour locally without a server. The full Linux version remains available in the repository.</p></div><a class="button button-primary" href="../../demos/index.html?demo=telemetry">Try it now ↗</a></div><div class="demo-frame"><video aria-describedby="video-summary video-description" aria-label="Demo: Space Telemetry Ground Station" controls="" poster="../../../assets/demos/telemetry-poster.png" preload="metadata"><source src="../../../assets/demos/telemetry-demo.mp4" type="video/mp4"></source>Your browser does not support this video. <a href="../../../assets/demos/telemetry-demo.mp4">Open the video file</a>.</video><p class="demo-caption">Original recording; on-screen text may be in French. The case study above explains the scenario in English.</p><div class="demo-caption" id="video-description"><span>Silent original video. A written summary of the demonstration is provided in this section.</span><strong>STGF file → decoding → JSON</strong><span>Result displayed in the recording: 24 / 24 frames</span></div></div>
+<p>After compiling the executables as described in the repository README, run these two commands in sequence from their directory. No equipment connection is required.</p><h3>Produce and replay a frame dataset</h3>
+<div class="command-block"><pre tabindex="0"><code>./stgs_satellite_simulator --output-file frames.stgf --count 24 --rate 0
+./stgs_ground_station --replay frames.stgf --output telemetry.json</code></pre><button class="copy-button" type="button">Copy</button></div></section>
+<section id="preuves"><p class="eyebrow">Explore further</p><h2>Code, tests and documentation</h2><ul class="evidence-list"><li>Tests of reference CRC, encoding/decoding and marker, length or CRC errors.</li><li>TCP fragmentation and transition to degraded mode, then recovery.</li><li>Decoding pipeline benchmark, separate from network receive and disk write costs.</li><li>CMake/CTest configuration and CI describing Release build, CSV/JSON replay and a short benchmark.</li></ul><a class="text-link" href="https://github.com/P-Pix/cpp-space-telemetry-ground-station" rel="noopener noreferrer" target="_blank">Explore the repository and its README <span aria-hidden="true">↗</span></a><p class="v9-source-note">Native descriptions and results come from documentation already present in the portfolio. They do not constitute a new qualification of the native repository.</p></section>
+<section id="perimetre"><p class="eyebrow">Scope</p><h2>Project scope</h2><p>This personal project simulates the software part of a ground station using its own application protocol. It covers frame processing after transport; it does not perform radio reception or claim hard real-time guarantees.</p></section>
+<aside aria-label="Project facts" class="project-aside">
+<div class="fact-card"><h2>Technical details</h2><dl class="facts">
+<div><dt>Type</dt><dd>Software simulation</dd></div>
+<div><dt>Language</dt><dd>C++20</dd></div>
+<div><dt>Platform</dt><dd>Linux / POSIX</dd></div>
+<div><dt>Transport</dt><dd>TCP, UDP and file</dd></div>
+<div><dt>Outputs</dt><dd>CSV, JSON and logs</dd></div>
+</dl></div>
+<div class="fact-card"><h2>Skills demonstrated</h2><ul class="tag-list"><li>Binary decoding</li><li>POSIX sockets</li><li>Concurrency</li><li>Error handling</li><li>Diagnostics</li><li>Documentation</li></ul><a class="text-link" href="../../index.html#competences">View technical skills <span aria-hidden="true">→</span></a></div>
+</aside><a class="next-project" href="projet-mission-control.html"><div><small>Next project</small><strong>Command and monitoring server</strong></div><span aria-hidden="true">→</span></a>
+</article>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="shell footer-inner">
+<div><strong>Guillaume Lemonnier</strong><p>C++ · Linux · protocols · software engineering</p></div>
+<div class="footer-links"><a href="projets.html">All projects</a><a href="https://github.com/P-Pix" rel="noopener noreferrer" target="_blank">GitHub</a><a href="contact.html">Contact</a></div>
+<p>© 2026 · Caen, France</p>
+</div>
+</footer>
+</body>
+</html>

@@ -1,6 +1,9 @@
 /* Neural C++ WASM: UI, dataset generator and visualization only. */
 (() => {
   'use strict';
+  const isEnglish = document.documentElement.lang === 'en';
+  const tr = (fr, en) => isEnglish ? en : fr;
+  const scriptURL = document.currentScript.src;
   const $ = id => document.getElementById(id);
   const canvas=$('nn-canvas'),ctx=canvas.getContext('2d'),chart=$('nn-chart'),chartCtx=chart.getContext('2d');
   const netCanvas=$('nn-network'),netCtx=netCanvas.getContext('2d');
@@ -38,7 +41,7 @@
   }
   function regenerate(){
     if(!e)return;
-    running=false;setText('nn-play','▶ Entraîner');
+    running=false;setText('nn-play',tr("▶ Entraîner","▶ Train"));
     e.nn_clear_samples();
     const layers=Number($('nn-layers').value),rate=Number($('nn-rate').value);
     e.nn_reset(layers,rate,2026);
@@ -46,17 +49,18 @@
     for(const p of points)e.nn_add_point(p.x,p.y,p.label,p.isTest?1:0);
     history=[];recordHistory();drawPending=true;
     setText('nn-arch',layers===1?'2 → 8 → 1':'2 → 8 → 8 → 1');
-    status('Nouveau dataset généré. Appuyez sur Entraîner pour voir la frontière évoluer.');
+    status(tr("Nouveau dataset généré. Appuyez sur Entraîner pour voir la frontière évoluer.","New dataset generated. Press Train to watch the boundary evolve."));
     render();
   }
   function recordHistory(){if(!e)return;history.push({epoch:e.nn_epoch(),loss:e.nn_loss(0)});if(history.length>240)history.shift();}
   function metrics(){
     if(!e)return;
-    setText('nn-epoch',e.nn_epoch());setText('nn-accuracy',`${(e.nn_accuracy(1)*100).toFixed(1).replace('.',',')} %`);
-    setText('nn-loss',e.nn_loss(1).toFixed(3).replace('.',','));
+    setText('nn-epoch',e.nn_epoch());setText('nn-accuracy',`${(e.nn_accuracy(1)*100).toFixed(1).replace('.',isEnglish ? '.' : ',')} %`);
+    setText('nn-loss',e.nn_loss(1).toFixed(3).replace('.',isEnglish ? '.' : ','));
+    setText('nn-train-loss',tr('Perte entraînement actuelle : ','Current training loss: ')+e.nn_loss(0).toFixed(3).replace('.',isEnglish ? '.' : ','));
   }
   function drawHeat(){
-    const n=e.nn_compute_field(res);if(n!==res*res)throw Error('Carte de probabilité invalide.');
+    const n=e.nn_compute_field(res);if(n!==res*res)throw Error(tr("Carte de probabilité invalide.","Invalid probability map."));
     const src=new Uint8Array(e.memory.buffer,e.nn_field_ptr(),n);
     const image=heatCtx.createImageData(res,res);
     for(let i=0;i<n;i++){
@@ -82,8 +86,11 @@
       for(let i=0;i+1<edges.length;i+=2){ctx.moveTo((edges[i][0]+.5)*cell,(edges[i][1]+.5)*cell);ctx.lineTo((edges[i+1][0]+.5)*cell,(edges[i+1][1]+.5)*cell);}
     }ctx.stroke();
     for(const p of points){let x=(p.x+1.8)/3.6*520,y=(1.8-p.y)/3.6*520;
-      ctx.beginPath();ctx.arc(x,y,p.isTest?3.6:4.4,0,2*Math.PI);
-      ctx.fillStyle=p.label===0?'#337cbc':'#dd865b';ctx.fill();
+      const r=p.isTest?3.6:4.4;
+      ctx.beginPath();
+      if(p.label===0)ctx.arc(x,y,r,0,2*Math.PI);
+      else ctx.rect(x-r,y-r,2*r,2*r);
+      ctx.fillStyle=p.label===0?'#1e5d91':'#994721';ctx.fill();
       ctx.strokeStyle=p.isTest?'rgba(255,255,255,.65)':'#fff';ctx.lineWidth=p.isTest?1:1.5;ctx.stroke();
     }
   }
@@ -101,16 +108,18 @@
     }
     for(let l=0;l<L-1;l++)for(let j=0;j<nodes[l+1].length;j++)for(let i=0;i<nodes[l].length;i++){
       const weight=e.nn_weight(l,j,i),a=nodes[l][i],b=nodes[l+1][j];
-      netCtx.strokeStyle=weight<0?'rgba(224,124,105,.44)':'rgba(56,120,183,.44)';
+      netCtx.strokeStyle=weight<0?'#99502f':'#34668d';
+      netCtx.setLineDash(weight<0?[4,3]:[]);
       netCtx.lineWidth=Math.min(2.7,0.6+Math.abs(weight)*1.1);
       netCtx.beginPath();netCtx.moveTo(a.x+8,a.y);netCtx.lineTo(b.x-8,b.y);netCtx.stroke();
     }
+    netCtx.setLineDash([]);
     netCtx.font='12px ui-monospace,Consolas,monospace';
     nodes.forEach((layer,l)=>{layer.forEach(({x,y,v},j)=>{
       netCtx.beginPath();netCtx.arc(x,y,8,0,Math.PI*2);
       netCtx.fillStyle=v>=0?'#548dc1':'#df9a78';netCtx.fill();
       netCtx.strokeStyle='#fff';netCtx.lineWidth=2;netCtx.stroke();
-    });netCtx.textAlign='center';netCtx.fillStyle='#67809b';netCtx.fillText(l===0?'INPUT':l===L-1?'OUTPUT':`HIDDEN ${l}`,layer[0].x,18);});
+    });netCtx.textAlign='center';netCtx.fillStyle='#465c5c';netCtx.fillText(l===0?tr('ENTRÉE','INPUT'):l===L-1?tr('SORTIE','OUTPUT'):`${tr('CACHÉE','HIDDEN')} ${l}`,layer[0].x,18);});
     netCtx.textAlign='left';
   }
   function drawChart(){
@@ -118,40 +127,49 @@
     const margin={left:44,right:14,top:16,bottom:30};const cw=width-margin.left-margin.right,ch=height-margin.top-margin.bottom;
     chartCtx.strokeStyle='#dfe8f1';chartCtx.lineWidth=1;
     for(let i=0;i<=4;i++){const y=margin.top+i*ch/4;chartCtx.beginPath();chartCtx.moveTo(margin.left,y);chartCtx.lineTo(width-margin.right,y);chartCtx.stroke();}
-    chartCtx.fillStyle='#69839b';chartCtx.font='12px ui-monospace, monospace';
+    chartCtx.fillStyle='#465c5c';chartCtx.font='12px ui-monospace, monospace';
     const maxLoss=Math.max(.8,...history.map(v=>v.loss))*1.08;
     for(let i=0;i<=4;i++)chartCtx.fillText((maxLoss*(1-i/4)).toFixed(2),5,margin.top+i*ch/4+4);
     chartCtx.fillText('0',margin.left,height-9);
-    chartCtx.fillText(`ÉPOQUE ${e?e.nn_epoch():0}`,width-135,height-9);
+    chartCtx.fillText(`${tr('ÉPOQUE','EPOCH')} ${e?e.nn_epoch():0}`,width-135,height-9);
     if(!history.length)return;
     let first=history[0].epoch,lastEpoch=history[history.length-1].epoch;
     chartCtx.strokeStyle='#357fba';chartCtx.lineWidth=2.4;chartCtx.beginPath();
     history.forEach((d,i)=>{const x=margin.left+(lastEpoch===first?0:(d.epoch-first)/(lastEpoch-first))*cw,y=margin.top+ch*(1-d.loss/maxLoss);if(i===0)chartCtx.moveTo(x,y);else chartCtx.lineTo(x,y);});chartCtx.stroke();
   }
-  function render(){if(!e)return;try{drawHeat();drawNetwork();drawChart();metrics();drawPending=false;}catch(error){status(`Erreur de rendu : ${error.message}`,true);console.error(error);}}
+  function render(){if(!e)return;try{drawHeat();drawNetwork();drawChart();metrics();drawPending=false;}catch(error){status(`${tr('Erreur de rendu :','Rendering error:')} ${error.message}`,true);console.error(error);}}
   function step(epochs=10){if(!e)return;e.nn_train(epochs);recordHistory();drawPending=true;render();}
-  $('nn-step').addEventListener('click',()=>{if(!e)return;running=false;setText('nn-play','▶ Entraîner');step(10);status('10 époques effectuées par le moteur C++.');});
-  $('nn-play').addEventListener('click',()=>{if(!e)return;running=!running;setText('nn-play',running?'⏸ Suspendre':'▶ Entraîner');status(running?'Entraînement C++ en cours.':'Entraînement suspendu.');});
+  $('nn-step').addEventListener('click',()=>{if(!e)return;running=false;setText('nn-play',tr("▶ Entraîner","▶ Train"));step(10);status(tr("10 époques effectuées par le moteur C++.","10 epochs completed by the C++ engine."));});
+  $('nn-play').addEventListener('click',()=>{if(!e)return;running=!running;setText('nn-play',running?tr("⏸ Suspendre","⏸ Pause"):tr("▶ Entraîner","▶ Train"));status(running?tr("Entraînement C++ en cours.","C++ training in progress."):tr("Entraînement suspendu.","Training paused."));});
   $('nn-reset').addEventListener('click',regenerate);
   $('nn-generate').addEventListener('click',regenerate);
-  $('nn-noise').addEventListener('input',()=>setText('nn-noise-value',Number($('nn-noise').value).toFixed(2).replace('.',',')));
+  $('nn-noise').addEventListener('input',()=>setText('nn-noise-value',Number($('nn-noise').value).toFixed(2).replace('.',isEnglish ? '.' : ',')));
   function toCoord(event){const rect=canvas.getBoundingClientRect();let x=clamp((event.clientX-rect.left)/rect.width,0,1),y=clamp((event.clientY-rect.top)/rect.height,0,1);return {x:-1.8+3.6*x,y:1.8-3.6*y};}
-  canvas.addEventListener('click',event=>{
-    if(!e)return;const {x,y}=toCoord(event),label=Number($('nn-class').value);
-    if(!e.nn_add_point(x,y,label,0)){status('Nombre maximum de 512 points atteint.',true);return;}
-    points.push({x,y,label,isTest:false});status(`Point de classe ${label===0?'A':'B'} ajouté à l'entraînement.`);drawPending=true;render();
+  function addPoint(x,y){
+    if(!e)return;const label=Number($('nn-class').value);
+    if(!e.nn_add_point(x,y,label,0)){status(tr("Nombre maximum de 512 points atteint.","Maximum of 512 points reached."),true);return;}
+    points.push({x,y,label,isTest:false});status(tr(`Point de classe ${label===0?'A':'B'} ajouté à l'entraînement.`, `Class ${label===0?'A':'B'} point added to training.`));drawPending=true;render();
+  }
+  canvas.addEventListener('click',event=>{const {x,y}=toCoord(event);addPoint(x,y);});
+  $('nn-add').addEventListener('click',()=>{const x=$('nn-x'),y=$('nn-y');if(!x.reportValidity()||!y.reportValidity()||x.value===''||y.value==='')return;addPoint(Number(x.value),Number(y.value));});
+  $('nn-inspect').addEventListener('click',()=>{
+    if(!e)return;const x=$('nn-x'),y=$('nn-y');
+    if(!x.reportValidity()||!y.reportValidity()||x.value===''||y.value==='')return;
+    probeX=Number(x.value);probeY=Number(y.value);
+    const message=`x=${probeX.toFixed(2)}, y=${probeY.toFixed(2)} → P(B)=${(e.nn_predict(probeX,probeY)*100).toFixed(1)} %`;
+    setText('nn-probe',message);setText('nn-inspect-status',message);drawNetwork();
   });
   canvas.addEventListener('pointermove',event=>{if(!e)return;const {x,y}=toCoord(event);probeX=x;probeY=y;setText('nn-probe',`x=${x.toFixed(2)}, y=${y.toFixed(2)} → P(B)=${(e.nn_predict(x,y)*100).toFixed(1)} %`);drawNetwork();});
-  canvas.addEventListener('pointerleave',()=>setText('nn-probe','Survolez la carte pour inspecter P(classe B).'));
+  canvas.addEventListener('pointerleave',()=>setText('nn-probe',tr("Survolez la carte pour inspecter P(classe B).","Hover over the map to inspect P(class B).")));
   function frame(time){if(e&&!document.hidden){if(running&&time-last>100){e.nn_train(Number($('nn-speed').value));recordHistory();drawPending=true;last=time;}if(drawPending)render();}requestAnimationFrame(frame);}
   async function init(){
-    try{const response=await fetch('../engine/neural.wasm');if(!response.ok)throw new Error(`HTTP ${response.status}`);
+    try{const response=await fetch(new URL('../engine/neural.wasm', scriptURL));if(!response.ok)throw new Error(`HTTP ${response.status}`);
       const imports={env:{js_exp:Math.exp,js_tanh:Math.tanh,js_log:Math.log,js_sqrt:Math.sqrt}};
       const {instance}=await WebAssembly.instantiate(await response.arrayBuffer(),imports);e=instance.exports;
-      $('nn-led').classList.add('ready');setText('nn-engine','Moteur C++ actif');
-      for(const id of ['nn-play','nn-step','nn-reset','nn-generate'])$(id).disabled=false;
+      $('nn-led').classList.add('ready');setText('nn-engine',tr("Moteur C++ actif","C++ engine active"));
+      for(const id of ['nn-play','nn-step','nn-reset','nn-generate','nn-add','nn-inspect'])$(id).disabled=false;
       regenerate();
-    }catch(error){setText('nn-engine','WASM indisponible');status(`Chargement impossible : ${error.message}. Utilisez HTTP, pas file://.`,true);console.error(error);}
+    }catch(error){$('nn-fallback').hidden=false;setText('nn-engine',tr("WASM indisponible","WASM unavailable"));status(tr(`Chargement impossible : ${error.message}. Utilisez HTTP, pas file://.`, `Loading failed: ${error.message}. Use HTTP, not file://.`),true);console.error(error);}
   }
   requestAnimationFrame(frame);init();
 })();

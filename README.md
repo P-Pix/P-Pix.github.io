@@ -130,3 +130,7 @@ Voir [ARCHITECTURE.md](ARCHITECTURE.md) pour les responsabilités et les choix d
 ## Licence
 
 Voir [LICENSE](LICENSE).
+
+## Internationalisation (V12 FINAL)
+
+Le site principal est disponible en français et anglais. Les pages anglaises sont sous `en/` avec les mêmes chemins relatifs à la langue, en conservant les ressources partagées. Servir la racine du site sur HTTP pour les démos WASM. La méthode de maintenance et les limites de validation sont dans [docs/INTERNATIONALISATION.md](docs/INTERNATIONALISATION.md). Tests supplémentaires : `python3 tests/check-i18n.py` et `node demos/tests/verify-i18n.mjs` (Node et Python/lxml, hors navigateur).

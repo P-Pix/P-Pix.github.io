@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<meta content="Personal C++20 project on Linux: multi-client TCP server, sessions, state machine, RAII socket management and HTTP monitoring." name="description">
+<meta content="Guillaume Lemonnier" name="author">
+<title>Command and monitoring server — Guillaume Lemonnier</title>
+<link href="../../../src/css/style.css" rel="stylesheet">
+<script defer src="../../../src/js/script.js"></script>
+<link href="../../../assets/images/favicon.svg" rel="icon" type="image/svg+xml">
+<link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-mission-control.html"><link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-mission-control.html"><link rel="canonical" href="https://p-pix.github.io/en/src/html/projet-mission-control.html"><meta property="og:type" content="website"><meta property="og:title" content="Command and monitoring server — Guillaume Lemonnier"><meta property="og:description" content="Personal C++20 project on Linux: multi-client TCP server, sessions, state machine, RAII socket management and HTTP monitoring."><meta property="og:url" content="https://p-pix.github.io/en/src/html/projet-mission-control.html"><meta property="og:locale" content="en_GB"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:image" content="https://p-pix.github.io/assets/images/guillaume-lemonnier-2026.webp"><meta property="og:image:alt" content="Guillaume Lemonnier"></head>
+<body class="personal-case case-mission-control">
+<a class="skip-link" href="#contenu">Skip to content</a>
+<header class="site-header">
+<div class="shell header-inner">
+<a aria-label="Guillaume Lemonnier — home" class="brand" href="../../index.html">
+<span aria-hidden="true" class="brand-mark">GL<span>.</span></span>
+<span><strong>Guillaume Lemonnier</strong><small>Software developer</small></span>
+</a>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu" class="menu-toggle" type="button">
+<span></span><span></span><span></span>
+</button>
+<nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
+<a href="../../index.html">Home</a>
+<a aria-current="location" class="active" href="projets.html">Projects</a>
+<a href="../../index.html#competences">Skills</a>
+<a href="cv.html">Experience</a>
+<a class="nav-cta" href="contact.html">Contact me</a>
+<span class="language-switch" role="group" aria-label="Language"><a href="../../../src/html/projet-mission-control.html" lang="fr" hreflang="fr" data-language-switch="" aria-label="Français">FR</a><span lang="en" aria-current="true">EN</span></span></nav>
+</div>
+</header>
+<main id="contenu" tabindex="-1">
+<section class="hero page-hero">
+<div class="shell hero-grid">
+<div class="reveal">
+<nav aria-label="Breadcrumb" class="breadcrumbs"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="projets.html">Projects</a><span aria-hidden="true">/</span><span aria-current="page">Command and control</span></nav>
+<p class="eyebrow">02 · Personal project · Concurrent server</p>
+<h1>Command and<br><span>monitoring server</span></h1>
+<p class="hero-summary">Mission Control Protocol Server is a multi-client TCP server in C++20. It separates sessions, handles a connection and authentication sequence, manages simulated mission state and exposes HTTP monitoring.</p>
+<div class="hero-stack"><span>C++20</span><span>TCP</span><span>std::jthread</span><span>RAII</span><span>HTTP / JSON</span><span>CTest</span></div>
+<div class="hero-actions"><a class="button button-primary" href="https://github.com/P-Pix/cpp-mission-control-protocol-server" rel="noopener noreferrer" target="_blank">View source code <span aria-hidden="true">↗</span></a><a class="button button-ghost" href="#architecture">Understand the architecture</a></div>
+</div>
+<aside aria-label="Demo preview" class="project-hero-art reveal"><figure class="v9-hero-media"><img alt="Demo: Command and monitoring server" src="../../../assets/demos/mission-poster.png"><figcaption>Excerpt from the supplied demo</figcaption></figure></aside>
+</div>
+</section>
+<nav aria-label="Project contents" class="project-nav">
+<div class="shell"><a href="#probleme">Challenge</a><a href="#architecture">Architecture</a><a href="#decisions">Technical decisions</a><a href="#demo">Demo</a><a href="#preuves">Code and tests</a><a href="#perimetre">Scope</a></div>
+</nav>
+<section class="section">
+<div class="shell project-layout">
+<article class="project-main">
+<section id="probleme"><p class="eyebrow">Challenge</p><h2>Serve multiple clients with consistent shared state</h2><p>Each client has its own connection, authentication and streaming state. Mission mode and monitoring counters are shared. The architecture therefore separates session context from data shared across threads.</p><p>Command rules do not depend on sockets. A protocol line becomes a typed command, then the processor applies rules and builds the response. This separation makes application behaviour testable without opening a connection.</p></section>
+<section id="architecture"><p class="eyebrow">Architecture</p><h2>A command core independent of the network</h2><figure class="v9-diagram v9-exchange"><figcaption>Client–server exchanges</figcaption><ol><li><span>TCP clients</span></li><li><span>Sessions and parser</span></li><li><span>CommandProcessor</span></li><li><span>Shared state / monitoring</span></li></ol><p>Sessions pass commands to the core; responses return to clients.</p></figure><p>Descriptors are encapsulated in <code>UniqueFd</code>. Threads use <code>std::jthread</code> and stop tokens; <code>ServerState</code> centralises atomic counters and composite data protected by mutexes.</p></section>
+<section id="decisions"><p class="eyebrow">Technical decisions</p><h2>Make responsibilities clear</h2><div class="decision-grid"><article class="decision"><span>01 / TESTABILITY</span><h3>Test commands in isolation</h3><p>The parser produces a typed command and the processor operates on an explicit context independent of networking.</p></article><article class="decision"><span>02 / RESOURCES</span><h3>Encapsulate sockets</h3><p>The RAII class owns the descriptor and manages closure. Prohibiting copying avoids ambiguous ownership.</p></article><article class="decision"><span>03 / CONCURRENCY</span><h3>Separate state</h3><p>Session-specific information stays local. Simple counters and composite data use appropriate synchronisation mechanisms.</p></article><article class="decision"><span>04 / OBSERVABILITY</span><h3>Expose diagnostics</h3><p>Logs describe events and the route <code>/status</code> provides JSON status for monitoring.</p></article></div></section>
+<section id="demo"><p class="eyebrow">Demo</p><h2>Commands, authentication and state machine</h2><p id="video-summary">The supplied recording shows six test scenarios for the server core: valid or invalid commands, serialisation, connection sequence, mode changes, streaming and shared state.</p>
+<div class="demo-live-link"><div><span>Interactive demo</span><strong>C++20 adapter compiled to WebAssembly</strong><p>Explore a specific protocol behaviour locally without a server. The full Linux version remains available in the repository.</p></div><a class="button button-primary" href="../../demos/index.html?demo=mission">Try it now ↗</a></div><div class="demo-frame"><video aria-describedby="video-summary video-description" aria-label="Demo: Command and monitoring server" controls="" poster="../../../assets/demos/mission-poster.png" preload="metadata"><source src="../../../assets/demos/mission-demo.mp4" type="video/mp4"></source>Your browser does not support this video. <a href="../../../assets/demos/mission-demo.mp4">Open the video file</a>.</video><p class="demo-caption">Original recording; on-screen text may be in French. The case study above explains the scenario in English.</p><div class="demo-caption" id="video-description"><span>Silent original video. A written summary of the demonstration is provided in this section.</span><strong>MCPS core test suite</strong><span>Result displayed in the recording: 6 successful scenarios</span></div></div>
+<p>After compiling as described in the README, start the server in one terminal. The second area describes protocol messages to send from the repository's client in another session; these are not shell commands. The token below is a demo example.</p><h3>Server terminal</h3>
+<div class="command-block"><pre tabindex="0"><code>./mcps_server --port 5555 --token mission-secret --monitor-port 8080</code></pre><button class="copy-button" type="button">Copy</button></div><h3>Client message sequence</h3>
+<div class="command-block"><pre tabindex="0"><code>CONNECT GROUND-01
+AUTH mission-secret
+GET_STATUS
+SET_MODE ACTIVE
+QUIT</code></pre><button class="copy-button" type="button">Copy</button></div></section>
+<section id="preuves"><p class="eyebrow">Explore further</p><h2>Code, tests and documentation</h2><ul class="evidence-list"><li>Documented commands: <code>CONNECT</code>, <code>AUTH</code>, <code>GET_STATUS</code>, <code>START_STREAM</code>, <code>SET_MODE</code>, <code>PING</code>, <code>HELP</code> and <code>QUIT</code>.</li><li>Tests of invalid commands and privileged access before authentication.</li><li>Signal handling <code>SIGINT</code>/<code>SIGTERM</code>, thread lifecycles and socket ownership.</li><li>Separation of parser, command processor, network sessions and monitoring.</li></ul><a class="text-link" href="https://github.com/P-Pix/cpp-mission-control-protocol-server" rel="noopener noreferrer" target="_blank">Explore the repository and its README <span aria-hidden="true">↗</span></a><p class="v9-source-note">Native descriptions and results come from documentation already present in the portfolio. They do not constitute a new qualification of the native repository.</p></section>
+<section id="perimetre"><p class="eyebrow">Scope</p><h2>Project scope</h2><p>This server is a personal command-and-control demonstrator. Mission state is simulated. Token authentication exercises session rules; it is not a complete security solution for an Internet-facing service.</p></section>
+<aside aria-label="Project facts" class="project-aside">
+<div class="fact-card"><h2>Technical details</h2><dl class="facts">
+<div><dt>Type</dt><dd>Software demonstrator</dd></div>
+<div><dt>Language</dt><dd>C++20</dd></div>
+<div><dt>Transport</dt><dd>TCP + HTTP</dd></div>
+<div><dt>Concurrency</dt><dd>jthread, atomics, mutexes</dd></div>
+<div><dt>Interface</dt><dd>CLI + JSON</dd></div>
+</dl></div>
+<div class="fact-card"><h2>Skills demonstrated</h2><ul class="tag-list"><li>Multi-client server</li><li>State machine</li><li>RAII</li><li>Synchronisation</li><li>Signal handling</li><li>Monitoring</li></ul><a class="text-link" href="../../index.html#competences">View technical skills <span aria-hidden="true">→</span></a></div>
+</aside><a class="next-project" href="projet-binary-log.html"><div><small>Next project</small><strong>Multithreaded binary log recorder</strong></div><span aria-hidden="true">→</span></a>
+</article>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="shell footer-inner">
+<div><strong>Guillaume Lemonnier</strong><p>C++ · Linux · protocols · software engineering</p></div>
+<div class="footer-links"><a href="projets.html">All projects</a><a href="https://github.com/P-Pix" rel="noopener noreferrer" target="_blank">GitHub</a><a href="contact.html">Contact</a></div>
+<p>© 2026 · Caen, France</p>
+</div>
+</footer>
+</body>
+</html>

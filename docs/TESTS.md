@@ -1,0 +1,123 @@
+OK crc32 canonical vector
+OK STGS wire format and 64-bit timestamp
+OK STGS corruption rejected
+OK STGS bounds enforced
+OK LHBD frame big-endian and CRC
+OK LHBD corruption rejected
+OK EDDS frame little-endian and CRC
+OK EDDS corruption rejected
+OK MCPS session and permission checks
+OK queue capacity FIFO and nonblocking try push
+PASS 10 tests
+OK Tetris: 7-bag/rotations/hold/drop/AI and board
+OK Neural (1 hidden layers): test loss 0.748 -> 0.006, acc 1.00
+OK Neural (2 hidden layers): test loss 0.726 -> 0.004, acc 1.00
+PASS 2 WASM game engines
+
+Tests exécutés avec Node. Contrôle statique des chemins locaux HTML : aucune cible manquante détectée avant les deux corrections textuelles. Aucun test navigateur, Lighthouse ou lien externe exécuté.
+
+Contre-verification V5 : node demos/tests/verify.mjs (10/10) et node demos/tests/verify-games.mjs (2/2) executes a nouveau avant corrections lexicales HTML.
+
+## V6 — exécution
+OK crc32 canonical vector
+OK STGS wire format and 64-bit timestamp
+OK STGS corruption rejected
+OK STGS bounds enforced
+OK LHBD frame big-endian and CRC
+OK LHBD corruption rejected
+OK EDDS frame little-endian and CRC
+OK EDDS corruption rejected
+OK MCPS session and permission checks
+OK queue capacity FIFO and nonblocking try push
+PASS 10 tests
+OK Tetris: 7-bag/rotations/hold/drop/AI and board
+OK Neural (1 hidden layers): test loss 0.748 -> 0.006, acc 1.00
+OK Neural (2 hidden layers): test loss 0.726 -> 0.004, acc 1.00
+PASS 2 WASM game engines
+CSS : analyse tinycss2 de premier niveau sans erreur. Chromium headless : tentative de capture avant modification, délai dépassé, aucune image produite. Aucun contrôle visuel ni Lighthouse. Tous les fichiers d'origine hors CSS et documentation sont inchangés.
+
+## V7
+- node demos/tests/verify.mjs : PASS 10 tests.
+- node demos/tests/verify-games.mjs : PASS 2 WASM game engines.
+- Contrôle statique des chemins et fragments de l'accueil : aucune cible manquante.
+- CSS : analyse tinycss2 premier niveau sans erreur.
+- Comparaison binaire V6 avant mise à jour des rapports : seuls index.html et src/css/style.css modifiés.
+- Chromium headless : aucune capture produite ; rendu et responsive non validés.
+
+## V8
+- `node demos/tests/verify.mjs` : PASS 10 tests.
+- `node demos/tests/verify-games.mjs` : PASS 2 WASM game engines.
+- BeautifulSoup : liens locaux et fragments de la page professionnelle présents, identifiants uniques.
+- tinycss2 : aucune erreur de premier niveau.
+- Comparaison binaire avant mise à jour documentaire : seuls la page professionnelle et le CSS diffèrent de V7.
+- Chromium headless : aucune capture produite dans le délai de 8 secondes ; rendu non validé.
+- Ces tests portent sur le portfolio, pas sur les logiciels professionnels décrits.
+
+## V9
+- `node demos/tests/verify.mjs` : PASS 10 tests.
+- `node demos/tests/verify-games.mjs` : PASS 2 WASM game engines.
+- BeautifulSoup : identifiants uniques, liens, ressources et fragments locaux des neuf pages sans erreur.
+- tinycss2 : aucune erreur de syntaxe au premier niveau (pas de validation complète des propriétés).
+- Comparaison binaire V8 : seuls neuf HTML et CSS modifiés avant documentation.
+- Chromium headless : délai dépassé, aucune capture ; pas de validation visuelle.
+- Git ls-remote GitHub : résolution DNS impossible ; sources natives non revérifiées.
+
+
+## V10
+V10 : avant/après node demos/tests/verify.mjs (10/10), node demos/tests/verify-games.mjs (2 moteurs). sh demos/engine/build.sh et sh demos/engine/build-games.sh : succès, binaires identiques à V9. node --check sur les trois scripts : succès. BeautifulSoup : liens locaux et IDs uniques des trois pages. Chromium headless HTTP : timeout 124, aucune capture. Aucun test interactif navigateur ni compilation des applications natives.
+
+## V11
+Avant et après : node demos/tests/verify.mjs (10/10), node demos/tests/verify-games.mjs (2/2). PDF Full Stack : pdfinfo (1 page), rendu PNG inspecté. Pas de compilation nécessaire : moteurs inchangés. Contrôle statique des ressources locales HTML. Pas de test utilisateur ni de mesure navigateur.
+
+## V12
+Node demos/tests/verify.mjs : 10/10 ; demos/tests/verify-games.mjs : 2/2. Contrôle statique des ressources locales et comparaison binaire des CPP/WASM/PDF. Aucun essai navigateur ni test utilisateur.
+
+## V12 FINAL — 29/12/2026
+Environnement : Node v24.24.0, Python 3.12/lxml, PyMuPDF, Playwright. Référence V12 originale, copie de travail distincte.
+
+| Contrôle | Avant | Après | Résultat et portée |
+|---|---|---|---|
+| unzip -t sur source | Code 0 | ZIP reconstruit puis re-décompressé (voir livraison) | CRC |
+| node demos/tests/verify.mjs | PASS 10 tests | PASS 10 tests | Protocoles/CRC, session, FIFO |
+| node demos/tests/verify-games.mjs | PASS 2 WASM game engines | PASS 2 WASM game engines | Tetris et réseau (1 et 2 couches) |
+| node --check sur 4 scripts JS modifiés | — | Code 0 | Syntaxe uniquement |
+| python3 tests/check-i18n.py | 14 EN synthétiques (audit) | 52 HTML, 17 paires, 1180 références locales, 235 fragments, zéro défaut détecté | Liens, ID, canonical/hreflang, attributs, parité des sections (statique) |
+| node demos/tests/verify-i18n.mjs | Non existant | PASS FR et EN | Harnais DOM/Canvas simulés, les véritables trois binaires WASM et scripts sont exécutés. 6 panneaux + Tetris + Neural par langue, 3 erreurs fetch HTTP simulées par langue, sélecteur query/hash en FR/EN |
+| CV par PyMuPDF | 2 FR de candidature + 1 FR ancien | 4 CV de candidature + ancien FR ; texte de 2698/1826 caractères pour nouveaux CV EN ; 8/5 liens | Un PDF A4 par cible, rendu EN inspecté, dates et coordonnées comparées ; URL externes non visitées |
+| SHA-256 / comparaisons octets | 127 fichiers source | aucun fichier d'origine supprimé ; moteurs C++/WASM, scripts build, images, vidéos et PDF FR identiques | Conservation |
+| Playwright Chromium | Binaire absent | Échec de lancement | BLOQUÉ : /usr/lib/chromium/chromium introuvable ; aucune capture web, aucun test réel Canvas/interaction/clavier/zoom |
+
+Les scénarios de tests du harnais ne sont pas des tests E2E navigateur. Ils ne mesurent ni rendu, ni performance, ni accessibilité. Détails et commandes dans docs/INTERNATIONALISATION.md. Les tests précédents de l'historique ne sont pas comptés comme de nouvelles exécutions. 
+
+## V13 — 29/12/2026
+
+| Contrôle | Avant V12 FINAL | Après V13 | Portée |
+|---|---|---|---|
+| `node demos/tests/verify.mjs` | PASS 10 | PASS 10 | Moteur protocole et FIFO |
+| `node demos/tests/verify-games.mjs` | PASS 2 moteurs | PASS 2 moteurs | Tetris et Neural WASM |
+| `node demos/tests/verify-i18n.mjs` | PASS FR et EN | PASS FR et EN | Les 8 ateliers, chemins d'erreur, sélecteur query/hash : DOM simulé |
+| `python3 tests/check-i18n.py` | 0 défaut | 0 défaut | 52 HTML, 17 paires, 1180 références et 235 fragments |
+| `python3 tests/check-responsive.py` | Non existant | PASS 34 pages, 24 blocs focusables | Analyse structurelle statique (pas de mesures CSS) |
+| `node --check src/js/script.js` | — | Code 0 | Syntaxe du changement de seuil |
+| `python3 -m py_compile tests/verify-responsive.py` | — | Code 0 | Syntaxe du script de test |
+| Playwright avec Chromium système | BLOQUÉ sortie 2 | BLOQUÉ sortie 2 | Cible /usr/lib/chromium/chromium absente, processus 127. 0 capture, 0 vérification E2E |
+| Comparaison SHA-256 | 135 fichiers source | Aucun supprimé ; 35 protégés identiques | Moteurs, scripts lab, médias et anciens/nouveaux PDF intacts |
+
+Méthode et reprise de tests : docs/RESPONSIVE.md. Les tests de laboratoire ne constituent pas une mesure d'ergonomie mobile ; aucune simulation de zoom n'a été exécutée dans le navigateur. Les captures n'ont pas pu être produites. Pas de nouvelles mesures Lighthouse, ni vérification réseau des liens externes, ni compilation de moteurs inchangés.
+
+## V13.1 — complément orchestration IA
+- `node demos/tests/verify.mjs` : PASS 10.
+- `node demos/tests/verify-games.mjs` : PASS 2 moteurs.
+- `node demos/tests/verify-i18n.mjs` : PASS 8 ateliers, chemins d'erreur et sélecteur dans les deux langues (DOM simulé).
+- `python3 tests/check-i18n.py` : 54 HTML ; 18 paires ; 1218 références locales ; 241 fragments ; 0 défaut détecté.
+- `python3 tests/check-responsive.py` : PASS 36 pages, 24 blocs techniques focusables.
+- `python3 -m py_compile tests/verify-responsive.py` : code 0.
+- Playwright/Chromium système : sortie 2, binaire cible absent ; pas de rendu, capture ou mesure de zoom.
+
+## V14
+- Avant : verify.mjs 10/10, verify-games.mjs 2 moteurs, verify-i18n.mjs FR/EN 8 ateliers + 3 échecs de chargement par langue + sélecteur. check-i18n.py 54 HTML, 18 paires, 1218 références, 241 fragments, zéro défaut ; check-responsive.py 36 pages, 24 blocs.
+- Après : mêmes suites réussies ; verify-i18n.mjs enrichi de l'absence de raccourci global Tetris, action sur plateau et sonde Neural ; ce sont des tests Node avec moteurs réels et DOM/Canvas simulés.
+- python3 tests/check-accessibility.py : 36 pages, 1068 liens/contrôles, 50 champs, 12 onglets, 8 canvas, 32 images, 14 liens PDF, 12 vidéos, zéro défaut structurel détecté.
+- node --check : script.js, labs.js, tetris.js, neural.js OK.
+- pdfinfo/pdftotext/PyMuPDF : cinq PDF lisibles textuellement, non balisés ; ffprobe : six MP4 sans audio.
+- tests/verify-responsive.py réellement tenté : BLOCKED, sortie 2 (Chromium cible absent, processus 127). Aucun test réel de viewport, de zoom, clavier, lecteur d'écran, axe, Lighthouse ou Pa11y. Voir ACCESSIBILITE.md et RESPONSIVE.md.

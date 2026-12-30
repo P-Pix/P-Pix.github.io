@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<meta content="Personal C++20 and Python project: user-space driver, Unix socket, binary protocol, CRC validation, timeouts and fault injection." name="description">
+<meta content="Guillaume Lemonnier" name="author">
+<title>User-space driver and simulated device — Guillaume Lemonnier</title>
+<link href="../../../src/css/style.css" rel="stylesheet">
+<script defer src="../../../src/js/script.js"></script>
+<link href="../../../assets/images/favicon.svg" rel="icon" type="image/svg+xml">
+<link rel="alternate" hreflang="fr" href="https://p-pix.github.io/src/html/projet-driver-bus.html"><link rel="alternate" hreflang="en" href="https://p-pix.github.io/en/src/html/projet-driver-bus.html"><link rel="canonical" href="https://p-pix.github.io/en/src/html/projet-driver-bus.html"><meta property="og:type" content="website"><meta property="og:title" content="User-space driver and simulated device — Guillaume Lemonnier"><meta property="og:description" content="Personal C++20 and Python project: user-space driver, Unix socket, binary protocol, CRC validation, timeouts and fault injection."><meta property="og:url" content="https://p-pix.github.io/en/src/html/projet-driver-bus.html"><meta property="og:locale" content="en_GB"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:image" content="https://p-pix.github.io/assets/images/guillaume-lemonnier-2026.webp"><meta property="og:image:alt" content="Guillaume Lemonnier"></head>
+<body class="personal-case case-driver-bus">
+<a class="skip-link" href="#contenu">Skip to content</a>
+<header class="site-header">
+<div class="shell header-inner">
+<a aria-label="Guillaume Lemonnier — home" class="brand" href="../../index.html">
+<span aria-hidden="true" class="brand-mark">GL<span>.</span></span>
+<span><strong>Guillaume Lemonnier</strong><small>Software developer</small></span>
+</a>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu" class="menu-toggle" type="button">
+<span></span><span></span><span></span>
+</button>
+<nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
+<a href="../../index.html">Home</a>
+<a aria-current="location" class="active" href="projets.html">Projects</a>
+<a href="../../index.html#competences">Skills</a>
+<a href="cv.html">Experience</a>
+<a class="nav-cta" href="contact.html">Contact me</a>
+<span class="language-switch" role="group" aria-label="Language"><a href="../../../src/html/projet-driver-bus.html" lang="fr" hreflang="fr" data-language-switch="" aria-label="Français">FR</a><span lang="en" aria-current="true">EN</span></span></nav>
+</div>
+</header>
+<main id="contenu" tabindex="-1">
+<section class="hero page-hero">
+<div class="shell hero-grid">
+<div class="reveal">
+<nav aria-label="Breadcrumb" class="breadcrumbs"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="projets.html">Projects</a><span aria-hidden="true">/</span><span aria-current="page">User-space driver</span></nav>
+<p class="eyebrow">04 · Personal project · Linux user space</p>
+<h1>User-space driver<br><span>on Linux</span></h1>
+<p class="hero-summary">Hardware Bus Driver Simulator connects a C++ API to a simulated Python device via a Unix socket. It explores a request/response protocol, binary validation, timeouts and retries.</p>
+<div class="hero-stack"><span>C++20</span><span>Linux</span><span>Unix socket</span><span>CRC-32</span><span>Mocks</span><span>Python</span></div>
+<div class="hero-actions"><a class="button button-primary" href="https://github.com/P-Pix/cpp-linux-hardware-bus-driver-simulator" rel="noopener noreferrer" target="_blank">View source code <span aria-hidden="true">↗</span></a><a class="button button-ghost" href="#architecture">Understand the architecture</a></div>
+</div>
+<aside aria-label="Demo preview" class="project-hero-art reveal"><figure class="v9-hero-media"><img alt="Demo: User-space driver and simulated device" src="../../../assets/demos/driver-poster.png"><figcaption>Excerpt from the supplied demo</figcaption></figure></aside>
+</div>
+</section>
+<nav aria-label="Project contents" class="project-nav">
+<div class="shell"><a href="#probleme">Challenge</a><a href="#architecture">Architecture</a><a href="#decisions">Technical decisions</a><a href="#demo">Demo</a><a href="#preuves">Code and tests</a><a href="#perimetre">Scope</a></div>
+</nav>
+<section class="section">
+<div class="shell project-layout">
+<article class="project-main">
+<section id="probleme"><p class="eyebrow">Challenge</p><h2>Testing an integration layer without hardware dependencies</h2><p>A device may respond late, produce an invalid frame or fail to respond. These situations must be reproducible to test software behaviour. Transport is therefore isolated behind <code>ITransport</code>.</p><p>One implementation uses a Unix socket for the full exchange with the simulator; another supplies controlled responses for tests. The application calls remain the same: ping, register reads or writes, sensors, status and reset.</p></section>
+<section id="architecture"><p class="eyebrow">Architecture</p><h2>Decoupling the API from the exchange mechanism</h2><figure class="v9-diagram v9-exchange"><figcaption>Simulated transaction</figcaption><ol><li><span>API / CLI</span></li><li><span>DeviceDriver</span></li><li><span>ITransport</span></li><li><span>Python simulator</span></li></ol><p>Request then response; Unix socket or mock. No physical bus is represented.</p></figure><p><code>DeviceDriver</code> builds the request, assigns a sequence number and delegates the exchange to the transport. It then validates the response. Socket and timeout details remain in the transport layer.</p></section>
+<section id="decisions"><p class="eyebrow">Technical decisions</p><h2>Describe errors and recovery</h2><div class="decision-grid"><article class="decision"><span>01 / ABSTRACTION</span><h3>Make transport replaceable</h3><p>The contract <code>ITransport</code> allows the driver to be exercised with a Unix socket or mock without changing its API.</p></article><article class="decision"><span>02 / CORRELATION</span><h3>Identify each exchange</h3><p>The sequence number matches a response to its request and rejects an unrelated response.</p></article><article class="decision"><span>03 / RECOVERY</span><h3>Bound the retries</h3><p>Timeouts and incorrect CRCs feed a retry policy and diagnostic counters.</p></article><article class="decision"><span>04 / SERIALISATION</span><h3>Encode fields explicitly</h3><p>Big-endian encoding does not depend on C++ structure alignment or machine byte order.</p></article></div></section>
+<section id="demo"><p class="eyebrow">Demo</p><h2>Inject a timeout or corrupted frame</h2><p id="video-summary">The included recording shows the C++ test suite using <code>MockTransport</code>. It covers encoding and decoding, register access and recovery after no response or an invalid CRC.</p>
+<div class="demo-live-link"><div><span>Interactive demo</span><strong>C++20 adapter compiled to WebAssembly</strong><p>Explore a specific protocol behaviour locally without a server. The full Linux version remains available in the repository.</p></div><a class="button button-primary" href="../../demos/index.html?demo=bus">Try it now ↗</a></div><div class="demo-frame"><video aria-describedby="video-summary video-description" aria-label="Demo: User-space driver and simulated device" controls="" poster="../../../assets/demos/driver-poster.png" preload="metadata"><source src="../../../assets/demos/driver-demo.mp4" type="video/mp4"></source>Your browser does not support this video. <a href="../../../assets/demos/driver-demo.mp4">Open the video file</a>.</video><p class="demo-caption">Original recording; on-screen text may be in French. The case study above explains the scenario in English.</p><div class="demo-caption" id="video-description"><span>Silent original video. A written summary of the demonstration is provided in this section.</span><strong>Protocol, driver and fault injection</strong><span>Excerpt from the supplied test suite</span></div></div>
+<p>After compiling the CLI as described in the README, start the simulator in one terminal and leave it running. In a second terminal, start the CLI using the same socket path.</p><h3>Terminal 1 · simulator</h3>
+<div class="command-block"><pre tabindex="0"><code>python3 simulator/device_simulator.py --socket /tmp/lhbd_device.sock</code></pre><button class="copy-button" type="button">Copy</button></div><h3>Terminal 2 · C++ client</h3>
+<div class="command-block"><pre tabindex="0"><code>./lhbd_cli --socket /tmp/lhbd_device.sock --demo</code></pre><button class="copy-button" type="button">Copy</button></div></section>
+<section id="preuves"><p class="eyebrow">Explore further</p><h2>Code, tests and documentation</h2><ul class="evidence-list"><li>Frame codec: CRC, bounded length and structural validation.</li><li>Test transport injecting valid responses, timeouts or corruption.</li><li>Linux access via Unix sockets and RAII resource management.</li><li>Python integration test launching the simulator and C++ CLI.</li></ul><a class="text-link" href="https://github.com/P-Pix/cpp-linux-hardware-bus-driver-simulator" rel="noopener noreferrer" target="_blank">Explore the repository and its README <span aria-hidden="true">↗</span></a><p class="v9-source-note">Native descriptions and results come from documentation already present in the portfolio. They do not constitute a new qualification of the native repository.</p></section>
+<section id="perimetre"><p class="eyebrow">Scope</p><h2>Project scope</h2><p>This is a user-space driver for a simulated device. Its transport uses a Unix socket. Integration with a physical UART, I²C or SPI bus would require a transport implementation and hardware validation; this is not a Linux kernel module.</p></section>
+<aside aria-label="Project facts" class="project-aside">
+<div class="fact-card"><h2>Technical details</h2><dl class="facts">
+<div><dt>Type</dt><dd>User-space simulation</dd></div>
+<div><dt>Languages</dt><dd>C++20 + Python</dd></div>
+<div><dt>Transport</dt><dd>Unix socket</dd></div>
+<div><dt>Protocol</dt><dd>Request / response</dd></div>
+<div><dt>Tests</dt><dd>Mocks + integration</dd></div>
+</dl></div>
+<div class="fact-card"><h2>Skills demonstrated</h2><ul class="tag-list"><li>Transport abstraction</li><li>Binary decoding</li><li>Fault injection</li><li>Timeout / retry</li><li>RAII</li><li>Linux I/O</li></ul><a class="text-link" href="../../index.html#competences">View technical skills <span aria-hidden="true">→</span></a></div>
+</aside><a class="next-project" href="projet-embedded-driver.html"><div><small>Next project</small><strong>Interface for simulated sensors</strong></div><span aria-hidden="true">→</span></a>
+</article>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="shell footer-inner">
+<div><strong>Guillaume Lemonnier</strong><p>C++ · Linux · protocols · software engineering</p></div>
+<div class="footer-links"><a href="projets.html">All projects</a><a href="https://github.com/P-Pix" rel="noopener noreferrer" target="_blank">GitHub</a><a href="contact.html">Contact</a></div>
+<p>© 2026 · Caen, France</p>
+</div>
+</footer>
+</body>
+</html>

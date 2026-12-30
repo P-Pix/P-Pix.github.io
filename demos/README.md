@@ -52,3 +52,7 @@ Les tests natifs des **deux nouveaux projets** passent (2 CTests Tetris, 2 CTest
 Les tests ne constituent pas une qualification des modes LAN, SDL2, ni du fonctionnement de GTK/PostgreSQL en production. Les jeux synthétiques et les scores affichés ne sont pas des jeux de données scientifiques de référence. Les changements de générateur aléatoire de Neural et l'heuristique de Tetris limitée à deux niveaux rendent certains résultats différents des programmes natifs.
 
 Le projet original **Neural Boundary Lab** comporte une licence MIT ; sa mention est conservée dans `engine/LICENSE-neural-source.txt`. Les archives sources originales de Tetris et Neural ont été transmises séparément et **ne sont pas contenues dans le site**. Voir `QUALIFICATION.md` pour les preuves de test et les réserves de publication.
+
+
+## V10
+V10 : la réinitialisation Tetris utilise désormais la graine 2026 pour reproduire les parties. Le formulaire X/Y permet d’ajouter des points au clavier dans Neural. Les preuves historiques ci-dessus ne valent pas validation navigateur V10.
