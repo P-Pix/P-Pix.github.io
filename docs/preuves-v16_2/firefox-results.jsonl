@@ -1,0 +1,369 @@
+{"browser": "153.0"}
+{"mode": "csp", "check": "fr-telemetry", "url": "/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "fr-telemetry-interaction", "passed": true}
+{"mode": "csp", "check": "fr-mission", "url": "/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "fr-mission-interaction", "passed": true}
+{"mode": "csp", "check": "fr-binary", "url": "/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "fr-binary-interaction", "passed": true}
+{"mode": "csp", "check": "fr-bus", "url": "/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "fr-bus-interaction", "passed": true}
+{"mode": "csp", "check": "fr-embedded", "url": "/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "fr-embedded-interaction", "passed": true}
+{"mode": "csp", "check": "fr-scangui", "url": "/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "fr-scangui-interaction", "passed": true}
+{"mode": "csp", "check": "fr-tetris", "url": "/demos/tetris/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "fr-tetris-interaction", "passed": true}
+{"mode": "csp", "check": "fr-neural", "url": "/demos/neural/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "fr-neural-interaction", "passed": true}
+{"mode": "csp", "check": "navigation-fr-js=True", "passed": true}
+{"mode": "csp", "check": "touch menu fr", "passed": true, "trusted_touchstart": true}
+{"mode": "csp", "check": "touch tetris fr", "passed": true, "trusted_touchstart": true}
+{"mode": "csp", "check": "touch neural fr", "passed": true, "trusted_touchstart": true}
+{"mode": "csp", "check": "en-telemetry", "url": "/en/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "en-telemetry-interaction", "passed": true}
+{"mode": "csp", "check": "en-mission", "url": "/en/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "en-mission-interaction", "passed": true}
+{"mode": "csp", "check": "en-binary", "url": "/en/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "en-binary-interaction", "passed": true}
+{"mode": "csp", "check": "en-bus", "url": "/en/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "en-bus-interaction", "passed": true}
+{"mode": "csp", "check": "en-embedded", "url": "/en/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "en-embedded-interaction", "passed": true}
+{"mode": "csp", "check": "en-scangui", "url": "/en/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "en-scangui-interaction", "passed": true}
+{"mode": "csp", "check": "en-tetris", "url": "/en/demos/tetris/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "en-tetris-interaction", "passed": true}
+{"mode": "csp", "check": "en-neural", "url": "/en/demos/neural/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "csp", "check": "en-neural-interaction", "passed": true}
+{"mode": "csp", "check": "navigation-en/-js=True", "passed": true}
+{"mode": "csp", "check": "touch menu en", "passed": true, "trusted_touchstart": true}
+{"mode": "csp", "check": "touch tetris en", "passed": true, "trusted_touchstart": true}
+{"mode": "csp", "check": "touch neural en", "passed": true, "trusted_touchstart": true}
+{"mode": "normal", "check": "fr-telemetry", "url": "/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "fr-telemetry-interaction", "passed": true}
+{"mode": "normal", "check": "fr-mission", "url": "/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "fr-mission-interaction", "passed": true}
+{"mode": "normal", "check": "fr-binary", "url": "/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "fr-binary-interaction", "passed": true}
+{"mode": "normal", "check": "fr-bus", "url": "/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "fr-bus-interaction", "passed": true}
+{"mode": "normal", "check": "fr-embedded", "url": "/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "fr-embedded-interaction", "passed": true}
+{"mode": "normal", "check": "fr-scangui", "url": "/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "fr-scangui-interaction", "passed": true}
+{"mode": "normal", "check": "fr-tetris", "url": "/demos/tetris/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "fr-tetris-interaction", "passed": true}
+{"mode": "normal", "check": "fr-neural", "url": "/demos/neural/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "fr-neural-interaction", "passed": true}
+{"mode": "normal", "check": "navigation-fr-js=True", "passed": true}
+{"mode": "normal", "check": "touch menu fr", "passed": true, "trusted_touchstart": true}
+{"mode": "normal", "check": "touch tetris fr", "passed": true, "trusted_touchstart": true}
+{"mode": "normal", "check": "touch neural fr", "passed": true, "trusted_touchstart": true}
+{"mode": "normal", "check": "en-telemetry", "url": "/en/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "en-telemetry-interaction", "passed": true}
+{"mode": "normal", "check": "en-mission", "url": "/en/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "en-mission-interaction", "passed": true}
+{"mode": "normal", "check": "en-binary", "url": "/en/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "en-binary-interaction", "passed": true}
+{"mode": "normal", "check": "en-bus", "url": "/en/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "en-bus-interaction", "passed": true}
+{"mode": "normal", "check": "en-embedded", "url": "/en/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "en-embedded-interaction", "passed": true}
+{"mode": "normal", "check": "en-scangui", "url": "/en/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "en-scangui-interaction", "passed": true}
+{"mode": "normal", "check": "en-tetris", "url": "/en/demos/tetris/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "en-tetris-interaction", "passed": true}
+{"mode": "normal", "check": "en-neural", "url": "/en/demos/neural/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "en-neural-interaction", "passed": true}
+{"mode": "normal", "check": "navigation-en/-js=True", "passed": true}
+{"mode": "normal", "check": "touch menu en", "passed": true, "trusted_touchstart": true}
+{"mode": "normal", "check": "touch tetris en", "passed": true, "trusted_touchstart": true}
+{"mode": "normal", "check": "touch neural en", "passed": true, "trusted_touchstart": true}
+{"mode": "normal", "check": "layout", "url": "/demos/index.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/neural/index.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/tetris/index.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/index.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/contact.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/cv.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/orchestration-ia.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-binary-log.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-driver-bus.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-embedded-driver.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-mission-control.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-neural.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-scangui.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-telemetrie.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-tetris.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets-professionnels.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/recherche-emploi.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/index.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/neural/index.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/tetris/index.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/index.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/contact.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/cv.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/orchestration-ia.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-binary-log.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-driver-bus.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-embedded-driver.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-mission-control.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-neural.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-scangui.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-telemetrie.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-tetris.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets-professionnels.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/recherche-emploi.html", "requested": {"width": 320, "height": 844}, "viewport": 320, "document": 320, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/index.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/neural/index.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/tetris/index.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/index.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/contact.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/cv.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/orchestration-ia.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-binary-log.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-driver-bus.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-embedded-driver.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-mission-control.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-neural.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-scangui.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-telemetrie.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-tetris.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets-professionnels.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/recherche-emploi.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/index.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/neural/index.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/tetris/index.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/index.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/contact.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/cv.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/orchestration-ia.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-binary-log.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-driver-bus.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-embedded-driver.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-mission-control.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-neural.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-scangui.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-telemetrie.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-tetris.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets-professionnels.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/recherche-emploi.html", "requested": {"width": 375, "height": 844}, "viewport": 375, "document": 375, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/neural/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/tetris/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/contact.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/cv.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/orchestration-ia.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-binary-log.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-driver-bus.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-embedded-driver.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-mission-control.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-neural.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-scangui.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-telemetrie.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-tetris.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets-professionnels.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/recherche-emploi.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/neural/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/tetris/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/contact.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/cv.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/orchestration-ia.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-binary-log.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-driver-bus.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-embedded-driver.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-mission-control.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-neural.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-scangui.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-telemetrie.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-tetris.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets-professionnels.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/recherche-emploi.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/index.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/neural/index.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/tetris/index.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/index.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/contact.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/cv.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/orchestration-ia.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-binary-log.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-driver-bus.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-embedded-driver.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-mission-control.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-neural.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-scangui.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-telemetrie.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-tetris.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets-professionnels.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/recherche-emploi.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/index.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/neural/index.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/tetris/index.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/index.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/contact.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/cv.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/orchestration-ia.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-binary-log.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-driver-bus.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-embedded-driver.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-mission-control.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-neural.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-scangui.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-telemetrie.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-tetris.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets-professionnels.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/recherche-emploi.html", "requested": {"width": 768, "height": 900}, "viewport": 768, "document": 768, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/index.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/neural/index.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/tetris/index.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/index.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/contact.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/cv.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/orchestration-ia.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-binary-log.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-driver-bus.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-embedded-driver.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-mission-control.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-neural.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-scangui.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-telemetrie.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-tetris.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets-professionnels.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/recherche-emploi.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/index.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/neural/index.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/tetris/index.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/index.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/contact.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/cv.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/orchestration-ia.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-binary-log.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-driver-bus.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-embedded-driver.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-mission-control.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-neural.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-scangui.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-telemetrie.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-tetris.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets-professionnels.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/recherche-emploi.html", "requested": {"width": 1024, "height": 900}, "viewport": 1024, "document": 1024, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/index.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/neural/index.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/tetris/index.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/index.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/contact.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/cv.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/orchestration-ia.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-binary-log.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-driver-bus.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-embedded-driver.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-mission-control.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-neural.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-scangui.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-telemetrie.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-tetris.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets-professionnels.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/recherche-emploi.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/index.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/neural/index.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/tetris/index.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/index.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/contact.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/cv.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/orchestration-ia.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-binary-log.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-driver-bus.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-embedded-driver.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-mission-control.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-neural.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-scangui.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-telemetrie.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-tetris.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets-professionnels.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/recherche-emploi.html", "requested": {"width": 1280, "height": 900}, "viewport": 1280, "document": 1280, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/neural/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/tetris/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/contact.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/cv.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/orchestration-ia.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-binary-log.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-driver-bus.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-embedded-driver.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-mission-control.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-neural.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-scangui.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-telemetrie.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-tetris.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets-professionnels.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/recherche-emploi.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/neural/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/tetris/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/contact.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/cv.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/orchestration-ia.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-binary-log.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-driver-bus.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-embedded-driver.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-mission-control.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-neural.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-scangui.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-telemetrie.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-tetris.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets-professionnels.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/recherche-emploi.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/index.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/neural/index.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/demos/tetris/index.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/index.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/contact.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/cv.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/orchestration-ia.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-binary-log.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-driver-bus.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-embedded-driver.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-mission-control.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-neural.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-scangui.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-telemetrie.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projet-tetris.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets-professionnels.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/projets.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/src/html/recherche-emploi.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/index.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/neural/index.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/demos/tetris/index.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/index.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/contact.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/cv.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/orchestration-ia.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-binary-log.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-driver-bus.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-embedded-driver.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-mission-control.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-neural.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-scangui.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-telemetrie.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projet-tetris.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets-professionnels.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/projets.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}
+{"mode": "normal", "check": "layout", "url": "/en/src/html/recherche-emploi.html", "requested": {"width": 1920, "height": 900}, "viewport": 1920, "document": 1920, "offenders": [], "errors": [], "passed": true}

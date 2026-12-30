@@ -20,3 +20,7 @@ Validation structurelle uniquement : pas de Search Console, outil LinkedIn Post 
 
 ## V16.1
 Contrôles existants 36 canoniques, 18 paires, 36 entrées sitemap et liens locaux réussis. Aucune modification SEO. Indexation, rendu LinkedIn et disponibilité des destinations externes non démontrés ; tentative d'accès sans preuve de contenu distant. Aucun déploiement.
+
+
+## V16.2
+Huit réponses HEAD 200 sur douze URL externes principales (dont six liens GitHub/LinkedIn et deux ressources Leaflet) ; quatre temporisations, pas de conclusion sur leur disponibilité universelle. Détails et URL dans preuves-v16_2/external.jsonl. Aucune modification du SEO, de l'origine canonique, ni indexation ou partage en production vérifiés.

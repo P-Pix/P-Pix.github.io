@@ -81,3 +81,10 @@ V10 : guides reproductibles pour huit ateliers, palette commune, repli explicite
 - Corrige le centrage .shell sur navigateur ne supportant pas margin-inline et les appels DOM replaceChildren / Object.hasOwn des ateliers, sans modifier les moteurs ni CV.
 - Ajoute preuves privées et contrôle de destinations PDF ; dix suites réexécutées.
 - Note 77/100, non qualifié ; CSP testée en échec et non activée, réserves modernes, CDN, performance, accessibilité et confidentialité maintenues. Aucun déploiement.
+
+
+## V16.2 — qualification ciblée (30 décembre 2026)
+- Firefox 153 opérationnel : scénarios FR/EN, tactile émulé, CSP locale ; clavier natif Qt et Firefox ; axe-core avant/après.
+- Contrastes corrigés sur trois feuilles CSS ; libellés tronqués du graphique historique corrigés, valeur et légende conservées. Plotly réel version 2.35.3 via distribution alternative, CDN production non qualifié.
+- Audit structure PDF, contrôles externes et SRI Leaflet, manifest de publication candidat ; aucune modification des CV ou moteurs ni déploiement.
+- Preuves, rapports et matrice actualisés ; note 80/100, NON QUALIFIÉ, réserves P0/P1 ouvertes.

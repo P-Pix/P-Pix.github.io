@@ -12,19 +12,26 @@ with ZipFile(sys.argv[1]) as z:
     original=[n for n in z.namelist() if not n.endswith('/')]
     assert all((root/n).is_file() for n in original)
     protected=[n for n in original if n.startswith(('assets/','demos/engine/','en/')) or n.endswith('.css')]
-    # V16.1: allow only the observed Chromium 83 shell-centering fallback.
-    # All other protected bytes must match the source, including every engine and CV.
+    # Only precisely documented changes are permitted to protected CSS.
+    transforms={
+        'src/css/style.css': [
+            (b'width: min(calc(100% - 64px), var(--shell)); margin-inline: auto;', b'width: min(calc(100% - 64px), var(--shell)); margin-left: auto; margin-right: auto; margin-inline: auto;'),
+            (b'#66778e', b'var(--muted)'),
+            (b'  .primary-nav .nav-cta { background:var(--blue); color:white; border-color:var(--blue); }', b'  .primary-nav .nav-cta { background:var(--blue); color:white; border-color:var(--blue); }\n  .primary-nav .nav-cta[aria-current="page"], .primary-nav .nav-cta.active { color:white; }\n  .primary-nav .nav-cta[aria-current="page"]::after, .primary-nav .nav-cta.active::after { background:white; }')],
+        'demos/assets/labs.css': [(b'#687991', b'#526176'), (b'#66778b', b'#526176'), (b'#4479a9', b'#315d86')],
+        'demos/assets/playground.css': [(b'#5b718b', b'#526176')],
+    }
     identical=0
     for n in protected:
         before=z.read(n); after=(root/n).read_bytes()
         if before==after:
             identical+=1
             continue
-        assert n=='src/css/style.css', n
-        old=b'width: min(calc(100% - 64px), var(--shell)); margin-inline: auto;'
-        new=b'width: min(calc(100% - 64px), var(--shell)); margin-left: auto; margin-right: auto; margin-inline: auto;'
-        assert before.count(old)==1 and after==before.replace(old,new), n
-    print(f'PASS conservation: {len(original)} initial files, {identical}/{len(protected)} protected files identical; only precise shell fallback allowed')
+        assert n in transforms, n
+        for old,new in transforms[n]:
+            before=before.replace(old,new)
+        assert before==after, n
+    print(f'PASS conservation: {len(original)} initial files, {identical}/{len(protected)} protected files identical; only precise shell/contrast changes allowed')
 pairs=sorted((root/'en').rglob('*.html'))
 assert len(pairs)==18
 for p in pairs:

@@ -1,0 +1,46 @@
+{"check": "trusted keyboard ", "csp": false, "passed": true}
+{"check": "clipboard feedback ", "csp": false, "passed": true, "status": ["Copié dans le presse-papiers."]}
+{"check": "trusted keyboard en/", "csp": false, "passed": true}
+{"check": "clipboard feedback en/", "csp": false, "passed": true, "status": ["Copied to clipboard."]}
+{"check": "PDF HTTP cv-cpp-linux.pdf", "csp": false, "passed": true}
+{"check": "PDF HTTP cv-fullstack.pdf", "csp": false, "passed": true}
+{"check": "PDF HTTP cv-cpp-linux-en.pdf", "csp": false, "passed": true}
+{"check": "PDF HTTP cv-fullstack-en.pdf", "csp": false, "passed": true}
+{"check": "post-correction", "url": "/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/src/html/contact.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/demos/tetris/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/demos/neural/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/en/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/en/src/html/contact.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/en/demos/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/en/demos/tetris/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/en/demos/neural/index.html", "requested": {"width": 390, "height": 844}, "viewport": 390, "document": 390, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/index.html", "requested": {"width": 844, "height": 390}, "viewport": 844, "document": 844, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/src/html/contact.html", "requested": {"width": 844, "height": 390}, "viewport": 844, "document": 844, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/demos/index.html", "requested": {"width": 844, "height": 390}, "viewport": 844, "document": 844, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/demos/tetris/index.html", "requested": {"width": 844, "height": 390}, "viewport": 844, "document": 844, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/demos/neural/index.html", "requested": {"width": 844, "height": 390}, "viewport": 844, "document": 844, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/en/index.html", "requested": {"width": 844, "height": 390}, "viewport": 844, "document": 844, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/en/src/html/contact.html", "requested": {"width": 844, "height": 390}, "viewport": 844, "document": 844, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/en/demos/index.html", "requested": {"width": 844, "height": 390}, "viewport": 844, "document": 844, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/en/demos/tetris/index.html", "requested": {"width": 844, "height": 390}, "viewport": 844, "document": 844, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/en/demos/neural/index.html", "requested": {"width": 844, "height": 390}, "viewport": 844, "document": 844, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/src/html/contact.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/demos/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/demos/tetris/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/demos/neural/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/en/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/en/src/html/contact.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/en/demos/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/en/demos/tetris/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"check": "post-correction", "url": "/en/demos/neural/index.html", "requested": {"width": 1440, "height": 900}, "viewport": 1440, "document": 1440, "offenders": [], "errors": [], "passed": true}
+{"check": "trusted keyboard ", "csp": true, "passed": true}
+{"check": "clipboard feedback ", "csp": true, "passed": true, "status": ["Copié dans le presse-papiers."]}
+{"check": "trusted keyboard en/", "csp": true, "passed": true}
+{"check": "clipboard feedback en/", "csp": true, "passed": true, "status": ["Copied to clipboard."]}
+{"check": "PDF HTTP cv-cpp-linux.pdf", "csp": true, "passed": true}
+{"check": "PDF HTTP cv-fullstack.pdf", "csp": true, "passed": true}
+{"check": "PDF HTTP cv-cpp-linux-en.pdf", "csp": true, "passed": true}
+{"check": "PDF HTTP cv-fullstack-en.pdf", "csp": true, "passed": true}

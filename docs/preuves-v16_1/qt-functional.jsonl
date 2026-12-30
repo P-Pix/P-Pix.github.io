@@ -1,0 +1,26 @@
+{"id": 0, "lang": "fr", "kind": "telemetry", "loaded": true, "checks": [{"check": "corrupt", "pass": true}, {"check": "restore", "pass": true}], "pass": true}
+{"id": 1, "lang": "fr", "kind": "mission", "loaded": true, "checks": [{"check": "CONNECT", "pass": true}, {"check": "clear", "pass": true}], "pass": true}
+{"id": 2, "lang": "fr", "kind": "binary", "loaded": true, "checks": [{"check": "produce", "pass": true}], "pass": true}
+{"id": 3, "lang": "fr", "kind": "bus", "loaded": true, "checks": [{"check": "corrupt", "pass": true}], "pass": true}
+{"id": 4, "lang": "fr", "kind": "embedded", "loaded": true, "checks": [{"check": "corrupt", "pass": true}], "pass": true}
+{"id": 5, "lang": "fr", "kind": "scangui", "loaded": true, "checks": [{"check": "search", "pass": true}], "pass": true}
+{"id": 6, "lang": "fr", "kind": "tetris", "loaded": true, "checks": [{"check": "ready", "pass": true}, {"check": "keyboard event", "pass": true}, {"check": "pause", "pass": true}], "pass": true}
+{"x": 29, "y": 983, "width": 317, "height": 319, "top": 983, "right": 346, "bottom": 1302, "left": 29}
+{"id": 8, "lang": "fr", "kind": "csp-telemetry", "loaded": true, "checks": [{"check": "WASM ready with CSP", "pass": false}], "pass": false, "error": "Error: WASM ready with CSP"}
+{"id": 9, "lang": "fr", "kind": "csp-tetris", "loaded": true, "checks": [{"check": "WASM ready with CSP", "pass": false}], "pass": false, "error": "Error: WASM ready with CSP"}
+{"id": 10, "lang": "fr", "kind": "csp-neural", "loaded": true, "checks": [{"check": "WASM ready with CSP", "pass": false}], "pass": false, "error": "Error: WASM ready with CSP"}
+{"id": 11, "lang": "fr", "kind": "navigation", "loaded": true, "checks": [{"check": "query and fragment", "pass": true}, {"check": "open", "pass": true}, {"check": "escape restores focus", "pass": true}], "pass": true}
+{"id": 12, "lang": "fr", "kind": "contrast", "loaded": true, "checks": [], "colors": [{"selector": ".hero h1", "fg": "rgb(255, 255, 255)", "bg": "rgb(19, 47, 50)", "size": "33.15px", "weight": "400"}, {"selector": ".hero-lead", "fg": "rgb(194, 215, 217)", "bg": "rgb(19, 47, 50)", "size": "16.8px", "weight": "400"}, {"selector": ".hero-actions .button-primary", "fg": "rgb(16, 43, 53)", "bg": "rgb(133, 223, 206)", "size": "14.4px", "weight": "600"}, {"selector": ".primary-nav a", "fg": "rgb(0, 100, 94)", "bg": "rgb(252, 251, 247)", "size": "13.76px", "weight": "550"}, {"selector": ".hero-context a", "fg": "rgb(165, 232, 220)", "bg": "rgb(19, 47, 50)", "size": "11.36px", "weight": "400"}], "pass": true}
+{"id": 13, "lang": "en", "kind": "telemetry", "loaded": true, "checks": [{"check": "corrupt", "pass": true}, {"check": "restore", "pass": true}], "pass": true}
+{"id": 14, "lang": "en", "kind": "mission", "loaded": true, "checks": [{"check": "CONNECT", "pass": true}, {"check": "clear", "pass": true}], "pass": true}
+{"id": 15, "lang": "en", "kind": "binary", "loaded": true, "checks": [{"check": "produce", "pass": true}], "pass": true}
+{"id": 16, "lang": "en", "kind": "bus", "loaded": true, "checks": [{"check": "corrupt", "pass": true}], "pass": true}
+{"id": 17, "lang": "en", "kind": "embedded", "loaded": true, "checks": [{"check": "corrupt", "pass": true}], "pass": true}
+{"id": 18, "lang": "en", "kind": "scangui", "loaded": true, "checks": [{"check": "search", "pass": true}], "pass": true}
+{"id": 19, "lang": "en", "kind": "tetris", "loaded": true, "checks": [{"check": "ready", "pass": true}, {"check": "keyboard event", "pass": true}, {"check": "pause", "pass": true}], "pass": true}
+{"x": 29, "y": 900, "width": 317, "height": 319, "top": 900, "right": 346, "bottom": 1219, "left": 29}
+{"id": 21, "lang": "en", "kind": "csp-telemetry", "loaded": true, "checks": [{"check": "WASM ready with CSP", "pass": false}], "pass": false, "error": "Error: WASM ready with CSP"}
+{"id": 22, "lang": "en", "kind": "csp-tetris", "loaded": true, "checks": [{"check": "WASM ready with CSP", "pass": false}], "pass": false, "error": "Error: WASM ready with CSP"}
+{"id": 23, "lang": "en", "kind": "csp-neural", "loaded": true, "checks": [{"check": "WASM ready with CSP", "pass": false}], "pass": false, "error": "Error: WASM ready with CSP"}
+{"id": 24, "lang": "en", "kind": "navigation", "loaded": true, "checks": [{"check": "query and fragment", "pass": true}, {"check": "open", "pass": true}, {"check": "escape restores focus", "pass": true}], "pass": true}
+{"id": 25, "lang": "en", "kind": "contrast", "loaded": true, "checks": [], "colors": [{"selector": ".hero h1", "fg": "rgb(255, 255, 255)", "bg": "rgb(19, 47, 50)", "size": "33.15px", "weight": "400"}, {"selector": ".hero-lead", "fg": "rgb(194, 215, 217)", "bg": "rgb(19, 47, 50)", "size": "16.8px", "weight": "400"}, {"selector": ".hero-actions .button-primary", "fg": "rgb(16, 43, 53)", "bg": "rgb(133, 223, 206)", "size": "14.4px", "weight": "600"}, {"selector": ".primary-nav a", "fg": "rgb(0, 100, 94)", "bg": "rgb(252, 251, 247)", "size": "13.76px", "weight": "550"}, {"selector": ".hero-context a", "fg": "rgb(165, 232, 220)", "bg": "rgb(19, 47, 50)", "size": "11.36px", "weight": "400"}], "pass": true}

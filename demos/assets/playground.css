@@ -5,7 +5,7 @@
 .play-breadcrumb a{color:#336eaa;text-decoration:none}.play-breadcrumb a:hover{text-decoration:underline}
 .play-hero h1{margin:0 0 15px;font-size:clamp(2rem,4.8vw,3.7rem);line-height:1.08;letter-spacing:-.052em;color:#152d4a}
 .play-hero h1 span{color:#3677b5}
-.play-lead{max-width:730px;margin:0;color:#5b718b;font-size:clamp(.9rem,1.25vw,1.05rem);line-height:1.8}
+.play-lead{max-width:730px;margin:0;color:#526176;font-size:clamp(.9rem,1.25vw,1.05rem);line-height:1.8}
 .play-hero-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
 .play-hero-meta span,.play-chip{background:white;border:1px solid #dce6f1;color:#537391;font:.69rem ui-monospace,Consolas,monospace;padding:7px 10px}
 .play-section{padding:36px 0 58px;background:#fff}

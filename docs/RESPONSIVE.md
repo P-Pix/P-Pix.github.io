@@ -68,3 +68,7 @@ La page d'orchestration IA réutilise les compositions et feuilles de style exis
 
 ## V16.1 — campagne réelle partielle
 36 pages × 8 tailles 320/375/390/768/1024/1280/1440/1920, mesures documentElement.clientWidth et scrollWidth sur Qt/Chrome 83, 288 exactes avant/après (deux reprises de mesures désynchronisées). Le scrollbar du moteur diminue le clientWidth de 15 px à zoom 100 %. Aucun débordement global >1 px. Captures initiales et finales 390/1440 examinées ; centrage .shell corrigé, flex-gap ancien encore serré. 8 fenêtres paysage et 24 zoom 125/150/200 % avant correction, sans débordement global. Pas de vrai mobile, tactile, reflow 400 % ni Firefox/Chromium récent. Aucun verdict complet.
+
+
+## V16.2
+Firefox 153 : 288/288 contrôles de largeur de la matrice sur source V16.1, 36 pages distinctes. Les captures FF et les tests après corrections colorimétriques se trouvent dans preuves-v16_2. Tactile émulé avec événements isTrusted : menu, changement de langue, Tetris et Neural dans les deux langues, avec et sans CSP. Appareil physique, Chromium récent et zoom natif restent à qualifier. Les contrôles Qt antérieurs ne sont pas comptés une deuxième fois.

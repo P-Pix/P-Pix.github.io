@@ -338,8 +338,8 @@ class BudgetInteractiveCUCLM {
             values: values,
             type: 'pie',
             hole: 0.4,
-            textinfo: 'label+percent',
-            textposition: 'outside'
+            textinfo: 'percent',
+            textposition: 'inside'
         }];
 
         const layout = {

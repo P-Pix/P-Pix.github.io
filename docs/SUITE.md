@@ -62,3 +62,7 @@ La campagne finale est documentée, mais pas entièrement qualifiée. Source pro
 
 ## V16.1 — livraison corrective
 Source suivante : Portfolio_Guillaume_Lemonnier_V16_1.zip. Note 77/100, NON QUALIFIÉ au sens strict. Chromium Qt ancien a permis les 36 pages × 8 tailles avant/après, captures et 16 scénarios FR/EN. Trois fichiers de production corrigés sans toucher aux moteurs et CV. Aucune CSP activée. V16.2 doit traiter uniquement les portes restantes de PUBLICATION.md : navigateur récent, tactile et accessibilité réelle, autorisation auteur et licences, CDN/Plotly/Leaflet, CSP moderne, Lighthouse et externes. Préférer un environnement réellement équipé ; ne pas répéter les mêmes tests pour augmenter artificiellement la note. Livrer ZIP intégral et nouvelle matrice, sans déployer.
+
+
+## V16.2 — livraison et réserves finales
+Source cumulative : Portfolio_Guillaume_Lemonnier_V16_2.zip. 80/100, NON QUALIFIÉ au sens strict. Ne pas relancer à l'identique les campagnes précédentes. Avant un GO, disposer de Chromium récent et Lighthouse, d'un lecteur d'écran et d'une recette manuelle complète, de mobiles réels et de sources PDF pour balisage ; vérifier en ligne le CDN Plotly et liens restants, licences et provenance ; obtenir l'accord propriétaire pour publication des études, CV, archives et médias. Reprendre uniquement les anomalies/contrôles non validés. Candidat CSP testé sous Firefox mais non activé ; ne pas élargir arbitrairement la politique. Manifest candidat local disponible, pas de déploiement. Aucun travail de refonte nécessaire pour cet incrément.

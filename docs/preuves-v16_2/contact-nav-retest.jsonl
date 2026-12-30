@@ -1,0 +1,4 @@
+{"path": "src/html/contact.html", "width": 390, "passed": true, "style": {"fg": "rgb(255, 255, 255)", "bg": "rgb(0, 100, 94)", "indicator": "rgb(255, 255, 255)"}, "violations": []}
+{"path": "src/html/contact.html", "width": 1440, "passed": true, "style": {"fg": "rgb(255, 255, 255)", "bg": "rgb(0, 100, 94)", "indicator": "rgb(255, 255, 255)"}, "violations": []}
+{"path": "en/src/html/contact.html", "width": 390, "passed": true, "style": {"fg": "rgb(255, 255, 255)", "bg": "rgb(0, 100, 94)", "indicator": "rgb(255, 255, 255)"}, "violations": []}
+{"path": "en/src/html/contact.html", "width": 1440, "passed": true, "style": {"fg": "rgb(255, 255, 255)", "bg": "rgb(0, 100, 94)", "indicator": "rgb(255, 255, 255)"}, "violations": []}

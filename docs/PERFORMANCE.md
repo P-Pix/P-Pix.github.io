@@ -52,3 +52,7 @@ Harnais Node enrichi : moteurs réels, DOM/canvas simulés, callbacks déclench�
 
 ## V16.1
 Le moteur Qt/Chrome 83 a rendu le site mais n'est pas un environnement Lighthouse récent. Aucun score mobile/desktop, LCP, CLS ou INP mesuré. Les résultats de dimensions et captures ne sont pas des mesures de performance. Contrats de chargement différé et tests de ressources précédents réexécutés ; pas de changement de média ni de WASM.
+
+
+## V16.2
+Aucune nouvelle mesure Lighthouse ou Core Web Vitals ; l'installation Firefox ne fournit pas Lighthouse Chromium. Les temps d'exécution des tests ne sont pas des mesures de performance utilisateur. Aucun gain chiffré attribué ; conserver les mesures V15 et les objectifs non qualifiés.

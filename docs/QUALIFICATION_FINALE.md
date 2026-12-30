@@ -81,3 +81,27 @@ Source : ZIP V16, 171 fichiers, SHA-256 99a3810bee30da45fba8aa6646bedc679960a12a
 Corrections de production ciblées : demos/assets/labs.js (4 appels de vidage DOM), demos/tetris/tetris.js (vidage et appel Object.hasOwn non disponible sur Chromium 83, vérifié par événement clavier après remplacement compatible), src/css/style.css (marges physiques de secours pour .shell avant margin-inline, car l'ancien navigateur rapporte CSS.supports false). Avant, le contenu touchait le bord ; après, l'accueil EN à 390 a une marge mesurée de 17,55 px. Pas de modification des contenus professionnels, URL, CV, C++, WASM ni identité graphique. Test de conservation autorise exclusivement cette substitution CSS précise. Le reste des écarts de flex-gap propres à Chrome 83 n'entraîne pas d'évolution globale du design.
 
 Preuves : docs/preuves-v16_1/ ; 10 suites à code 0, test supplémentaire PDF, 171 fichiers d'origine présents, 62/63 fichiers protégés strictement identiques et 1 modification CSS explicitement vérifiée. Aucune affirmation de compatibilité moderne à partir de Chrome 83. Aucun score de performance inventé. Note actualisée : 77/100 (EVALUATION_FINALE.md).
+
+
+## V16.2 — campagne réserves (30 décembre 2026)
+
+**NON QUALIFIÉ au sens strict du cahier.** Les 20 captures représentatives (premiers écrans FR/EN) et deux captures Plotly avant/après ont été effectivement examinées ; pas toutes les captures en profondeur. Les preuves suivantes améliorent la recette ; elles ne certifient pas une conformité exhaustive ni n'autorisent de déploiement.
+
+- Firefox 153.0, matrice des pages sur V16.1 : 288/288 contrôles de largeur réussis (sur 288 prévus), 36 URL distinctes, 8 largeurs abordées. Pas une mesure du zoom navigateur ni un appareil physique.
+- Firefox, candidat CSP via en-tête HTTP local : 40/40 contrôles réussis, dont 16 scénarios nominaux de démonstration FR/EN et six scénarios de toucher émulé. Sans CSP : 40/40 contrôles réussis, mêmes scénarios. Le statut des autres interactions est dans les journaux.
+- Firefox sur V16.2 après corrections : 46/46 contrôles complémentaires réussis, notamment clavier, retour de copie, PDF HTTP et disposition sur échantillon, selon firefox-extra.jsonl.
+- axe-core 4.10.3, règles étiquetées WCAG 2 A/AA, 2.1 A/AA et 2.2 AA, Firefox 1440 px : avant 46 états, 42 avec violation, 120 occurrences de nœuds en contraste insuffisant ; après première correction 8 occurrences restantes ; après retest ciblé ScanGUI, cumul de 46 états, 0 avec violation, 0 occurrences, 42 états demandant vérification manuelle (incomplete), 0 erreurs d'exécution. Un état correspond à une page ou à un panneau visible du laboratoire, et les occurrences ne sont pas des défauts uniques.
+- Qt Chrome 83 : 8 scénarios clavier natifs réussis (Tab, Entrée, Échap, flèches, Espace), événements isTrusted ; 2 arbres d'accessibilité d'accueil. Ce n'est pas Chromium récent ni un lecteur d'écran.
+- Plotly 2.35.3 réel : quatre graphiques SVG, filtres, reset, dix marqueurs Leaflet, absence de Plotly simulée et quatre messages de repli, réussis avant/après sur Firefox. Distribution alternative vérifiée, CDN de production non obtenu. Tuiles externes bloquées intentionnellement en recette.
+- 5 PDF, textes et liens conservés, titres présents, aucun balisage structurel ni MarkInfo ; 2 langues EN déclarées, 3 FR non déclarées ; sans dépassement de boîte géométrique de texte. Pas de certification PDF/UA.
+- Liens externes : 8/12 réponses HEAD HTTP 200, 4 temporisations ; JS/CSS Leaflet téléchargés et SRI contrôlée. Pas de visite de service interne. Manifest de publication : 123 fichiers candidats, 55 HTML, 1225 références locales, 0 non résolue (manifest à reproduire).
+
+Corrections fondées sur preuves :
+- `src/css/style.css` : fil d'Ariane de #66778e (3,93:1) vers le jeton --muted ; bouton Contact actif illisible (texte et fond identiques sur capture), texte et indicateur blancs, contrôlés à 390/1440 FR/EN.
+- `demos/assets/labs.css` : #687991 (3,82:1) et #66778b (3,95:1) vers #526176 ; icônes texte ScanGUI de #4479a9 (4,0:1) à #315d86.
+- `demos/assets/playground.css` : texte introductif #5b718b (4,32:1) vers #526176.
+- `src/js/budget-cuclm-updated.js` : libellés de secteur hors cadre sur capture ; pourcentage dans le secteur, noms conservés dans la légende et au survol. Aucun changement de valeurs ni des filtres.
+- `tests/check-final.py` : autorisations strictement ciblées des remplacements CSS ci-dessus, afin de garder la comparaison des octets. `tests/check-publication.py` : manifest et vérification des références de la copie publique candidate.
+Aucun autre fichier de production changé ; moteurs, CV, HTML, ressources, URL, contenus professionnels et direction générale conservés.
+
+Restent : Chromium récent (installation non aboutie), Lighthouse mobile/desktop et données terrain, lecteur d'écran, contrastes/zoom et reflow réels exhaustifs, appareils physiques, CDN Plotly effectif et tuiles, arbitrage du risque Leaflet, CSP multi-navigateurs (inactive), droits sur médias/données et autorisation propriétaire, vérification des liens externes en échec et des pages historiques restantes. L'ensemble des anciennes réserves non couvertes demeure. Preuves privées : docs/preuves-v16_2. La publication n'a pas été effectuée.

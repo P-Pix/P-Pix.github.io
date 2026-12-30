@@ -38,3 +38,8 @@ La porte du rendu progresse : 288 mesures exactes avant et après, captures rée
 5. P2 : compléter benchmark visuel, médias originaux/anciens projets, droits et preuves natives.
 
 Les captures contiennent des éléments du portfolio et de contact déjà fournis par l'auteur ; les conserver dans le ZIP de travail, jamais dans la copie publique. Aucune publication effectuée.
+
+
+## V16.2 — NON QUALIFIÉ
+Le verdict strict demeure : Firefox récent, clavier natif, tactile émulé, axe, Plotly réel et CSP Firefox réduisent les réserves, mais il manque Chromium récent, lecteur d'écran et RGAA/WCAG manuel exhaustif, PDF accessibles, Lighthouse, CDN Plotly effectif, tuiles/licences et autorisation propriétaire. Ne pas publier toute l'archive. Le script `python3 tests/check-publication.py /tmp/manifest.json` produit un inventaire candidat sans écrire ni déployer le site : 123 fichiers, 55 HTML, 1225 références locales, zéro manquante. Les fichiers d'audit et tests sont exclus ; anciens contenus et CV inclus à titre candidat, non autorisés par ce seul contrôle.
+**Conditions de GO restantes** : accord explicite de l'auteur sur textes métier, médias et données personnelles/anciennes ressources ; Chromium récent avec contrôle complet CSP/lab/console et tactile réel ; traiter l'accès lecteur d'écran, PDF, contrôles axe incomplete, contrastes et zoom ; confirmer CDN et avis Leaflet et droits médias/données ; Lighthouse et URL externes non confirmées. La CSP n'est pas activée. La note 80/100 n'atteint pas l'objectif 90/100. Aucun déploiement.

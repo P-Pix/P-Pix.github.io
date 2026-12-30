@@ -67,3 +67,24 @@ Le parcours se déduit des liens et de l'ordre du HTML, pas d'un oculomètre. Le
 | **Total** | **71/100** | **77/100** | Amélioration de preuve et correctifs étroits, pas une certification |
 
 Simulation experte affinée : au premier écran à 390 et 1440, nom, titre C/C++/Full Stack, liens CV et portrait sont visibles (portrait partiel à 390). Les deux cas métier et projets sont identifiables depuis les pages et amorces visuelles. Les interactions de laboratoire confirment les chemins techniques pour une consultation prolongée, sans mesurer 10/30/180 secondes ni observer de recruteur. Le score reste sous l'objectif 90/100 du cahier ; les retraits antérieurs sans nouvelles preuves demeurent.
+
+
+## V16.2 — note actualisée sur nouvelles preuves uniquement
+
+| Domaine | V16.1 | V16.2 | Motif |
+|---|---:|---:|---|
+| Direction artistique | 11/15 | 11/15 | Pas de refonte et pas de nouvelle revue exhaustive en profondeur |
+| Éditorial | 8/10 | 8/10 | Inchangé |
+| Positionnement | 9/10 | 9/10 | Inchangé |
+| Expérience | 8/10 | 8/10 | Autorisation et preuves publiques restent ouvertes |
+| Projets | 8/10 | 8/10 | Pas de qualification native supplémentaire |
+| Laboratoire | 9/10 | 9/10 | Scénarios Firefox confirmés ; pas de preuve native/matériel |
+| Internationalisation | 4/5 | 4/5 | Hors parité historique et médias restent inchangés |
+| Responsive | 5/7 | 6/7 | Firefox récent, scénarios tactiles émulés de confiance ; Chromium récent, zoom natif et matériel restent non qualifiés |
+| Accessibilité | 5/8 | 6/8 | Clavier natif, arbre AX, axe et contraste réel corrigé ; contrôles manuels et PDF non balisés demeurent |
+| Performance | 3/5 | 3/5 | Pas de Lighthouse |
+| SEO | 4/5 | 4/5 | Pas d'indexation/partage effectif |
+| Sécurité/maintenabilité | 3/5 | 4/5 | CSP opérationnelle sous Firefox, rendu Plotly réel, SRI Leaflet vérifiée et périmètre de publication démontré ; CDN/autorisation/CSP Chromium non acquis |
+| **Total** | **77/100** | **80/100** | +3 sur preuves nouvelles ; objectif 90 non démontré |
+
+Les autres retraits de V16 et V16.1 demeurent, notamment preuves C pur, natifs, profondeur de rendu, droits et contenus historiques. La note est une appréciation argumentée, non un taux de conformité. Pas de point pour les simples réexécutions de tests ni pour une métrique non mesurée.

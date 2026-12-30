@@ -810,3 +810,26 @@ Les lignes historiques V16 ci-dessus ne sont pas effacées. Le tableau suivant e
 | CDC-28 | BLOQUÉ : portes P0/P1 ouvertes, aucun GO. |
 | CDC-30/31/32 | Rapports V16.1 et preuves ajoutés ; limites de la publication conservées. |
 | CDC-33/34 | Rapports V16.1 et preuves ajoutés ; limites de la publication conservées. |
+
+
+## V16.2 — delta probant de la matrice
+Les lignes V16/V16.1 restent l'historique ; les statuts ci-dessous prévalent pour les familles concernées. Les autres exigences et réserves restent à leur dernier statut, sans requalification arbitraire.
+
+| Exigences | Statut actualisé | Méthode / preuve | Réserve |
+|---|---|---|---|
+| CDC-18 (largeurs, navigation, orientation, tactile), CDC-18-B | PARTIELLEMENT VALIDÉ | Firefox réel : 288/288 contrôles, toucher émulé isTrusted, complément paysage après ; firefox-results/extra.jsonl | Chromium récent, zoom réel, matériel physique, profondeur |
+| CDC-19-01 à 03, 08, 11, 12, 18 à 20 | PARTIELLEMENT VALIDÉ | axe 4.10.3 avant/après ; AX des deux accueils ; arbre et focus | Contrôles incomplets/revue manuelle |
+| CDC-19-04 à 07 | PARTIELLEMENT VALIDÉ | clavier natif Qt et Firefox, Tab/Entrée/Espace/Échap/flèches sur échantillon | Parcours exhaustif et lecteur écran |
+| CDC-19-09, 10, 13 | PARTIELLEMENT VALIDÉ | 120 occurrences axe initiales ; 0 après sur 46 états. Corrections colorimétriques ciblées | Contrast incomplete, états dynamiques/canvas ; ne pas assimiler à RGAA complet |
+| CDC-19-14 à 17 | PARTIELLEMENT VALIDÉ / réserves antérieures | Disposition échantillon et anciennes règles de réduction | Zoom réel, reflow 400 %, clignotements en profondeur |
+| CDC-19-21 | PARTIELLEMENT VALIDÉ | Repli Plotly, messages DOM et clipboard | annonces assistives, toutes erreurs |
+| CDC-16 (CV) | PARTIELLEMENT VALIDÉ | 5 PDF : pas d'arbre structurel, text extraction et géométrie ; 4 CV HTTP | PDF/UA et ordre de lecture, autorisation auteur |
+| CDC-20-B et CDC-20 | INCHANGÉ | Lighthouse/INP indisponibles | Mesures labo et terrain |
+| CDC-22-01,02,03,04,09,10,12 | PARTIELLEMENT VALIDÉ | Manifest candidat et contrôle signatures existant ; pas de publication | Autorisation/droits et inspection confidentielle par propriétaire |
+| CDC-22-05,06,07,08,11 | PARTIELLEMENT VALIDÉ pour dépendances ; HTTPS/rel structurel reste validé | Plotly réel alternative, Leaflet SRI, 8/12 HEAD ; SECURITE.md | Vraie URL Plotly, avis Leaflet, licences médias, 4 délais |
+| CDC-24, CDC-25 | PARTIELLEMENT VALIDÉ | Firefox CSP et scénarios, axe et captures ; corrections ciblées, tests après | Tactile physique et multi-navigateurs, revue complète |
+| CDC-27 | PARTIELLEMENT VALIDÉ | 80/100 sur preuves, EVALUATION_FINALE.md | 90 non démontré |
+| CDC-28 | BLOQUÉ | PUBLICATION.md | Portes P0/P1 restantes |
+| CDC-30 à 34 | Documentation/qualification enrichie | ZIP, matrice et preuves | Réserves de publication subsistent |
+
+Pour le détail par état de test, voir SUMMARY.md et journaux JSONL dans preuves-v16_2 ; la matrice V16 initiale conserve chaque ID et attendu.
