@@ -25,3 +25,6 @@ default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsa
 ## Statut et limites
 
 Contrôles structurels/isolés réussis ; sécurité défensive partiellement validée, pas de garantie. Aucun test offensif, scan externe, déploiement ni requête vers service interne. V16 : mise à niveau Plotly avec tests réels, qualification CSP, contrôles des ressources tierces et autorisation professionnelle. Si l'ancienne page de budget doit être publiée avant correction, arbitrer explicitement le risque de dépendance ; noindex n'est pas une mesure de sécurité.
+
+## V16.1
+CSP proposée réellement envoyée en en-tête local et testée sur Qt/Chrome 83 : 'wasm-unsafe-eval' ignoré, compilation WASM refusée, six contrôles en échec (3 moteurs × deux langues). Aucune CSP activée, aucun unsafe-eval ajouté. Retester sur navigateur récent. Le CDN Plotly 2.35.3 n'a pas été obtenu (curl timeout) ; verify-budget.mjs passe avec stub, graphiques réels non qualifiés. Avis GHSA-wjc4-73q6-gv3m revu via recherche web : correctif 2.25.2 ; GHSA-h5cx-hfj5-x8v3 Leaflet reste non revu et version corrigée non indiquée. Aucun test offensif. Fichiers LICENSE et LICENSE-neural-source.txt présents, provenance et licence des médias tiers non certifiées. Contrôle signatures de secrets réexécuté sans résultat ; confirmation auteur sur les données et archives nécessaire.

@@ -155,11 +155,11 @@
     if(rc===7)response+=' mode='+['SAFE','ACTIVE','MAINTENANCE'][e.mcps_mode()]+' active_stream='+Boolean(e.mcps_stream());
     terminalLine((rc>0?'OK ':'ERR ')+response,rc>0?'success':'error');renderMission();
   }
-  function resetMission(){const e=requireWasm();e.mcps_reset();mcpsHistory=[];$('mcps-lines').replaceChildren();terminalLine(tr("MCPS/1.0 : session simulee. Essayez GET_STATUS avant CONNECT.","MCPS/1.0: simulated session. Try GET_STATUS before CONNECT."),'success');renderMission();}
+  function resetMission(){const e=requireWasm();e.mcps_reset();mcpsHistory=[];$('mcps-lines').textContent='';terminalLine(tr("MCPS/1.0 : session simulee. Essayez GET_STATUS avant CONNECT.","MCPS/1.0: simulated session. Try GET_STATUS before CONNECT."),'success');renderMission();}
 
   function renderQueue(message){
     const e=requireWasm();
-    const count=e.queue_count(),max=e.queue_capacity(),track=$('queue-track');track.replaceChildren();
+    const count=e.queue_count(),max=e.queue_capacity(),track=$('queue-track');track.textContent='';
     for(let i=0;i<max;i++){
       const box=document.createElement('div');box.className='queue-slot';
       if(i<count){const priority=e.queue_at(i);box.classList.add('is-full');if(priority>=4)box.classList.add('is-critical');else if(priority===3)box.classList.add('is-warning');box.textContent='P'+priority;box.title=tr("Priorite ","Priority ")+priority;}
@@ -190,7 +190,7 @@
   function renderScan(){
     const grid=$('scan-grid'),query=$('scan-query').value.trim().toLocaleLowerCase(isEnglish ? 'en' : 'fr');
     const filtered=sampleData.filter(v=>[v.name,v.genre,v.author].some(s=>s.toLocaleLowerCase(isEnglish ? 'en' : 'fr').includes(query)));
-    grid.replaceChildren();
+    grid.textContent='';
     for(const b of filtered){
       const article=document.createElement('article');article.className='scan-item';
       const icon=document.createElement('span');icon.className='scan-icon';icon.textContent=b.abbr;
@@ -247,7 +247,7 @@
     $('form-embedded').addEventListener('submit',ev=>{ev.preventDefault();safeRun(buildEmbedded);});
     $('edds-corrupt').addEventListener('click',()=>safeRun(()=>{requireWasm().frame_flip(10);renderEmbedded();}));
     $('form-mcps').addEventListener('submit',ev=>{ev.preventDefault();const v=$('mcps-input').value;$('mcps-input').value='';safeRun(()=>issueCommand(v));});
-    $('mcps-clear').addEventListener('click',()=>{mcpsHistory=[];$('mcps-lines').replaceChildren();});
+    $('mcps-clear').addEventListener('click',()=>{mcpsHistory=[];$('mcps-lines').textContent='';});
     $('mcps-reset').addEventListener('click',()=>safeRun(resetMission));
     for(const button of document.querySelectorAll('[data-command]'))button.addEventListener('click',()=>safeRun(()=>issueCommand(button.dataset.command)));
     $('queue-size').addEventListener('change',()=>safeRun(resetQueue));

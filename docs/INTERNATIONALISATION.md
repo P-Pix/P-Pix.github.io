@@ -150,3 +150,6 @@ Les mécanismes linguistiques sont conçus en référence aux critères RGAA 4.1
 
 ## V13.1
 Paire supplémentaire : `src/html/orchestration-ia.html` ↔ `en/src/html/orchestration-ia.html`. Les deux contenus détaillent la méthode de coordination du développement avec des agents IA. Les ancres, métadonnées, liens du sélecteur et accès depuis accueil et parcours sont équivalents. Le périmètre principal comporte désormais 18 paires ; les réserves de V12 FINAL demeurent.
+
+## V16.1
+Les 18 paires ont été rendues dans Qt/Chrome 83 et les huit scénarios par langue rejoués après corrections techniques. Les deux menus préservent paramètres et fragment ; ne vaut pas qualification du clic de bascule native ni des historiques. Les quatre CV restent inchangés, dix destinations internes des annotations résolues.

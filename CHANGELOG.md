@@ -75,3 +75,9 @@ V10 : guides reproductibles pour huit ateliers, palette commune, repli explicite
 - Budget historique : migration CDN Plotly 1.58.5 vers 2.35.3 pour sortir de la plage CVE-2023-46308 ; erreurs de tracé asynchrones et absence CDN gérées, encodage de population. Contrats testés avec stub, pas de qualification CDN/rendu.
 - Runner E2E ScanGUI ajusté au chargement différé et option CSP de recette locale, non activée publiquement. Trois tentatives navigateur bloquées.
 - Huit suites V15 réussies, deux nouvelles (budget et conservation/PDF). Aucun moteur, CV, média ni CSS modifié ; aucune publication. Avis NON QUALIFIÉ pour mise en production sans levée des portes de docs/PUBLICATION.md.
+
+## V16.1 — 2026-12-30
+- Qualification réelle limitée à Qt WebEngine/Chromium 83 : 36 pages × 8 tailles avant/après, captures et 16 scénarios FR/EN.
+- Corrige le centrage .shell sur navigateur ne supportant pas margin-inline et les appels DOM replaceChildren / Object.hasOwn des ateliers, sans modifier les moteurs ni CV.
+- Ajoute preuves privées et contrôle de destinations PDF ; dix suites réexécutées.
+- Note 77/100, non qualifié ; CSP testée en échec et non activée, réserves modernes, CDN, performance, accessibilité et confidentialité maintenues. Aucun déploiement.

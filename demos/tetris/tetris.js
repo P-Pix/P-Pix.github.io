@@ -40,7 +40,7 @@
     const items=Array.from({length:5},(_,i)=>types[e.tg_next(i)]||'?');
     const signature=items.join('');
     if(signature!==previousNext){
-      previousNext=signature;const next=$('tt-next');next.replaceChildren();
+      previousNext=signature;const next=$('tt-next');next.textContent='';
       for(const item of items){const el=document.createElement('span');el.textContent=item;next.appendChild(el);}
     }
     const isOver=Boolean(e.tg_game_over());$('tt-overlay').hidden=!isOver;
@@ -79,7 +79,7 @@
     if(event.altKey||event.ctrlKey||event.metaKey||!e)return;
     if(event.code==='KeyP'){event.preventDefault();$('tt-pause').click();return;}
     if(event.code==='KeyR'){event.preventDefault();$('tt-reset').click();return;}
-    if(Object.hasOwn(bindings,event.code)){event.preventDefault();action(bindings[event.code]);}
+    if(Object.prototype.hasOwnProperty.call(bindings,event.code)){event.preventDefault();action(bindings[event.code]);}
   });
   async function start(){
     try{const response=await fetch(new URL('../engine/tetris.wasm', scriptURL));if(!response.ok)throw new Error(`HTTP ${response.status}`);

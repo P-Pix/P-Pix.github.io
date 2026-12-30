@@ -17,3 +17,6 @@ Périmètre 18 paires (36 pages). URL de référence héritée : https://p-pix.g
 `tests/check-v15.py` : 36 entrées distinctes, alternates du sitemap égaux aux alternates HTML, titres/descriptions distincts, images OG présentes et leurs dimensions exactes, 2 JSON-LD parsables, favicon, noindex des pages non principales, absence de script de CDN sur les 36 pages. `tests/check-i18n.py` : 55 HTML (dont nouvelle 404), 18 paires, 1225 références locales, 242 fragments, zéro défaut détecté.
 
 Validation structurelle uniquement : pas de Search Console, outil LinkedIn Post Inspector, test de résultats enrichis, trafic ni classement mesurés. Vérifier URL de production, partage réel et indexation après autorisation. Aucune promesse de position Google.
+
+## V16.1
+Contrôles existants 36 canoniques, 18 paires, 36 entrées sitemap et liens locaux réussis. Aucune modification SEO. Indexation, rendu LinkedIn et disponibilité des destinations externes non démontrés ; tentative d'accès sans preuve de contenu distant. Aucun déploiement.

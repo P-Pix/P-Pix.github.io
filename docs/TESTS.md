@@ -144,3 +144,10 @@ Les mesures de poids sont des mesures de fichiers, pas de réseau ni de rendu. P
 - Trois tentatives Chromium avant/après et --csp : sortie 2 (127), zéro viewport/interaction/capture ; logs conservés. Firefox, Lighthouse, lecteur d'écran indisponibles ou non exécutés. Test syntaxique du runner réussi.
 - Rendu des quatre CV principaux avec PyMuPDF et inspection du montage : une page chacun, pas de coupure manifeste ; aucun des cinq PDF n'est balisé. Pas de test des destinations externes.
 - Syntaxe de tous scripts JS/mjs réussie. Logs de requalification de la copie de livraison : docs/preuves-v16/final.log (résultats du contenu de livraison, voir contrôle final).
+
+## V16.1
+- Les dix suites existantes sont passées sur le candidat, preuves ten-suites.log ; check-final compare V16 et tolère uniquement la substitution CSS de centrage exacte.
+- Tests supplémentaires check-v16-1.py : 10 destinations PDF locales, 8 externes HTTPS et 5 contact (syntaxe), appels DOM compatibles.
+- Qt WebEngine 5.15.2 / Chrome 83 : 288 mesures exactes avant et 288 après (2 réponses de resize désynchronisées, exclues et rejouées), 0 débordement global >1 px. 8 paysage et 24 zoom avant, 16 démos après, deux menus/FR-EN testés au moyen d'événements programmatiques, 5 contrastes calculés par langue. Captures/JSONL/logs/runner dans preuves-v16_1. Pas de vrai tactile ni navigation clavier physique.
+- CSP locale : 6 échecs (3 moteurs × FR/EN), compilation interdite. Politique non activée.
+- CDN Plotly non récupéré ; aucun Lighthouse ni navigateur récent. Aucune certification RGAA/WCAG.

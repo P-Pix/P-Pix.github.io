@@ -453,3 +453,360 @@ Chaque case du cahier des charges est reprise ci-dessous. Le statut porte sur le
 | CDC-28 | P0 | Aucun blocage | Tests locaux verts; rendu, confidentialité, recette et dépendance non qualifiés | PUBLICATION.md | BLOQUÉ | Pas de GO |
 | CDC-30/31/32 | P0 | Matrice et ZIP intégral | Documents et vérifications livrés | final.log | VALIDÉ | Réserves conservées |
 | CDC-33/34 | P1 | Bilan honnête et site professionnel | Bilan et limites; rendu non observé | QUALIFICATION_FINALE.md | PARTIELLEMENT VALIDÉ | V16.1 |
+
+## Reprise V16.1 — delta par exigence
+
+Les lignes historiques V16 ci-dessus ne sont pas effacées. Le tableau suivant est le statut complémentaire V16.1 ; un résultat partiel de domaine ne certifie pas chaque critère. En cas de doute, conserver la réserve initiale. Preuves détaillées : QUALIFICATION_FINALE.md et preuves-v16_1/.
+
+| ID | Résultat complémentaire / réserve |
+|---|---|
+| CDC-03-01 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-02 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-03 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-04 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-05 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-06 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-07 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-08 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-09 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-10 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-11 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-12 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-13 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-14 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-15 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-16 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-03-17 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-04-01 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-04-02 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-04-03 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-04-04 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-04-05 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-04-06 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-04-07 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-04-08 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-04-09 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-04-10 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-04-11 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-04-12 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-01 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-02 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-03 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-04 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-05 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-06 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-07 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-08 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-09 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-10 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-11 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-12 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-13 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-14 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-15 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-16 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-17 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-18 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-19 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-20 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-21 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-22 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-23 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-24 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-25 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-05-26 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-06-01 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-06-02 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-06-03 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-06-04 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-06-05 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-06-06 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-06-07 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-06-08 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-06-09 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-06-10 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-06-11 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-06-12 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-06-13 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-06-14 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-06-15 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-01 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-02 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-03 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-04 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-05 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-06 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-07 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-08 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-09 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-10 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-11 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-12 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-13 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-14 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-15 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-16 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-17 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-18 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-19 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-20 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-21 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-22 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-23 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-07-24 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-08-01 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-08-02 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-08-03 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-08-04 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-08-05 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-08-06 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-08-07 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-08-08 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-08-09 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-08-10 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-09-01 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-09-02 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-09-03 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-09-04 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-09-05 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-09-06 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-09-07 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-09-08 | PARTIEL : premiers écrans 36 pages examinés, centrage corrigé ; pas revue intégrale/modernes. |
+| CDC-10-01 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-10-02 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-10-03 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-10-04 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-10-05 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-10-06 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-10-07 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-11-01 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-11-02 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-11-03 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-11-04 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-11-05 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-11-06 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-11-07 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-11-08 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-11-09 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-11-10 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-11-11 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-11-12 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-11-13 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-11-14 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-11-15 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-01 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-02 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-03 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-04 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-05 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-06 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-07 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-08 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-09 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-10 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-11 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-12 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-13 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-14 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-15 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-16 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-17 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-12-18 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-13-01 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-13-02 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-13-03 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-13-04 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-13-05 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-13-06 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-13-07 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-13-08 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-13-09 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-13-10 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-14-01 | PARTIEL : 16 scénarios DOM nominal/erreurs ciblées ; tactile, CSP et navigateur récent restent ouverts. |
+| CDC-14-02 | PARTIEL : 16 scénarios DOM nominal/erreurs ciblées ; tactile, CSP et navigateur récent restent ouverts. |
+| CDC-14-03 | PARTIEL : 16 scénarios DOM nominal/erreurs ciblées ; tactile, CSP et navigateur récent restent ouverts. |
+| CDC-14-04 | PARTIEL : 16 scénarios DOM nominal/erreurs ciblées ; tactile, CSP et navigateur récent restent ouverts. |
+| CDC-14-05 | PARTIEL : 16 scénarios DOM nominal/erreurs ciblées ; tactile, CSP et navigateur récent restent ouverts. |
+| CDC-14-06 | PARTIEL : 16 scénarios DOM nominal/erreurs ciblées ; tactile, CSP et navigateur récent restent ouverts. |
+| CDC-14-07 | PARTIEL : 16 scénarios DOM nominal/erreurs ciblées ; tactile, CSP et navigateur récent restent ouverts. |
+| CDC-14-08 | PARTIEL : 16 scénarios DOM nominal/erreurs ciblées ; tactile, CSP et navigateur récent restent ouverts. |
+| CDC-14-09 | PARTIEL : 16 scénarios DOM nominal/erreurs ciblées ; tactile, CSP et navigateur récent restent ouverts. |
+| CDC-14-10 | PARTIEL : 16 scénarios DOM nominal/erreurs ciblées ; tactile, CSP et navigateur récent restent ouverts. |
+| CDC-14-11 | PARTIEL : 16 scénarios DOM nominal/erreurs ciblées ; tactile, CSP et navigateur récent restent ouverts. |
+| CDC-15-01 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-15-02 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-15-03 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-15-04 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-15-05 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-15-06 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-15-07 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-15-08 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-15-09 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-15-10 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-15-11 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-15-12 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-15-13 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-15-14 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-15-15 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-16-01 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-16-02 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-16-03 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-16-04 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-16-05 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-16-06 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-16-07 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-16-08 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-16-09 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-16-10 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-16-11 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-17-01 | Réserves V16 maintenues ; parité visuelle premier écran confirmée et scénarios FR/EN. |
+| CDC-17-02 | Réserves V16 maintenues ; parité visuelle premier écran confirmée et scénarios FR/EN. |
+| CDC-17-03 | Réserves V16 maintenues ; parité visuelle premier écran confirmée et scénarios FR/EN. |
+| CDC-17-04 | Réserves V16 maintenues ; parité visuelle premier écran confirmée et scénarios FR/EN. |
+| CDC-17-05 | Réserves V16 maintenues ; parité visuelle premier écran confirmée et scénarios FR/EN. |
+| CDC-17-06 | Réserves V16 maintenues ; parité visuelle premier écran confirmée et scénarios FR/EN. |
+| CDC-17-07 | Réserves V16 maintenues ; parité visuelle premier écran confirmée et scénarios FR/EN. |
+| CDC-17-08 | Réserves V16 maintenues ; parité visuelle premier écran confirmée et scénarios FR/EN. |
+| CDC-17-09 | Réserves V16 maintenues ; parité visuelle premier écran confirmée et scénarios FR/EN. |
+| CDC-17-10 | Réserves V16 maintenues ; parité visuelle premier écran confirmée et scénarios FR/EN. |
+| CDC-18-01 | PARTIEL : 288 mesures exactes après, 0 débordement global ; zoom/paysage avant, pas tactile ni récent. Voir RESPONSIVE.md. |
+| CDC-18-02 | PARTIEL : 288 mesures exactes après, 0 débordement global ; zoom/paysage avant, pas tactile ni récent. Voir RESPONSIVE.md. |
+| CDC-18-03 | PARTIEL : 288 mesures exactes après, 0 débordement global ; zoom/paysage avant, pas tactile ni récent. Voir RESPONSIVE.md. |
+| CDC-18-04 | PARTIEL : 288 mesures exactes après, 0 débordement global ; zoom/paysage avant, pas tactile ni récent. Voir RESPONSIVE.md. |
+| CDC-18-05 | PARTIEL : 288 mesures exactes après, 0 débordement global ; zoom/paysage avant, pas tactile ni récent. Voir RESPONSIVE.md. |
+| CDC-18-06 | PARTIEL : 288 mesures exactes après, 0 débordement global ; zoom/paysage avant, pas tactile ni récent. Voir RESPONSIVE.md. |
+| CDC-18-07 | PARTIEL : 288 mesures exactes après, 0 débordement global ; zoom/paysage avant, pas tactile ni récent. Voir RESPONSIVE.md. |
+| CDC-18-08 | PARTIEL : 288 mesures exactes après, 0 débordement global ; zoom/paysage avant, pas tactile ni récent. Voir RESPONSIVE.md. |
+| CDC-18-09 | PARTIEL : 288 mesures exactes après, 0 débordement global ; zoom/paysage avant, pas tactile ni récent. Voir RESPONSIVE.md. |
+| CDC-18-10 | PARTIEL : 288 mesures exactes après, 0 débordement global ; zoom/paysage avant, pas tactile ni récent. Voir RESPONSIVE.md. |
+| CDC-18-11 | PARTIEL : 288 mesures exactes après, 0 débordement global ; zoom/paysage avant, pas tactile ni récent. Voir RESPONSIVE.md. |
+| CDC-18-12 | PARTIEL : 288 mesures exactes après, 0 débordement global ; zoom/paysage avant, pas tactile ni récent. Voir RESPONSIVE.md. |
+| CDC-19-01 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-02 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-03 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-04 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-05 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-06 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-07 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-08 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-09 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-10 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-11 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-12 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-13 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-14 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-15 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-16 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-17 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-18 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-19 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-20 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-19-21 | PARTIEL : 5 contrastes calculés FR/EN, focus et scénarios DOM ; critères non couverts par ces preuves conservent leur statut V16. Voir ACCESSIBILITE.md. |
+| CDC-20-01 | Réserves V16 maintenues ; Lighthouse et Web Vitals non mesurés. |
+| CDC-20-02 | Réserves V16 maintenues ; Lighthouse et Web Vitals non mesurés. |
+| CDC-20-03 | Réserves V16 maintenues ; Lighthouse et Web Vitals non mesurés. |
+| CDC-20-04 | Réserves V16 maintenues ; Lighthouse et Web Vitals non mesurés. |
+| CDC-20-05 | Réserves V16 maintenues ; Lighthouse et Web Vitals non mesurés. |
+| CDC-20-06 | Réserves V16 maintenues ; Lighthouse et Web Vitals non mesurés. |
+| CDC-20-07 | Réserves V16 maintenues ; Lighthouse et Web Vitals non mesurés. |
+| CDC-20-08 | Réserves V16 maintenues ; Lighthouse et Web Vitals non mesurés. |
+| CDC-20-09 | Réserves V16 maintenues ; Lighthouse et Web Vitals non mesurés. |
+| CDC-20-10 | Réserves V16 maintenues ; Lighthouse et Web Vitals non mesurés. |
+| CDC-20-11 | Réserves V16 maintenues ; Lighthouse et Web Vitals non mesurés. |
+| CDC-20-12 | Réserves V16 maintenues ; Lighthouse et Web Vitals non mesurés. |
+| CDC-21-01 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-02 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-03 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-04 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-05 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-06 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-07 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-08 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-09 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-10 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-11 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-12 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-13 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-14 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-15 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-16 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-21-17 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-22-01 | Réserves V16 maintenues ; CSP en échec sur ancien Chromium, CDN non obtenu, autorisations non confirmées. |
+| CDC-22-02 | Réserves V16 maintenues ; CSP en échec sur ancien Chromium, CDN non obtenu, autorisations non confirmées. |
+| CDC-22-03 | Réserves V16 maintenues ; CSP en échec sur ancien Chromium, CDN non obtenu, autorisations non confirmées. |
+| CDC-22-04 | Réserves V16 maintenues ; CSP en échec sur ancien Chromium, CDN non obtenu, autorisations non confirmées. |
+| CDC-22-05 | Réserves V16 maintenues ; CSP en échec sur ancien Chromium, CDN non obtenu, autorisations non confirmées. |
+| CDC-22-06 | Réserves V16 maintenues ; CSP en échec sur ancien Chromium, CDN non obtenu, autorisations non confirmées. |
+| CDC-22-07 | Réserves V16 maintenues ; CSP en échec sur ancien Chromium, CDN non obtenu, autorisations non confirmées. |
+| CDC-22-08 | Réserves V16 maintenues ; CSP en échec sur ancien Chromium, CDN non obtenu, autorisations non confirmées. |
+| CDC-22-09 | Réserves V16 maintenues ; CSP en échec sur ancien Chromium, CDN non obtenu, autorisations non confirmées. |
+| CDC-22-10 | Réserves V16 maintenues ; CSP en échec sur ancien Chromium, CDN non obtenu, autorisations non confirmées. |
+| CDC-22-11 | Réserves V16 maintenues ; CSP en échec sur ancien Chromium, CDN non obtenu, autorisations non confirmées. |
+| CDC-22-12 | Réserves V16 maintenues ; CSP en échec sur ancien Chromium, CDN non obtenu, autorisations non confirmées. |
+| CDC-23-01 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-02 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-03 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-04 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-05 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-06 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-07 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-08 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-09 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-10 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-11 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-12 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-13 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-14 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-15 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-16 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-23-17 | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-24-01 | PARTIEL : 36 pages rendues, 16 scénarios DOM ; correction compat, preuve Qt ancienne, pas recette moderne exhaustive. |
+| CDC-24-02 | PARTIEL : 36 pages rendues, 16 scénarios DOM ; correction compat, preuve Qt ancienne, pas recette moderne exhaustive. |
+| CDC-24-03 | PARTIEL : menu/Échap et lien FR/EN avec query/fragment ; pas navigation native exhaustive. |
+| CDC-24-04 | PARTIEL : menu/Échap et lien FR/EN avec query/fragment ; pas navigation native exhaustive. |
+| CDC-24-05 | Réserves V16 maintenues ; 10 suites à nouveau vertes. |
+| CDC-24-06 | BLOQUÉ : disponibilité externe non démontrée. |
+| CDC-24-07 | PARTIEL : 4 CV conservés, 10 destinations PDF locales ; téléchargements navigateur non exécutés. |
+| CDC-24-08 | Réserves V16 maintenues ; 10 suites à nouveau vertes. |
+| CDC-24-09 | PARTIEL : 36 pages rendues, 16 scénarios DOM ; correction compat, preuve Qt ancienne, pas recette moderne exhaustive. |
+| CDC-24-10 | PARTIEL : 36 pages rendues, 16 scénarios DOM ; correction compat, preuve Qt ancienne, pas recette moderne exhaustive. |
+| CDC-24-11 | PARTIEL : 36 pages rendues, 16 scénarios DOM ; correction compat, preuve Qt ancienne, pas recette moderne exhaustive. |
+| CDC-24-12 | PARTIEL : 36 pages rendues, 16 scénarios DOM ; correction compat, preuve Qt ancienne, pas recette moderne exhaustive. |
+| CDC-24-13 | PARTIEL : menu/Échap et lien FR/EN avec query/fragment ; pas navigation native exhaustive. |
+| CDC-24-14 | PARTIEL : 36 pages rendues, 16 scénarios DOM ; correction compat, preuve Qt ancienne, pas recette moderne exhaustive. |
+| CDC-24-15 | PARTIEL : menu/Échap et lien FR/EN avec query/fragment ; pas navigation native exhaustive. |
+| CDC-24-16 | Réserves V16 maintenues ; 10 suites à nouveau vertes. |
+| CDC-24-17 | PARTIEL : 36 pages rendues, 16 scénarios DOM ; correction compat, preuve Qt ancienne, pas recette moderne exhaustive. |
+| CDC-24-18 | Réserves V16 maintenues ; 10 suites à nouveau vertes. |
+| CDC-24-19 | Réserves V16 maintenues ; 10 suites à nouveau vertes. |
+| CDC-24-20 | Réserves V16 maintenues ; 10 suites à nouveau vertes. |
+| CDC-25-01 | PARTIEL : captures réellement examinées 390/1440, pas toute la profondeur ni navigateur récent. |
+| CDC-25-02 | PARTIEL : captures réellement examinées 390/1440, pas toute la profondeur ni navigateur récent. |
+| CDC-25-03 | PARTIEL : captures réellement examinées 390/1440, pas toute la profondeur ni navigateur récent. |
+| CDC-25-04 | PARTIEL : captures réellement examinées 390/1440, pas toute la profondeur ni navigateur récent. |
+| CDC-25-05 | PARTIEL : captures réellement examinées 390/1440, pas toute la profondeur ni navigateur récent. |
+| CDC-25-06 | PARTIEL : captures réellement examinées 390/1440, pas toute la profondeur ni navigateur récent. |
+| CDC-25-07 | PARTIEL : captures réellement examinées 390/1440, pas toute la profondeur ni navigateur récent. |
+| CDC-25-08 | PARTIEL : captures réellement examinées 390/1440, pas toute la profondeur ni navigateur récent. |
+| CDC-25-09 | PARTIEL pour focus (Échap synthétique) ; survol et focus exhaustif non qualifiés. |
+| CDC-25-10 | PARTIEL pour focus (Échap synthétique) ; survol et focus exhaustif non qualifiés. |
+| CDC-25-11 | PARTIEL : captures réellement examinées 390/1440, pas toute la profondeur ni navigateur récent. |
+| CDC-32-01 | Contrôles archivage et conservation V16.1 réexécutés ; réserves confidentialité et publication maintenues. |
+| CDC-32-02 | Contrôles archivage et conservation V16.1 réexécutés ; réserves confidentialité et publication maintenues. |
+| CDC-32-03 | Contrôles archivage et conservation V16.1 réexécutés ; réserves confidentialité et publication maintenues. |
+| CDC-32-04 | Contrôles archivage et conservation V16.1 réexécutés ; réserves confidentialité et publication maintenues. |
+| CDC-32-05 | Contrôles archivage et conservation V16.1 réexécutés ; réserves confidentialité et publication maintenues. |
+| CDC-32-06 | Contrôles archivage et conservation V16.1 réexécutés ; réserves confidentialité et publication maintenues. |
+| CDC-32-07 | Contrôles archivage et conservation V16.1 réexécutés ; réserves confidentialité et publication maintenues. |
+| CDC-32-08 | Contrôles archivage et conservation V16.1 réexécutés ; réserves confidentialité et publication maintenues. |
+| CDC-32-09 | Contrôles archivage et conservation V16.1 réexécutés ; réserves confidentialité et publication maintenues. |
+| CDC-32-10 | Contrôles archivage et conservation V16.1 réexécutés ; réserves confidentialité et publication maintenues. |
+| CDC-32-11 | Contrôles archivage et conservation V16.1 réexécutés ; réserves confidentialité et publication maintenues. |
+| CDC-04-B | Statut et réserves V16 inchangés ; aucune nouvelle preuve individuelle suffisante. |
+| CDC-18-B | PARTIEL : 288 mesures exactes après, 0 débordement global ; zoom/paysage avant, pas tactile ni récent. Voir RESPONSIVE.md. |
+| CDC-20-B | Réserves V16 maintenues ; Lighthouse et Web Vitals non mesurés. |
+| CDC-26 | PARTIEL : simulation experte complétée par premiers écrans, aucun participant. |
+| CDC-27 | PARTIEL : 77/100, objectif 90 non démontré. |
+| CDC-28 | BLOQUÉ : portes P0/P1 ouvertes, aucun GO. |
+| CDC-30/31/32 | Rapports V16.1 et preuves ajoutés ; limites de la publication conservées. |
+| CDC-33/34 | Rapports V16.1 et preuves ajoutés ; limites de la publication conservées. |

@@ -49,3 +49,6 @@ Harnais Node enrichi : moteurs réels, DOM/canvas simulés, callbacks déclench�
 ## Qualification navigateur
 
 `tests/verify-responsive.py` réellement tenté avant et après avec Chromium système : sortie 2, binaire /usr/lib/chromium/chromium absent (127). Firefox et Lighthouse indisponibles. LCP, CLS, INP, réseau réel, accessibilité et captures : BLOQUÉ. Rejouer sur poste équipé : serveur HTTP local, mêmes conditions cache froid/chaud, navigation mobile et desktop, Lighthouse 3 essais par page et médiane, trace Performance de chaque jeu (actif/pause/masqué), contrôle visuel des images. Ne pas assimiler mesures laboratoire aux données de terrain. Objectifs du cahier des charges restent indicatifs.
+
+## V16.1
+Le moteur Qt/Chrome 83 a rendu le site mais n'est pas un environnement Lighthouse récent. Aucun score mobile/desktop, LCP, CLS ou INP mesuré. Les résultats de dimensions et captures ne sont pas des mesures de performance. Contrats de chargement différé et tests de ressources précédents réexécutés ; pas de changement de média ni de WASM.

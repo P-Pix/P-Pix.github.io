@@ -133,3 +133,6 @@ Les réserves antérieures demeurent, notamment données/médias historiques, li
 
 ## V16 — bilan final de la campagne
 Voir QUALIFICATION_FINALE.md, MATRICE_CONFORMITE.md, EVALUATION_FINALE.md et PUBLICATION.md. Tests de référence et après corrections réussis. Note indicative 71/100, non comparable directement au 37/57 initial ; 46/57 sur même sous-ensemble. Les 18 paires, 8 ateliers FR/EN (moteurs réels et DOM simulé), 4 CV et ressources sont préservés. Version Plotly corrigée pour la plage de l'avis ciblé, CDN/rendu non vérifiés ; CSP testable localement mais non activée. Les critères visuels, navigateur, accessibilité complète, sécurité/confidentialité et licence non démontrés restent ouverts. Avis NON QUALIFIÉ, V16.1 obligatoire avant recommandation de publication.
+
+## V16.1 — statut courant
+77/100 contre 71/100 ; NON QUALIFIÉ pour publication au sens du cahier. Voir QUALIFICATION_FINALE.md, EVALUATION_FINALE.md et PUBLICATION.md. Tests statiques/Node réussis ; réelle qualification partielle sur Qt/Chrome 83, 36 × 8, 16 scénarios. Les réserves de navigateur moderne, tactile, RGAA/WCAG intégral, performance, CSP et confidentialité sont maintenues.

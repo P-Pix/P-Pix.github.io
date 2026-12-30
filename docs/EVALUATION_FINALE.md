@@ -47,3 +47,23 @@ Progression indicative +9/57, sur périmètre commun uniquement. Le gain tient s
 | International | Lien EN, titre et CV EN | Cas et projets traduits | Démo EN, CV, dépôt et contact | Navigation et longueur réelle en EN non observées. |
 
 Le parcours se déduit des liens et de l'ordre du HTML, pas d'un oculomètre. Les deux CV de chaque langue sont directement accessibles de l'accueil. Les 4 PDF ont été rendus et examinés : une page chacun, aucune coupure manifeste dans les rendus ; la charte du CV C++ FR reste différente des autres. Taille typographique et balisage pour lecteur d'écran restent à améliorer. Le CV C++ met davantage en avant spatial/télécoms ; conserver son positionnement et l'adapter à chaque offre si nécessaire.
+
+## V16.1 — actualisation uniquement sur preuves nouvelles
+
+| Domaine | V16 | V16.1 | Évolution justifiée |
+|---|---:|---:|---|
+| Direction artistique | 9/15 | 11/15 | 36 premiers écrans FR/EN examinés en deux tailles, centrage corrigé ; pas de revue complète en profondeur ni navigateur récent |
+| Qualité éditoriale | 8/10 | 8/10 | Pas de changement ni relecture indépendante |
+| Positionnement | 9/10 | 9/10 | Confirmé visuellement, pas de preuve supplémentaire de C pur |
+| Expérience | 8/10 | 8/10 | Autorisation et preuves publiques restent à établir |
+| Projets | 8/10 | 8/10 | Rendus des fiches ; pas de qualification native |
+| Laboratoire | 8/10 | 9/10 | 16 scénarios DOM après correction ; tactile, console moderne et CSP non qualifiés |
+| Internationalisation | 4/5 | 4/5 | Parité visuelle initiale confirmée, historique et médias restent hors parité |
+| Responsive | 3/7 | 5/7 | 288/288 contrôles à chaque étape ; paysage et zoom avant seulement ; tactile et audit récent manquent |
+| Accessibilité | 4/8 | 5/8 | Contrastes calculés et restitution du focus sur échantillon réel ; audit WCAG/RGAA, PDF balisés et lecteur d'écran manquent |
+| Performance | 3/5 | 3/5 | Pas de Lighthouse ou Web Vitals |
+| SEO | 4/5 | 4/5 | Pas de publication/indexation/partage vérifiés |
+| Sécurité/maintenabilité | 3/5 | 3/5 | CSP en échec sur ancien navigateur, Plotly et Leaflet non qualifiés, droits à confirmer |
+| **Total** | **71/100** | **77/100** | Amélioration de preuve et correctifs étroits, pas une certification |
+
+Simulation experte affinée : au premier écran à 390 et 1440, nom, titre C/C++/Full Stack, liens CV et portrait sont visibles (portrait partiel à 390). Les deux cas métier et projets sont identifiables depuis les pages et amorces visuelles. Les interactions de laboratoire confirment les chemins techniques pour une consultation prolongée, sans mesurer 10/30/180 secondes ni observer de recruteur. Le score reste sous l'objectif 90/100 du cahier ; les retraits antérieurs sans nouvelles preuves demeurent.

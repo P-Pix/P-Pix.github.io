@@ -52,3 +52,32 @@ Chromium système : trois tentatives avant/après et CSP, sortie 2 (binaire cibl
 | demos/neural/index.html | Sonde, entraînement, textes alternatifs | Canvas réel et accès assisté |
 
 Tous les fichiers de paire sont structurellement contrôlés et leurs titres/sections/extraits textuels relus ; aucun audit linguistique exhaustif indépendant ni rendu navigateur revendiqué. La répétition du catalogue et des fiches ainsi que les interfaces historiques contrastent encore avec l'ambition éditoriale, sans justification de nouvelle refonte dans cet incrément.
+
+# V16.1 — reprise corrective, 30 décembre 2026
+
+**Avis actualisé : NON QUALIFIÉ pour publication au sens strict du cahier.** Les contrôles auparavant bloqués progressent substantiellement, mais plusieurs portes P0 et P1 de PUBLICATION.md restent ouvertes. Aucun déploiement.
+
+Source : ZIP V16, 171 fichiers, SHA-256 99a3810bee30da45fba8aa6646bedc679960a12a925644d3a8f0683517f206da, extraction séparée. Exécution de Development Orchestrator et Qualifier Logiciel Métier ; revue des dossiers, qualifications et réserves précédentes, sans nouveau périmètre.
+
+## Résultats nouveaux et corrections
+
+| Contrôle | Observé | Statut |
+|---|---|---|
+| Navigateur système récent | chromium : binaire absent ; Firefox et Lighthouse indisponibles ; navigateur distant ne peut atteindre localhost | Bloqué pour navigateurs cibles récents |
+| Solution locale réelle | Qt WebEngine 5.15.2, UA Chrome 83.0.4103.122, HTTP local, aucune page simulée | Exécuté, limité à ce moteur ancien |
+| 36 pages × 8 largeurs avant/après | 288 mesures exactes avant ; 286 exactes après + 2 reprises exactes (taille mal synchronisée par l'outil) ; aucun débordement horizontal global >1 px | Validé sur moteur de secours, pas conformité responsive complète |
+| 390/1440 | 72 captures de viewport avant et 72 après, examinées en planches ; deux reprises correctes. Asymétrie desktop, ordre éditorial mobile, portrait, titres et CV visibles. Espacements flex et fils d'Ariane parfois serrés (ancien moteur) | Partiel |
+| Orientation/zoom | 8 fenêtres 844×390 paysage ; 8 pages × zoom réel Qt 125/150/200 % avant correction, sans débordement global. 1280 à 125 % donne innerWidth 1024, 150 % 853, 200 % 640 | Partiel ; pas de reprise complète après, pas tactile ni appareil réel |
+| Démonstrations | Avant : replaceChildren indisponible sur 5 appels, Tetris affiche repli. Après : 16/16 scénarios DOM FR/EN (clics et événements clavier programmatiques, pas de gestes réels) | Partiel ; scénarios sur moteur réel, tests E2E modernes à compléter |
+| Navigation | Menu ouvert, Échap referme et restitue focus, query/fragment sélecteur conservés sur FR/EN | Partiel ; tabulation native, changement de page, lecteur d'écran, JS désactivé à reprendre |
+| Contrastes | Couleurs calculées de cinq couples FR/EN, rapports 14,19 ; 9,47 ; 9,47 ; 6,80 ; 10,25 | Pass sur ces couples, pas RGAA exhaustif |
+| PDF | 5 extractibles, 4 principaux inchangés ; 10 destinations internes des annotations résolues, 8 externes HTTPS et 5 URIs contact syntaxiquement vérifiés. PDF non balisés | Partiel |
+| CSP | 6 tests réels (3 moteurs × 2 langues) échouent : 'wasm-unsafe-eval' non reconnu par Chrome 83, compilation WASM refusée. Politique non activée, aucun contournement unsafe-eval | Échec sur moteur de secours ; reprendre sur navigateur récent |
+| Plotly/Leaflet | CDN Plotly non obtenu (timeout) ; 4 contrats Node et repli passent ; advisory Plotly confirme correctif 2.25.2. Leaflet advisory non revu, version corrigée non indiquée | Partiel, graphiques et CDN réels non qualifiés |
+| Performance/SEO | Dix suites réexécutées, HTTP et métadonnées OK ; pas de Lighthouse, LCP/CLS/INP, indexation ou partage mesurés | Partiel |
+| Confidentialité/licences | Deux fichiers licence présents (site et neural), 4 signatures de secrets sur 79 fichiers sans match, pas de nouvelle donnée. Autorisation auteur et droits médias historiques non établis | Partiel, P0 ouvert |
+| Liens externes | Tentatives web des destinations publiques/HTTP sans preuve de contenu distant, proxy/timeout ; aucune destination déclarée rompue | Bloqué |
+
+Corrections de production ciblées : demos/assets/labs.js (4 appels de vidage DOM), demos/tetris/tetris.js (vidage et appel Object.hasOwn non disponible sur Chromium 83, vérifié par événement clavier après remplacement compatible), src/css/style.css (marges physiques de secours pour .shell avant margin-inline, car l'ancien navigateur rapporte CSS.supports false). Avant, le contenu touchait le bord ; après, l'accueil EN à 390 a une marge mesurée de 17,55 px. Pas de modification des contenus professionnels, URL, CV, C++, WASM ni identité graphique. Test de conservation autorise exclusivement cette substitution CSS précise. Le reste des écarts de flex-gap propres à Chrome 83 n'entraîne pas d'évolution globale du design.
+
+Preuves : docs/preuves-v16_1/ ; 10 suites à code 0, test supplémentaire PDF, 171 fichiers d'origine présents, 62/63 fichiers protégés strictement identiques et 1 modification CSS explicitement vérifiée. Aucune affirmation de compatibilité moderne à partir de Chrome 83. Aucun score de performance inventé. Note actualisée : 77/100 (EVALUATION_FINALE.md).

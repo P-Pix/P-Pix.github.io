@@ -65,3 +65,6 @@ Tous les 135 fichiers d'origine sont présents. Les 35 fichiers protégés (ress
 
 ## V13.1 — paire éditoriale supplémentaire
 La page d'orchestration IA réutilise les compositions et feuilles de style existantes, sans nouvelle règle CSS. Les tests statiques couvrent désormais 36 pages principales ; la page est ajoutée aux captures représentatives du script optionnel. Aucun nouveau contrôle de rendu réussi (Chromium inexécutable). Les résultats V13 ci-dessus restent historiques, les réserves demeurent.
+
+## V16.1 — campagne réelle partielle
+36 pages × 8 tailles 320/375/390/768/1024/1280/1440/1920, mesures documentElement.clientWidth et scrollWidth sur Qt/Chrome 83, 288 exactes avant/après (deux reprises de mesures désynchronisées). Le scrollbar du moteur diminue le clientWidth de 15 px à zoom 100 %. Aucun débordement global >1 px. Captures initiales et finales 390/1440 examinées ; centrage .shell corrigé, flex-gap ancien encore serré. 8 fenêtres paysage et 24 zoom 125/150/200 % avant correction, sans débordement global. Pas de vrai mobile, tactile, reflow 400 % ni Firefox/Chromium récent. Aucun verdict complet.

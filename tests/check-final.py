@@ -12,8 +12,19 @@ with ZipFile(sys.argv[1]) as z:
     original=[n for n in z.namelist() if not n.endswith('/')]
     assert all((root/n).is_file() for n in original)
     protected=[n for n in original if n.startswith(('assets/','demos/engine/','en/')) or n.endswith('.css')]
-    assert all((root/n).read_bytes()==z.read(n) for n in protected)
-    print(f'PASS conservation: {len(original)} initial files, {len(protected)} protected files identical')
+    # V16.1: allow only the observed Chromium 83 shell-centering fallback.
+    # All other protected bytes must match the source, including every engine and CV.
+    identical=0
+    for n in protected:
+        before=z.read(n); after=(root/n).read_bytes()
+        if before==after:
+            identical+=1
+            continue
+        assert n=='src/css/style.css', n
+        old=b'width: min(calc(100% - 64px), var(--shell)); margin-inline: auto;'
+        new=b'width: min(calc(100% - 64px), var(--shell)); margin-left: auto; margin-right: auto; margin-inline: auto;'
+        assert before.count(old)==1 and after==before.replace(old,new), n
+    print(f'PASS conservation: {len(original)} initial files, {identical}/{len(protected)} protected files identical; only precise shell fallback allowed')
 pairs=sorted((root/'en').rglob('*.html'))
 assert len(pairs)==18
 for p in pairs:
