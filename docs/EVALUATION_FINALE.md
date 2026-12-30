@@ -1,0 +1,49 @@
+# Évaluation finale V16 — 30 décembre 2026
+
+Appréciation experte de la qualité **observable dans les sources, PDF et tests**. Ce n'est ni une mesure de satisfaction ni une note de conformité. Les points non démontrés ne sont pas attribués. La pondération ci-dessous est celle de la demande V16, différente de celle du cahier initial.
+
+| Domaine | Note | Justification des points non attribués |
+|---|---:|---|
+| Direction artistique | 9/15 | CSS éditorial partagé, pétrole/ivoire, asymétrie, médias réels ; 6 points retenus faute de rendu, états et comparaison visuelle. |
+| Qualité éditoriale | 8/10 | Accueil concis, études développées et titres précis ; 2 points pour répétitions catalogue/fiches, tournures et relecture linguistique indépendante non réalisées. |
+| Positionnement | 9/10 | C/C++/Full Stack identifié en titre, expérience distincte des projets ; 1 point : preuves C pur moins nombreuses, pas de CV C autonome. |
+| Expérience professionnelle | 8/10 | Deux cas anonymisés, responsabilités, architecture et maintenance ; 2 points pour absence de preuves professionnelles exportables et autorisation non confirmée. |
+| Projets personnels | 8/10 | Huit études détaillées, liens, limites, architectures ; 2 points pour sources natives non recompilées et capture GTK absente. |
+| Laboratoire | 8/10 | 10 scénarios, 2 moteurs, 8 ateliers FR/EN et erreurs testés ; 2 points : DOM/canvas simulés, pas de recette E2E ou tactile. |
+| Internationalisation | 4/5 | 18 paires, 2 CV EN, textes et sélection de langue ; 1 point : médias historiques et réserves linguistiques/visuelles. |
+| Responsive | 3/7 | Contrats CSS et structure réussis ; 4 points non démontrés aux huit tailles, zoom et orientations. |
+| Accessibilité | 4/8 | Structure, noms, évitement, contrastes déclarés, jeux et alternatives partielles ; 4 points : audit réel, PDF balisés et alternatives exhaustives manquants. |
+| Performance | 3/5 | Mesures d'octets, WebP sans perte, chargement et pause testés ; 2 points : pas de LCP/CLS/INP, CPU ni Lighthouse. |
+| SEO | 4/5 | Sitemap, hreflang, JSON-LD, métadonnées et 404 statiquement contrôlés ; 1 point : indexation et partage réels. |
+| Sécurité et maintenabilité | 3/5 | Code simple, encodage, inventaire et migration de version Plotly ; 2 points : CDN, CSP, licences et autorisation encore à qualifier. |
+| **Total** | **71/100** | Note prudente documentaire/locale ; non certifiée, ne masque aucun bloqueur de publication. |
+
+## Comparaison équitable avec V5
+
+AUDIT.md évalue la référence V4 lors de V5 : 37/57 sur huit domaines du barème initial, soit 64,9 % de ce sous-ensemble. Les 43 autres points étaient non notés, pas perdus. Ne pas comparer directement 64,9 à 71.
+
+| Critère comparable du barème V5 | V5 initial | V16 appréciation sur même sous-ensemble |
+|---|---:|---:|
+| Positionnement | 6/8 | 7/8 |
+| Hiérarchie | 4/8 | 6/8 |
+| Expérience | 7/10 | 8/10 |
+| Projets | 7/10 | 8/10 |
+| Preuves | 6/10 | 8/10 |
+| Rédaction | 4/6 | 5/6 |
+| Code | 2/3 | 2/3 |
+| Contact | 1/2 | 2/2 |
+| Total | 37/57 | 46/57 (80,7 %) |
+
+Progression indicative +9/57, sur périmètre commun uniquement. Le gain tient surtout aux cas, accès aux CV, parité linguistique et aux preuves locales. Aucune note de rendu inventée. L'objectif 90/100 du cahier n'est pas démontré.
+
+## Simulations expertes (non chronométrées, aucune personne interrogée)
+
+| Profil | 10 secondes | 30 secondes | 3 minutes | Risque ou obstacle |
+|---|---|---|---|---|
+| RH | Nom, titre, deux CV en accueil | Deux cas métier et deux projets C++ | Parcours, formation, CV, contact | Vérifier visibilité réelle au premier écran. |
+| Responsable technique | Distinction pro/personnel | Cas RH : règles côté serveur, transactions | Architecture, limites, maintenance et méthode IA | Pas de source interne ni résultat d'exploitation public. |
+| Senior C/C++ | Logo titre et GitHub | Télémétrie, pipeline binaire, réseau | Fiche avec lien dépôt, scénario CRC/FIFO, code WASM | Portage ne prouve pas réseau natif ou matériel. |
+| Senior Full Stack | Cibles et CV Full Stack | Cas métier et responsabilités | Habilitations, architecture, coordination, orchestration | Pas de démo des applications RH (confidentialité). |
+| International | Lien EN, titre et CV EN | Cas et projets traduits | Démo EN, CV, dépôt et contact | Navigation et longueur réelle en EN non observées. |
+
+Le parcours se déduit des liens et de l'ordre du HTML, pas d'un oculomètre. Les deux CV de chaque langue sont directement accessibles de l'accueil. Les 4 PDF ont été rendus et examinés : une page chacun, aucune coupure manifeste dans les rendus ; la charte du CV C++ FR reste différente des autres. Taille typographique et balisage pour lecteur d'écran restent à améliorer. Le CV C++ met davantage en avant spatial/télécoms ; conserver son positionnement et l'adapter à chaque offre si nécessaire.

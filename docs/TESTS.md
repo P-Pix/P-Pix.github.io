@@ -136,3 +136,11 @@ Méthode et reprise de tests : docs/RESPONSIVE.md. Les tests de laboratoire ne c
 | tests/verify-responsive.py avant/après | BLOQUÉ : sortie 2, binaire Chromium cible absent (127) |
 
 Les mesures de poids sont des mesures de fichiers, pas de réseau ni de rendu. Pas de Lighthouse, INP terrain, lecteur d'écran, clavier réel ou test CDN. Les tests Node n'exécutent pas de CSP. Voir les trois rapports V15 pour les méthodes, limites et risques.
+
+## V16 — campagne finale
+- Huit suites initiales avant/après : code 0 chacune (logs baseline.log et after.log).
+- Nouvelle suite verify-budget.mjs : code 0, quatre contrats de tracé pour tous filtres/modes et absence/rejet de Plotly (stub, pas de rendu).
+- Nouvelle suite check-final.py avec ZIP V15 : conservation, PDF, HTTPS, liens et dépistage de secrets ; 159 anciens fichiers présents, 63 protégés identiques, 5 PDF extractibles, 79 sources examinées (4 signatures, 0 match).
+- Trois tentatives Chromium avant/après et --csp : sortie 2 (127), zéro viewport/interaction/capture ; logs conservés. Firefox, Lighthouse, lecteur d'écran indisponibles ou non exécutés. Test syntaxique du runner réussi.
+- Rendu des quatre CV principaux avec PyMuPDF et inspection du montage : une page chacun, pas de coupure manifeste ; aucun des cinq PDF n'est balisé. Pas de test des destinations externes.
+- Syntaxe de tous scripts JS/mjs réussie. Logs de requalification de la copie de livraison : docs/preuves-v16/final.log (résultats du contenu de livraison, voir contrôle final).

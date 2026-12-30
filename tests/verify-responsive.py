@@ -9,7 +9,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
 from pathlib import Path
 import threading
-from urllib.parse import urlsplit, urljoin
+from urllib.parse import urlsplit, urljoin, parse_qs
 import sys
 
 WIDTHS = (320, 375, 390, 768, 1024, 1280, 1440, 1920)
@@ -25,8 +25,22 @@ class QuietHandler(SimpleHTTPRequestHandler):
         pass
 
 @contextmanager
-def serve(root):
-    server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=root))
+def serve(root, csp=False):
+    pairs = {p.relative_to(root).as_posix() for p in (root / "en").rglob("*.html")}
+    paths = pairs | {p.removeprefix("en/") for p in pairs}
+    class Handler(QuietHandler):
+        def end_headers(self):
+            path = urlsplit(self.path).path.lstrip("/")
+            if path.endswith("/") or not path:
+                path += "index.html"
+            if csp and path in paths:
+                self.send_header("Content-Security-Policy",
+                    "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; "
+                    "style-src 'self' 'unsafe-inline'; img-src 'self' data:; "
+                    "media-src 'self'; connect-src 'self'; font-src 'self'; "
+                    "object-src 'none'; base-uri 'self'; form-action 'self'")
+            super().end_headers()
+    server = ThreadingHTTPServer(("127.0.0.1", 0), partial(Handler, directory=root))
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
     try:
@@ -55,7 +69,11 @@ def inspect(page, url, rows, check, capture=None):
     errors = []
     def on_error(error):
         errors.append(str(error))
+    def on_console(message):
+        if message.type == "error" and ("Content Security Policy" in message.text or "violates the following" in message.text):
+            errors.append(message.text)
     page.on("pageerror", on_error)
+    page.on("console", on_console)
     try:
         response = page.goto(url, wait_until="load")
         if not response or not response.ok:
@@ -65,7 +83,11 @@ def inspect(page, url, rows, check, capture=None):
         elif "/demos/neural/" in url:
             page.locator("#nn-step:not([disabled])").wait_for()
         elif "/demos/index.html" in url:
-            page.locator("#engine-led.is-ready").wait_for()
+            if parse_qs(urlsplit(url).query).get("demo") == ["scangui"]:
+                page.locator("#panel-scangui:not([hidden])").wait_for()
+                assert int(page.locator("#scan-counter").inner_text().split()[0]) > 0
+            else:
+                page.locator("#engine-led.is-ready").wait_for()
         data = dimensions(page)
         if capture:
             page.screenshot(path=str(capture), full_page=True, animations="disabled")
@@ -77,6 +99,7 @@ def inspect(page, url, rows, check, capture=None):
                          passed=False, error=str(error), errors=errors))
     finally:
         page.remove_listener("pageerror", on_error)
+        page.remove_listener("console", on_console)
 
 def action(page, selector, touch):
     target = page.locator(selector).first
@@ -164,6 +187,7 @@ def main():
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--chromium", type=Path)
+    parser.add_argument("--csp", action="store_true", help="Test candidate CSP on principal pages via local HTTP headers")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     rows = []
@@ -177,7 +201,7 @@ def main():
                 browser = pw.chromium.launch(**options)
             except Exception as error:
                 raise RuntimeError(f"Chromium launch failed: {error}") from error
-            with serve(args.root.resolve()) as base:
+            with serve(args.root.resolve(), args.csp) as base:
                 request = browser.new_context().request
                 for filename in ("cv-cpp-linux.pdf","cv-fullstack.pdf","cv-cpp-linux-en.pdf","cv-fullstack-en.pdf"):
                     response = request.get(base+"assets/pdf/"+filename)

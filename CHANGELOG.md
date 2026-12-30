@@ -69,3 +69,9 @@ V10 : guides reproductibles pour huit ateliers, palette commune, repli explicite
 - SEO des 18 paires : métadonnées harmonisées, visuels de partage existants, ProfilePage/Person, sitemap bilingue, robots, 404, .nojekyll ; pages historiques conservées avec noindex.
 - Encodage des contenus de cartes historiques, recherche littérale, liens externes isolés, intégrité Leaflet, version Plotly figée ; risque connu Plotly non résolu, CSP seulement proposée.
 - Six suites existantes et deux nouveaux contrôles réussis ; HTTP local, MIME WASM/PDF et conservation des ressources vérifiés. Rapports PERFORMANCE, SEO, SECURITE. Chromium encore bloqué, aucune mesure de temps de rendu ni conformité complète revendiquée. V16 reste à réaliser.
+
+## V16 — qualification finale (30 décembre 2026)
+- Qualification locale des 18 paires, 8 ateliers FR/EN, quatre CV principaux et ancien PDF ; matrice de 342 critères à cocher et 8 obligations transversales, notation indicative 71/100, simulations expertes.
+- Budget historique : migration CDN Plotly 1.58.5 vers 2.35.3 pour sortir de la plage CVE-2023-46308 ; erreurs de tracé asynchrones et absence CDN gérées, encodage de population. Contrats testés avec stub, pas de qualification CDN/rendu.
+- Runner E2E ScanGUI ajusté au chargement différé et option CSP de recette locale, non activée publiquement. Trois tentatives navigateur bloquées.
+- Huit suites V15 réussies, deux nouvelles (budget et conservation/PDF). Aucun moteur, CV, média ni CSS modifié ; aucune publication. Avis NON QUALIFIÉ pour mise en production sans levée des portes de docs/PUBLICATION.md.

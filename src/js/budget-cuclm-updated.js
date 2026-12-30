@@ -117,7 +117,7 @@ class BudgetInteractiveCUCLM {
                 <div class="budget-popup">
                     <h3>🏛️ ${escapeHtml(ville.nom)}</h3>
                     <div class="popup-details">
-                        <p><strong>👥 Population:</strong> ${ville.population.toLocaleString('fr-FR')}</p>
+                        <p><strong>👥 Population:</strong> ${escapeHtml(ville.population.toLocaleString('fr-FR'))}</p>
                         <p><strong>💰 ${this.selectedAmountLabel()}:</strong> ${this.formatMontant(this.selectedAmount(ville.budget))}</p>
                         <p><strong>📈 Recettes:</strong> ${this.formatMontant(ville.budget.recettes)}</p>
                         <p><strong>📉 Dépenses:</strong> ${this.formatMontant(ville.budget.depenses)}</p>
@@ -151,7 +151,7 @@ class BudgetInteractiveCUCLM {
             detailsElement.innerHTML = `
                 <div class="commune-detail">
                     <span class="detail-label">👥 Population:</span>
-                    <span class="detail-value">${ville.population.toLocaleString('fr-FR')}</span>
+                    <span class="detail-value">${escapeHtml(ville.population.toLocaleString('fr-FR'))}</span>
                 </div>
                 <div class="commune-detail">
                     <span class="detail-label">💰 ${this.selectedAmountLabel()}:</span>
@@ -313,7 +313,7 @@ class BudgetInteractiveCUCLM {
             margin: { l: 60, r: 30, t: 50, b: 100 }
         };
 
-        Plotly.newPlot('chart-budget-communes', data, layout, {responsive: true});
+        this.plotChart('chart-budget-communes', data, layout);
     }
 
     createFonctionsChart() {
@@ -375,7 +375,7 @@ class BudgetInteractiveCUCLM {
             margin: { l: 60, r: 30, t: 50, b: 50 }
         };
 
-        Plotly.newPlot('chart-recettes-depenses', data, layout, {responsive: true});
+        this.plotChart('chart-recettes-depenses', data, layout);
     }
 
     createSunburstChart() {
@@ -486,12 +486,24 @@ class BudgetInteractiveCUCLM {
 
     renderAmountChart(id, data, layout, values) {
         if (values.some(value => value !== 0)) {
-            Plotly.newPlot(id, data, layout, { responsive: true });
+            this.plotChart(id, data, layout);
             return;
         }
         const annotations = [{ text: 'Aucun montant pour cette sélection.', showarrow: false,
             x: 0.5, y: 0.5, xref: 'paper', yref: 'paper' }];
-        Plotly.newPlot(id, [], { ...layout, annotations }, { responsive: true });
+        this.plotChart(id, [], { ...layout, annotations });
+    }
+
+    async plotChart(id, data, layout) {
+        const container = document.getElementById(id);
+        try {
+            if (typeof Plotly === 'undefined') throw new Error('Plotly indisponible');
+            await Plotly.newPlot(id, data, layout, { responsive: true });
+        } catch (error) {
+            console.error('Graphique indisponible :', id, error);
+            if (container) container.textContent =
+                'Graphique indisponible. Consultez la carte et les montants de synthèse.';
+        }
     }
 
     refreshSelectedCommune() {
