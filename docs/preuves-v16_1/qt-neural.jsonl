@@ -1,2 +1,0 @@
-{"id": 0, "lang": "fr", "kind": "neural", "loaded": true, "checks": [{"check": "ready", "pass": true}, {"check": "step", "pass": true}, {"check": "square within 2 CSS px", "pass": true}], "canvas": {"width": 317, "height": 319}, "pass": true}
-{"id": 1, "lang": "en", "kind": "neural", "loaded": true, "checks": [{"check": "ready", "pass": true}, {"check": "step", "pass": true}, {"check": "square within 2 CSS px", "pass": true}], "canvas": {"width": 317, "height": 319}, "pass": true}
